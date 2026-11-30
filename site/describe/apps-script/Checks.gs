@@ -113,7 +113,7 @@ function readRecords(ids) {
 }
 
 function recordsSheet() {
-  const b = book();
+  const b = opsBook();
   let s = b.getSheetByName(RECORDS_SHEET);
   if (!s) {
     s = b.insertSheet(RECORDS_SHEET);
@@ -124,7 +124,7 @@ function recordsSheet() {
 }
 
 function checksSheet() {
-  const b = book();
+  const b = opsBook();
   let s = b.getSheetByName(CHECKS_SHEET);
   if (!s) {
     s = b.insertSheet(CHECKS_SHEET);

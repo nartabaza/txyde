@@ -112,7 +112,13 @@ add new originals to `03_Root_Final/` but never replace one, read anything, or d
    (Adding `Checks.gs` to an existing project: paste it, update `Code.gs`, run `setup`, then
    Deploy → Manage deployments → edit the web app → Version: New version. The address stays the same.)
 2. Project Settings → Script properties. Add:
-   - `SHEET_ID`: the long ID in the sheet's address (`docs.google.com/spreadsheets/d/<SHEET_ID>/edit`).
+   - `SHEET_ID`: the archive sheet, the long ID in its address (`docs.google.com/spreadsheets/d/<SHEET_ID>/edit`).
+     The scripts only read it, apart from filling empty "Final file S3" cells.
+   - `OPS_SHEET_ID`: a separate sheet in the same Drive folder ("TXYDE operations") for the scripts'
+     own tabs: Review, Data checks, Data check records and S3 uploads. Keeping them apart keeps the
+     archive's tabs and version history to the researchers' own work.
+   - `SCORES_SHEET_ID`: Khaled's credibility workbook (a Google Sheet, not an uploaded .xlsx).
+     Only read: its Photo scores and MVP IDs tabs.
    - `AWS_ACCESS_KEY_ID` and `AWS_SECRET_ACCESS_KEY`: the uploader key from step 1.
    - `REVIEW_KEY`: a long random value. Give it to the researcher.
 
@@ -147,8 +153,32 @@ After a new photo is added to the sheet, run `uploadFirst` or `startUploads` aga
 3. Put the URL in `src/site.json` → `"review": { "endpoint": "…" }` and push. The review page now
    uses the sheet instead of the demo data, and asks the researcher for the key once.
 
-Download a fresh copy of the sheet into `data/` before preparing a batch, so `prep_batch.py`
-sees the new S3 links and the review page shows those images.
+Run `python scripts/pull_master.py` before preparing a batch. It copies the sheet's Main, Options
+and Glossary tabs into `data/PhotoArchive_Master_Sheet_live.xlsx` through the web app (read-only,
+never Contacts) and prints what changed since the last copy, so `prep_batch.py` sees the new S3
+links and the researcher's latest corrections. It also copies the credibility workbook's Photo
+scores and MVP IDs tabs into `data/Txyde_Credibility_live.xlsx`, and reports photos added to or
+dropped from the MVP list, changed labels, and Accepted photos with no score yet. After changing `Code.gs`, deploy a new version
+(Deploy → Manage deployments → edit → Version: New version) or the pull gets "Unknown action".
+
+### 5. Moving the scripts to another copy of the sheet
+
+Until 2026-11 the scripts ran on a working copy; they now read the team's own sheet and keep
+their tabs in the operations sheet. To move again (the tabs and links carry over, nothing in Main
+is overwritten):
+
+1. In the old copy, right-click each of the tabs Review, S3 uploads, Data checks and Data check
+   records → Copy to → Existing spreadsheet → the operations sheet. There, rename each
+   "Copy of …" back to its name.
+2. Script properties: set `SOURCE_SHEET_ID` to the old copy, `OPS_SHEET_ID` to the operations
+   sheet and `SHEET_ID` to the new archive sheet. The review and quality pages use them from this
+   moment.
+3. Run `previewRestore` (writes nothing), then `restoreS3Links`. It copies a "Final file S3" link
+   only into an empty cell of an Accepted row whose Drive file is the same in both copies, and logs
+   each one in the S3 uploads tab.
+4. Run `previewUploads`, then the usual upload steps, for the photos that are new or whose Drive
+   file changed.
+5. Delete `SOURCE_SHEET_ID`.
 
 Until the endpoint is set, `/review/` runs in **demo mode** on `assets/review/sample.json`
 (made with `python scripts/push_drafts.py sample NAME`), and decisions stay in that browser.

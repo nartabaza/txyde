@@ -1,13 +1,14 @@
 /**
  * TXYDE description review: the link between the review page and the Google Sheet.
  *
- * Keeps one "Review" tab in the archive sheet, with one row per drafted image per batch. The review
- * page reads a batch from here and sends back each decision; scripts/push_drafts.py adds new drafts.
- * Nothing here touches the Main tab. (Uploader.gs, in the same project, fills its S3 links;
- * Checks.gs keeps the "Data checks" tab for the /quality/ pages.)
+ * Keeps one "Review" tab, with one row per drafted image per batch, in the scripts' own sheet
+ * (OPS_SHEET_ID), not in the archive sheet (SHEET_ID). The review page reads a batch from here and
+ * sends back each decision; scripts/push_drafts.py adds new drafts. Nothing here writes to the
+ * archive: the "master" action only reads it. (Uploader.gs, in the same project, fills the archive's
+ * S3 links and logs them in the scripts' sheet; Checks.gs keeps the "Data checks" tabs there.)
  *
  * Setup: see describe/README.md ("One-time setup"). In short: create a script project, paste this
- * file and Uploader.gs, set the script properties SHEET_ID and REVIEW_KEY, run setup() once, then
+ * file and Uploader.gs, set the script properties SHEET_ID, OPS_SHEET_ID and REVIEW_KEY, run setup() once, then
  * Deploy → New deployment → Web app (execute as: me, who has access: anyone).
  *
  * Every request must carry the review key. The page asks the reviewer for it once.
@@ -36,6 +37,8 @@ function doGet(e) {
       const checks = readChecks().filter((r) => !e.parameter.page || r.page === e.parameter.page);
       return { checks, records: readRecords(checks.map((r) => r.id)) };
     }
+    if (action === 'master') return { tabs: readTabs(book(), MASTER_TABS) };
+    if (action === 'scores') return { tabs: readTabs(scoresBook(), SCORES_TABS) };
     throw new Error('Unknown action: ' + action);
   });
 }
@@ -139,6 +142,34 @@ function removeDrafts(body) {
   return { removed, kept };
 }
 
+// ---- Master and scores export ----------------------------------------------------
+
+// The tabs scripts/pull_master.py copies. Only what the site's scripts read: never Contacts.
+const MASTER_TABS = ['Main', 'Options', 'Glossary'];
+// From the credibility workbook (SCORES_SHEET_ID): every photo's score, and the MVP publish list.
+const SCORES_TABS = ['Photo scores', 'MVP IDs'];
+
+function scoresBook() {
+  const id = PropertiesService.getScriptProperties().getProperty('SCORES_SHEET_ID');
+  if (!id) throw new Error('Set the script property SCORES_SHEET_ID (the credibility scores sheet)');
+  return SpreadsheetApp.openById(id);
+}
+
+/** Each tab's cells from A1, as stored (numbers, true/false, text; formulas as their results). Read-only. */
+function readTabs(b, names) {
+  const tabs = {};
+  names.forEach((name) => {
+    const s = b.getSheetByName(name);
+    if (!s) throw new Error('No tab named "' + name + '"');
+    const range = s.getDataRange();
+    const values = range.getValues();
+    const shown = range.getDisplayValues();
+    // A date cell would arrive as an ISO time in UTC; send what the sheet shows instead.
+    tabs[name] = values.map((row, r) => row.map((v, c) => (v instanceof Date ? shown[r][c] : v)));
+  });
+  return tabs;
+}
+
 // ---- Helpers ---------------------------------------------------------------------
 
 /** The archive sheet: the one in the SHEET_ID property, or the one this script is attached to. */
@@ -147,8 +178,19 @@ function book() {
   return id ? SpreadsheetApp.openById(id) : SpreadsheetApp.getActiveSpreadsheet();
 }
 
+/**
+ * The sheet that holds the scripts' own tabs (Review, Data checks, Data check records, S3 uploads):
+ * the one in OPS_SHEET_ID, kept apart so the archive sheet only gets its "Final file S3" links.
+ * Required: without it the tabs would quietly be made again, empty, in the archive sheet.
+ */
+function opsBook() {
+  const id = PropertiesService.getScriptProperties().getProperty('OPS_SHEET_ID');
+  if (!id) throw new Error('Set the script property OPS_SHEET_ID (the sheet for the Review, Data checks and S3 uploads tabs)');
+  return SpreadsheetApp.openById(id);
+}
+
 function sheet() {
-  const b = book();
+  const b = opsBook();
   let s = b.getSheetByName(SHEET_NAME);
   if (!s) {
     s = b.insertSheet(SHEET_NAME);

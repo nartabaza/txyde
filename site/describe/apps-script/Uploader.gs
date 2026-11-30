@@ -3,7 +3,8 @@
  *
  * For every Accepted row of the Main tab whose "Final file S3" cell is empty, this reads the file
  * behind "Final file link" (or "File Link") from Drive, uploads it to s3://txyde/03_Root_Final/
- * and writes its cdn.txyde.com link into "Final file S3". Each result goes to the "S3 uploads" tab.
+ * and writes its cdn.txyde.com link into "Final file S3". Each result goes to the "S3 uploads" tab,
+ * which lives in the scripts' own sheet (OPS_SHEET_ID), not in the archive.
  *
  * It never replaces a file already in the bucket: every upload is sent with "If-None-Match: *",
  * so S3 refuses it if the name is taken. A photo whose file is already there just gets its link.
@@ -16,7 +17,7 @@
  * A photo that failed is skipped from then on. To retry it, delete its row in the "S3 uploads" tab.
  *
  * Script properties: AWS_ACCESS_KEY_ID and AWS_SECRET_ACCESS_KEY (a key that may only add files to
- * 03_Root_Final/), and SHEET_ID when this script is not attached to the sheet.
+ * 03_Root_Final/), SHEET_ID when this script is not attached to the sheet, and OPS_SHEET_ID.
  */
 
 const MAIN_TAB = 'Main';
@@ -198,10 +199,91 @@ function mainColumns(main) {
   return cols;
 }
 
+// ---- Moving to another copy of the sheet ------------------------------------------
+//
+// Fills empty "Final file S3" cells in this sheet (SHEET_ID) with the links an older copy already
+// has (script property SOURCE_SHEET_ID), so photos already in the bucket are not read from Drive
+// again. A link is copied only for an Accepted row whose cell is empty and whose Drive file is the
+// same in both copies. Nothing else is written, and a filled cell is never changed.
+//   previewRestore()   counts what would be copied and lists what would not. Writes nothing.
+//   restoreS3Links()   copies them. Safe to run again: it carries on where it stopped.
+
+function previewRestore() {
+  const plan = restorePlan();
+  console.log(plan.copy.length + ' links to copy. The first 10:');
+  plan.copy.slice(0, 10).forEach((p) => console.log(p.id + ' → ' + p.url));
+  console.log(plan.otherFile.length + ' rows whose Drive file differs between the copies (left for the uploader): ' +
+    plan.otherFile.join(', '));
+  console.log(plan.notInSource.length + ' Accepted rows without a link here and none in the source (left for the uploader).');
+}
+
+function restoreS3Links() {
+  const lock = LockService.getScriptLock();
+  if (!lock.tryLock(1000)) {
+    console.log('Another run is still going.');
+    return;
+  }
+  try {
+    const started = Date.now();
+    const plan = restorePlan();
+    const main = book().getSheetByName(MAIN_TAB);
+    const s3Column = mainColumns(main).s3 + 1;
+    const done = [];
+    for (const p of plan.copy) {
+      if (Date.now() - started > TIME_BUDGET_MS) break;
+      const cell = main.getRange(p.row, s3Column);
+      if (String(cell.getValue()).trim()) continue; // filled since the plan was made: leave it
+      cell.setRichTextValue(SpreadsheetApp.newRichTextValue().setText(p.url).setLinkUrl(p.url).build());
+      done.push([p.id, 'copied from the old sheet', p.url, new Date().toISOString()]);
+    }
+    if (done.length) {
+      const log = logSheet();
+      log.getRange(log.getLastRow() + 1, 1, done.length, LOG_COLUMNS.length).setNumberFormat('@').setValues(done);
+    }
+    const left = plan.copy.length - done.length;
+    console.log('Copied ' + done.length + ' links. ' + (left ? left + ' left: run restoreS3Links again.' : 'Done.'));
+  } finally {
+    lock.releaseLock();
+  }
+}
+
+function restorePlan() {
+  const sourceId = PropertiesService.getScriptProperties().getProperty('SOURCE_SHEET_ID');
+  if (!sourceId) throw new Error('Set the script property SOURCE_SHEET_ID (the older copy of the sheet)');
+  const target = book().getSheetByName(MAIN_TAB);
+  const source = SpreadsheetApp.openById(sourceId).getSheetByName(MAIN_TAB);
+  if (!target || !source) throw new Error('Both sheets need a tab named "' + MAIN_TAB + '"');
+  if (target.getParent().getId() === sourceId) throw new Error('SOURCE_SHEET_ID is the same sheet as SHEET_ID');
+
+  const sc = mainColumns(source);
+  const known = {};
+  mainRows(source).forEach((row) => {
+    const url = String(row[sc.s3]).trim();
+    if (url) known[String(row[sc.id]).trim()] = { url, driveId: driveFileId(row[sc.finalLink]) || driveFileId(row[sc.fileLink]) };
+  });
+
+  const tc = mainColumns(target);
+  const plan = { copy: [], otherFile: [], notInSource: [] };
+  mainRows(target).forEach((row, i) => {
+    const id = String(row[tc.id]).trim();
+    if (!id || String(row[tc.status]).trim() !== 'Accepted' || String(row[tc.s3]).trim()) return;
+    const old = known[id];
+    if (!old) { plan.notInSource.push(id); return; }
+    const driveId = driveFileId(row[tc.finalLink]) || driveFileId(row[tc.fileLink]);
+    if (!driveId || driveId !== old.driveId) { plan.otherFile.push(id); return; }
+    plan.copy.push({ id, url: old.url, row: MAIN_FIRST_ROW + i });
+  });
+  return plan;
+}
+
+function mainRows(main) {
+  return main.getRange(MAIN_FIRST_ROW, 1, Math.max(main.getLastRow() - MAIN_FIRST_ROW + 1, 1), main.getLastColumn()).getValues();
+}
+
 // ---- Log tab -----------------------------------------------------------------------
 
 function logSheet() {
-  const b = book();
+  const b = opsBook(); // in Code.gs: the scripts' own sheet, not the archive
   let s = b.getSheetByName(LOG_TAB);
   if (!s) {
     s = b.insertSheet(LOG_TAB);
