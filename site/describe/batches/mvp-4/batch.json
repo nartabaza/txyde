@@ -1,0 +1,494 @@
+{
+  "batch": "mvp-4",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 555,
+      "title": "National Museum exhibits",
+      "period": "20th",
+      "dateTaken": "2011",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Nalchik",
+      "museum": "National museum of Nalchik",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "From National Museum of Nalchik.",
+      "context": {
+        "other": "National Museum of Nalchik."
+      },
+      "image": "images/555.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/555_KBR_20th_National+Museum+exhibits.JPG"
+    },
+    {
+      "id": 556,
+      "title": "National Museum exhibits",
+      "period": "20th",
+      "dateTaken": "2011",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Nalchik",
+      "museum": "National museum of Nalchik",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "From National Museum of Nalchik.",
+      "context": {
+        "other": "National Museum of Nalchik."
+      },
+      "image": "images/556.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/556_KBR_20th_National+Museum+exhibits.JPG"
+    },
+    {
+      "id": 557,
+      "title": "Poster of participating in WWI",
+      "period": "20th",
+      "dateTaken": "2011",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Nalchik",
+      "museum": "National museum of Nalchik",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "From National Museum of Nalchik.",
+      "context": {
+        "other": "National Museum of Nalchik."
+      },
+      "image": "images/557.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/557_KBR_20th_Poster+of+participating+in+WWI.JPG"
+    },
+    {
+      "id": 558,
+      "title": "National Museum exhibits",
+      "period": "20th",
+      "dateTaken": "2011",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Nalchik",
+      "museum": "National museum of Nalchik",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "From National Museum of Nalchik.",
+      "context": {
+        "other": "National Museum of Nalchik."
+      },
+      "image": "images/558.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/558_KBR_20th_National+Museum+exhibits.JPG"
+    },
+    {
+      "id": 560,
+      "title": "Sultan Aslambekovich Sosnaliyev",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "names": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/560.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/560_ABK_20th_Sultan+Aslambekovich+Sosnaliyev.jpg"
+    },
+    {
+      "id": 561,
+      "title": "Sultan Aslambekovich Sosnaliyev",
+      "period": "20th",
+      "dateTaken": "1992",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "names": "Stanislav Lakoba, a priest Vissarion (Aplia), Sultan Sosnaliev, Vladislav Ardzinba, Said Tarkil",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Abzakh/Abadzekh, Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/561.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/561_ABK_20th_Sultan+Aslambekovich+Sosnaliyev.jpg"
+    },
+    {
+      "id": 562,
+      "title": "Sultan Aslambekovich Sosnaliyev",
+      "period": "20th",
+      "dateTaken": "1992",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "region": "Gudauta District",
+      "sublocality": "Lykhny",
+      "names": "Vladimir Arshba, Isa Arsamikov, Sultan Sosnaliev, David Pilia",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Abzakh/Abadzekh, Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/562.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/562_ABK_20th_Sultan+Aslambekovich+Sosnaliyev.jpg"
+    },
+    {
+      "id": 563,
+      "title": "Sultan Aslambekovich Sosnaliyev",
+      "period": "20th",
+      "dateTaken": "1994",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "region": "Sukhum",
+      "names": "Mussa Daurov, Sultan Sosnaliev, Inver (Beck) Terzi-oglu",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Abzakh/Abadzekh, Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/563.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/563_ABK_20th_Sultan+Aslambekovich+Sosnaliyev.jpg"
+    },
+    {
+      "id": 564,
+      "title": "Sultan Sosnaliyev with Vladislav Ardzinba",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "names": "Sultan Aslambekovich Sosnaliyev and Vladislav Ardzinba",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Abzakh/Abadzekh, Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/564.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/564_ABK_20th_Sultan+Sosnaliyev+with+Vladislav+Ardzinba.jpg"
+    },
+    {
+      "id": 565,
+      "title": "Sultan Sosnaliyev with Vladislav Ardzinba",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "region": "Sukhum",
+      "names": "Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Abzakh/Abadzekh, Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/565.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/565_ABK_nAn_Sultan+Sosnaliyev+with+Vladislav+Ardzinba.jpg"
+    },
+    {
+      "id": 566,
+      "title": "Sultan Sosnaliyev with Vladislav Ardzinba",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "region": "Sukhum",
+      "names": "Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Abzakh/Abadzekh, Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/566.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/566_ABK_nAn_Sultan+Sosnaliyev+with+Vladislav+Ardzinba.jpg"
+    },
+    {
+      "id": 567,
+      "title": "Sultan Aslambekovich Sosnaliyev",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "region": "Sukhum",
+      "names": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/567.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/567_ABK_nAn_Sultan+Aslambekovich+Sosnaliyev.jpg"
+    },
+    {
+      "id": 568,
+      "title": "Sultan Aslambekovich Sosnaliyev",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "names": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/568.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/568_ABK_nAn_Sultan+Aslambekovich+Sosnaliyev.jpg"
+    },
+    {
+      "id": 569,
+      "title": "Sultan Sosnaliyev with his wife",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "names": "Lyubov Nicolaevna Tkhaichuk with her husband Sultan Aslambekovich Sosnaliyev",
+      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
+      "dignitaryBorn": "1942",
+      "dignitaryDied": "2008",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
+      "context": {
+        "other": "Georgian-Abkhazian war"
+      },
+      "image": "images/569.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/569_ABK_nAn_Sultan+Sosnaliyev+with+his+wife.png"
+    },
+    {
+      "id": 572,
+      "title": "Circassia in a map of Max Müller",
+      "period": "19th",
+      "dateTaken": "1854",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "museum": "The University of Chicago Map Collection",
+      "inscription": "Script",
+      "inscriptionLanguage": "English",
+      "notes": "The languages of the seat of war in the East : with a survey of the three families of language, Semitic, Arian, and Turanian / by Max Müller. 2nd ed., with an appendix on the missionary alphabet, and an ethnographical map, drawn by Augustus Petermann. London : Williams and Norgate, 1855.",
+      "context": {
+        "map": "Map to illustrate Professor Max Müller's \"Suggestions\" for the assistance of officers in learning the languages of the seat of war in the East / drawn by Augustus Petermann",
+        "other": "Circassia"
+      },
+      "image": "images/572.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/572_nAn_19th_Circassia+in+a+map+of+Max+Mu%CC%88ller.jpg"
+    },
+    {
+      "id": 573,
+      "title": "Kabardian Kasaev",
+      "period": "19th",
+      "dateTaken": "1890",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Stavropol",
+      "sublocality": "Pyatigorsk",
+      "photographer": "Alexander Karl Engel or Ф.Ордэн",
+      "names": "Kesaev",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "museum": "Museum of Anthropology and Ethnography МАЭ № 1403-78",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "keywords": "profile",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Weapon"
+      },
+      "image": "images/573.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/573_RUS_19th_Kabardian+Kasaev.jpg"
+    },
+    {
+      "id": 574,
+      "title": "Kabardian Kasaev",
+      "period": "19th",
+      "dateTaken": "1890",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Stavropol",
+      "sublocality": "Pyatigorsk",
+      "photographer": "Alexander Karl Engel or Ф.Ордэн",
+      "names": "Kesaev",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "museum": "Museum of Anthropology and Ethnography МАЭ № 1403-79",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "keywords": "profile",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Weapon"
+      },
+      "image": "images/574.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/574_RUS_19th_Kabardian+Kasaev.jpg"
+    },
+    {
+      "id": 582,
+      "title": "Umar Zalimkhanovich Mekerov",
+      "period": "19th",
+      "dateTaken": "1880 - 1891",
+      "dateType": "Estimate",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Umar Zalimkhanovich Mekerov",
+      "dignitaries": "Umar Zalimkhanovich Mekerov",
+      "dignitaryBorn": "1847",
+      "dignitaryDied": "1891",
+      "tribe": "Abazin",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Dagger"
+      },
+      "image": "images/582.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/582_KCHR_19th_Umar+Zalimkhanovich+Mekerov.jpg"
+    },
+    {
+      "id": 583,
+      "title": "Umar Zalimkhanovich Mekerov",
+      "period": "19th",
+      "dateTaken": "1880 - 1891",
+      "dateType": "Estimate",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Umar Zalimkhanovich Mekerov",
+      "dignitaries": "Umar Zalimkhanovich Mekerov",
+      "dignitaryBorn": "1847",
+      "dignitaryDied": "1891",
+      "tribe": "Abazin",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Dagger"
+      },
+      "image": "images/583.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/583_KCHR_19th_Umar+Zalimkhanovich+Mekerov.jpg"
+    },
+    {
+      "id": 584,
+      "title": "Monument of Umar Mekerov",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Umar Zalimkhanovich Mekerov",
+      "dignitaries": "Umar Zalimkhanovich Mekerov",
+      "dignitaryBorn": "1847",
+      "dignitaryDied": "1891",
+      "tribe": "Abazin",
+      "artType": "Statue",
+      "artOwner": "Elburgan village",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "art": "Monument of Umar Mekerov"
+      },
+      "image": "images/584.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/584_KCHR_nAn_Monument+of+Umar+Mekerov.jpg"
+    },
+    {
+      "id": 585,
+      "title": "The house of Umar Mekerov",
+      "period": "20th",
+      "dateTaken": "1910",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Abazinsky District",
+      "sublocality": "Elburgan (Biberdovsky aul)",
+      "tribe": "Abazin",
+      "context": {
+        "place": "Umar Mekerov's house, Biberdovo village, Kuban region",
+        "other": "Chimney"
+      },
+      "image": "images/585.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/585_KCHR_20th_The+house+of+Umar+Mekerov.jpg"
+    },
+    {
+      "id": 587,
+      "title": "Biberdovo village",
+      "period": "19th",
+      "dateTaken": "1890",
+      "dateType": "Estimate",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Abazinsky District",
+      "sublocality": "Elburgan (Biberdovsky aul)",
+      "tribe": "Abazin",
+      "inscription": "Sidenote",
+      "notes": "Biberdovo village, Kuban region, and it's known by the hometown of Umar Mekerov who was able to negotiate to save the residents from the deportation in the Russo-Circassian war",
+      "context": {
+        "place": "Biberdovo village, Kuban region"
+      },
+      "image": "images/587.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/587_KCHR_19th_Biberdovo+village.jpg"
+    },
+    {
+      "id": 612,
+      "title": "Circassian in Turkey",
+      "period": "19th",
+      "dateTaken": "1886",
+      "dateType": "Estimate",
+      "location": "Diaspora",
+      "country": "Türkiye",
+      "photographer": "Vassilaki Kargopoulo",
+      "museum": "Collection Archive for Art and History, Berlin",
+      "book": "Photo-album “SOUVENIR / Mlle G. BOLLÉ / Par Mr et Mme D. N. Camvaco / 1. Janvier 1886”",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/612.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/612_TUR_19th_Circassian+in+Turkey.jpg"
+    },
+    {
+      "id": 626,
+      "title": "Part of wedding rite",
+      "period": "20th",
+      "dateTaken": "1912",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Krasnodar",
+      "locality": "Tuapse",
+      "tribe": "Shapsugh",
+      "museum": "The Russian Museum of Ethnography",
+      "book": "Adyghe Cultural Objects 2016",
+      "notes": "In this ritual the rider should stay on the back of his horse as long as he can while young people are trying to let him down and bothe sides are using long sticks in their fight.",
+      "context": {
+        "ritual": "Part of wedding rite"
+      },
+      "changed": [
+        {
+          "column": "BD",
+          "old": "part of wedding rite",
+          "new": "Part of wedding rite"
+        },
+        {
+          "column": "K",
+          "old": "Russian Museum of Ethnography",
+          "new": "The Russian Museum of Ethnography"
+        }
+      ],
+      "image": "images/626.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/626_RUS_20th_Part+of+wedding+rite.jpg"
+    },
+    {
+      "id": 654,
+      "title": "Bzhegakov sisters",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Adygea",
+      "names": "Bzhegakov sisters",
+      "museum": "National Museum of the Republic of Adygea",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A full-length group photo. The photo features two Circassian women in traditional sai costumes with two girls.",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional female costume",
+        "other": "cabinet card"
+      },
+      "image": "images/654.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/654_ADG_20th_Bzhegakov+sisters.jpg"
+    }
+  ]
+}

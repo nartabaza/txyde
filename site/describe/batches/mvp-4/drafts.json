@@ -1,0 +1,410 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 555,
+      "description": "A display at the National Museum of Nalchik, Kabardino-Balkaria, on the February Revolution of 1917, with the manifesto of the Russian Social Democratic Labour Party, newspapers and photographs. A label notes that in March 1917 the Kabardian peasantry rose against the princes and the Provisional Government, taking back the pastures and lands seized from them after the Zol uprising.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Label reads \"В марте 1917 года кабардинское крестьянство выступило против князей и власти временного правительства, самовольно возвратив себе все пастбища и угодья, захваченные у них в период подавления Зольского восстания\". Also \"Манифестъ Российской Соціалъ-Демократической Рабочей Партіи\", \"Терскія Вѣдомости\" and \"Русское слово: Арестъ Николая II\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Date taken (2011) is when the display was photographed. Anything to add about the display?"
+        }
+      ]
+    },
+    {
+      "id": 556,
+      "description": "A display case at the National Museum of Nalchik, Kabardino-Balkaria, with Russian orders of 1914-1917, among them the Soldier's St George Cross and the Orders of St Anne, St Stanislaus and St Vladimir, World War I badges of Germany, Austria-Hungary and Turkey, a sabre and wartime magazines.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Labels read \"Ордена России (1914-1917 г.г.)\", \"Солдатский Георгиевский крест IV ст., Орден Св. Анны II ст., Орден Св. Станислава II ст., Орден Св. Станислава III ст., Орден Св. Владимира IV ст.\" and \"Знаки Первой мировой войны: Германия, Австро-Венгрия, Турция\"; the magazine is \"Новая Иллюстрація\". The small labels are hard to read."
+        }
+      ]
+    },
+    {
+      "id": 557,
+      "description": "A poster at the National Museum of Nalchik, Kabardino-Balkaria, titled Kabarda and Balkaria during World War I, 1914-1917, with a photograph of soldiers moving artillery along a mountain road on the Turkish front in 1914 and a quotation from Lenin.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Poster reads \"Кабарда и Балкария в период первой мировой войны 1914-1917 гг.\" and \"На турецком фронте. 1914 г.\" (On the Turkish front, 1914); the quotation is signed \"В.И. Ленин\"."
+        }
+      ]
+    },
+    {
+      "id": 558,
+      "description": "A display at the National Museum of Nalchik, Kabardino-Balkaria, on the outbreak of World War I, with 1914 issues of the newspaper Terskaya Zhizn, a photograph of trenches on the Caucasian front in 1914, and a portrait of Captain 1st Rank Mikhail Borisovich Cherkassky, rear admiral and chief of staff of the Baltic Fleet in 1917.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Labels read \"Терская жизнь … Европейская война\", \"В окопах. Кавказский фронт. 1914 г.\" and \"Капитан 1 ранга Михаил Борисович Черкасский. В 1917 г. контр-адмирал, начальник штаба Балтийского флота\"."
+        }
+      ]
+    },
+    {
+      "id": 560,
+      "description": "Sultan Aslambekovich Sosnaliyev (1942-2008) was a Soviet Army officer who served in the Soviet air force for 29 years and retired in 1990 as a colonel; this photograph shows him as a young officer. He became head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the War in Abkhazia began he went there with a group of Kabardian volunteers on 15 August 1992. He was appointed head of staff of the Gudauta-based State Committee of Defence and was one of the planners of the Battle of Gagra. Appointed minister of defence in April 1993 and later given the rank of Major General, he planned the July and September Sukhumi offensives with Sergei Dbar, and on 24-25 March 1994 led the last operation of the war, the capture of the village of Lata in the Kodori Valley. He was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The notes' \"victorious Battle of Gagra\" is written without \"victorious\", to keep it neutral; \"mister of Defence\" corrected to minister."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the photograph?"
+        }
+      ]
+    },
+    {
+      "id": 561,
+      "description": "A 1992 photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev with two other men in camouflage uniform at a table with maps. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "text": "The names column lists five people (Stanislav Lakoba, a priest Vissarion (Aplia), Sultan Sosnaliev, Vladislav Ardzinba, Said Tarkil), but the photo shows three men. Those five names fit the photo of ID 564. The draft names only Sosnaliyev."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names and positions of the three men?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 562,
+      "description": "A 1992 photograph from Lykhny, Abkhazia, featuring Vladimir Arshba, Isa Arsamikov, Sultan Sosnaliyev and David Pilia in camouflage uniform in front of a crowd. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": false,
+          "text": "Named without positions, since the order of the names column is not known to be left to right."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Sosnaliyev is spelled as in the title; the names column has Sosnaliev."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 563,
+      "description": "A 1994 photograph from Sukhum, Abkhazia, featuring Mussa Daurov, Sultan Sosnaliyev and Inver (Beck) Terzi-oglu. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": false,
+          "text": "Named without positions; the man in the middle wears a general's uniform."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 564,
+      "description": "A photograph from Abkhazia featuring Sultan Sosnaliyev and Vladislav Ardzinba with three other men, among them a priest and an officer in uniform, standing at a table laid with food. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The names column of ID 561 (Stanislav Lakoba, a priest Vissarion (Aplia), Sultan Sosnaliev, Vladislav Ardzinba, Said Tarkil) fits the five people in this photo."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year, and the names of the other three men?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 565,
+      "description": "A photograph from Sukhum, Abkhazia, featuring Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev talking across a table with microphones. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year, and which of them is which?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 566,
+      "description": "A photograph from Sukhum, Abkhazia, featuring Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev, one of them wearing an order on a red ribbon. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year, the occasion, and which of them is which?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 567,
+      "description": "A photograph from Sukhum, Abkhazia, featuring Sultan Aslambekovich Sosnaliyev (1942-2008) in a general's uniform at his desk, with the flag of Abkhazia. He went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The flags are identified as Abkhazia's from what is visible."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the photograph?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 568,
+      "description": "A photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev (1942-2008) speaking at a microphone. He went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year and occasion?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 569,
+      "description": "A photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev (1942-2008) in military uniform with his wife, Lyubov Nicolaevna Tkhaichuk. He was a Soviet air force officer who went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the photograph?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background shortened from the notes; the full version is on ID 560."
+        }
+      ]
+    },
+    {
+      "id": 572,
+      "description": "A map drawn by Augustus Petermann, dating to 1854, titled Map to Illustrate Professor Max Müller's \"Suggestions\" for the Assistance of Officers in Learning the Languages of the Seat of War in the East, showing the languages spoken from Central Europe to the Caucasus, including Circassia. It is kept in the University of Chicago Map Collection.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Map reads \"Map to illustrate Professor Max Müller's 'Suggestions' for the assistance of Officers in learning the Languages of the Seat of War in the East. Drawn by Augustus Petermann. 1854.\" The book it was published in (London, 1855) is left out, as book titles are."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "How is Circassia named on the map? The small print near the Caucasus is hard to read; the style guide wants map names copied as printed."
+        }
+      ]
+    },
+    {
+      "id": 573,
+      "description": "An 1890 photograph by Alexander Karl Engel from Pyatigorsk, Russia, featuring Kasaev, a Kabardian prince, in Circassian traditional male costume, seated in profile. The photograph is kept at the Museum of Anthropology and Ethnography (MAE No. 1403-78).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"№ 11. Князь Касай, (Кабардинецъ).\" (No. 11. Prince Kasai, Kabardian), \"Кавказкие Виды\" and \"Фотографъ А. Энгель\". \"Prince\" comes from it, and the photographer field's \"or Ф.Ордэн\" is dropped."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Kasaev as in the title; the names column has Kesaev and the caption Kasai."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 574 is the same man from the same sitting."
+        }
+      ]
+    },
+    {
+      "id": 574,
+      "description": "An 1890 photograph by Alexander Karl Engel from Pyatigorsk, Russia, featuring Kasaev, a Kabardian prince, in Circassian traditional male costume, seated in profile with his dagger. The photograph is kept at the Museum of Anthropology and Ethnography (MAE No. 1403-79).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Print reads \"Кавказъ №1853. Черкесы.\" (Caucasus No. 1853. Circassians). \"Prince\" comes from the caption of ID 573, the same sitting."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Kasaev as in the title; the names column has Kesaev."
+        }
+      ]
+    },
+    {
+      "id": 582,
+      "description": "A photograph dating approximately to 1880 - 1891, from Karachay-Cherkessia, featuring Umar Zalimkhanovich Mekerov (1847-1891) in Circassian traditional male costume, seated with a cane and a dagger. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption in Turkish reads \"AZIZ MERER'IN BABASI KUBAN NAIBI ÖMER MERER\" (Ömer Merer, naib of Kuban, father of Aziz Merer). The draft keeps the title's name; the caption's is the family's name in Türkiye, perhaps."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The last sentence comes from the notes of ID 587 (Biberdovo village)."
+        }
+      ]
+    },
+    {
+      "id": 583,
+      "description": "A photograph dating approximately to 1880 - 1891, from Karachay-Cherkessia, featuring Umar Zalimkhanovich Mekerov (1847-1891) in Circassian traditional male costume with shoulder straps and a dagger, wearing an embroidered cap. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The last sentence comes from the notes of ID 587 (Biberdovo village)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The cap is embroidered with lettering. What does it say?"
+        }
+      ]
+    },
+    {
+      "id": 584,
+      "description": "A bust of Umar Zalimkhanovich Mekerov (1847-1891) on a stone plinth in Elburgan, Karachay-Cherkessia. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Plaque reads \"УМАР МИКЕРОВ\" (Umar Mikerov); the draft uses the title's Mekerov."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The last sentence comes from the notes of ID 587 (Biberdovo village)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the monument and of the photograph?"
+        }
+      ]
+    },
+    {
+      "id": 585,
+      "description": "A 1910 photograph from Biberdovo village (Elburgan), Karachay-Cherkessia, showing the house of Umar Mekerov, with its tall chimneys and a group of people standing in front of it.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The place is named as in the category note (\"Umar Mekerov's house, Biberdovo village, Kuban region\") with the present-day name from the sub-locality."
+        }
+      ]
+    },
+    {
+      "id": 587,
+      "description": "A postcard from around 1890 showing Biberdovo village (Elburgan), Kuban region, now in Karachay-Cherkessia, the hometown of Umar Mekerov, who negotiated to save its residents from deportation in the Russo-Circassian war.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Postcard reads \"КАВКАЗЪ.—CAUCASE. № 2. Кубанская область. Бибердовскій аулъ.\" (Caucasus No. 2. Kuban region. Biberdovsky aul). Matches the notes."
+        }
+      ]
+    },
+    {
+      "id": 612,
+      "description": "A photograph from around 1886 by Vassilaki Kargopoulo, from Türkiye, in the Circassian diaspora, featuring a group of Circassian men in Circassian traditional male costume in front of a stone building. The photograph is kept at the Collection Archive for Art and History, Berlin.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The photo album it comes from (book field) is left out, as book titles are."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Where in Türkiye, and who are the men? No notes."
+        }
+      ]
+    },
+    {
+      "id": 626,
+      "description": "A 1912 photograph from Tuapse, Russia, showing part of a Shapsugh wedding rite, in which a rider tries to stay on his horse as long as he can while young people try to bring him down, both sides fighting with long sticks. The photograph is kept at the Russian Museum of Ethnography.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided changes to the title and museum (\"Part of wedding rite\", \"The Russian Museum of Ethnography\"), not yet in the sheet."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Shapsugh as in the tribe column; the spelling question (Shapsug/Shapsugh) is open."
+        }
+      ]
+    },
+    {
+      "id": 654,
+      "description": "A 20th-century photograph from Adygea featuring the Bzhegakov sisters, two women in sai (Circassian traditional costume), with two girls. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Cabinet Portrait\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "First names, year, and which woman is which?"
+        }
+      ]
+    }
+  ]
+}
