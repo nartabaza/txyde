@@ -1,0 +1,391 @@
+{
+  "batch": "mvp-7",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 881,
+      "title": "Circassian of Kfar Kama",
+      "period": "20th",
+      "dateTaken": "1960",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Israel",
+      "sublocality": "Kfar Kama",
+      "photographer": "Boris Carmi",
+      "names": "Kheraldin and Husen Tyhaukhue and Shebub in the middle",
+      "notes": "Kheraldin was the mayor of Kfar Kama at that time and he has a son (Ahmad)",
+      "changed": [
+        {
+          "column": "CL",
+          "old": "Circassian of Kfar kama",
+          "new": "Circassian of Kfar Kama"
+        },
+        {
+          "column": "CM",
+          "old": "Kheraldin was the mayor of Kfar kama at that time and he has a son (Ahmad)",
+          "new": "Kheraldin was the mayor of Kfar Kama at that time and he has a son (Ahmad)"
+        }
+      ],
+      "image": "images/881.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/881_ISR_20th_Circassian+of+Kfar+kama.jpg"
+    },
+    {
+      "id": 895,
+      "title": "Abkhazian senior",
+      "period": "20th",
+      "dateTaken": "1939",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "photographer": "Arkady Shaikhet",
+      "tribe": "Abkhaz",
+      "keywords": "Headband",
+      "context": {
+        "fashion": "Abkhazian headband",
+        "other": "profile view"
+      },
+      "image": "images/895.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/895_ABK_20th_Abkhazian+senior.jpg"
+    },
+    {
+      "id": 898,
+      "title": "Chapshe",
+      "period": "20th",
+      "dateTaken": "1927",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Shovgenovsky District",
+      "sublocality": "Hakurynehebl",
+      "photographer": "V. Kanatov",
+      "names": "Lying down is Talib Khataovich Kubov, Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\" Khadjikhan Shalikhovna",
+      "originalNames": "КӀапщэ",
+      "keywords": "Azze the healer, \"Dae\" a young woman who cares for the patient until recovery, plowshare and a hammer, neckless",
+      "notes": "One of the rituals when a person gets sick is that people visit and play music, sing, and play games in merrying atmosphere, believing hat helps the ill to recover quickly and show the respect and hostality to the mighty (lord) of sickness and health (Sozeresh). Residents of the Circassian village of Khakurinokhabl perform a traditional healing ritual, \"Klapshch,\" in connection with a broken leg sustained by 15-year-old rider Talib Kubov during a race. Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\"—a young woman who cares for the patient until recovery—Khadjikhan Shalikhovna Meretukova. On the ground in front of the patient's bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "context": {
+        "house": "Outside",
+        "ritual": "Chapshe",
+        "fashion": "Traditional male costume",
+        "instrument": "Accordion (pshine)"
+      },
+      "changed": [
+        {
+          "column": "BB",
+          "old": "outside",
+          "new": "Outside"
+        }
+      ],
+      "image": "images/898.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/898_ADG_20th_Chapshe.jpg"
+    },
+    {
+      "id": 900,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "dateTaken": "1920 - 1930",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva with family members. Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/900.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/900_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 901,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "dateTaken": "1930",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva and her husband Kaplan Dzyba",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva and her husband Kaplan Dzyba. Zuli Yerizheva was a celebrated Abazin accordionist",
+      "image": "images/901.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/901_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 902,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/902.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/902_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 903,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva and her son Georgy Dzyba",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva with her son Georgy Dzyba. Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/903.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/903_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 904,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "photographer": "Kostya Shkhagoshev",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/904.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/904_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.png"
+    },
+    {
+      "id": 905,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "dateTaken": "1950",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Moscow",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "place": "The red square"
+      },
+      "image": "images/905.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/905_RUS_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 906,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva in the center",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/906.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/906_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 907,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "dateTaken": "1950",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva the forth sitting",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/907.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/907_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 908,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/908.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/908_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 909,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/909.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/909_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 910,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/910.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/910_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 911,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "context": {
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/911.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/911_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 912,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "dateTaken": "1980 - 1989",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Zuli Yerizheva with her granddaughter",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "image": "images/912.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/912_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 913,
+      "title": "Zuli Dzhambotovna Yerizheva",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "dignitaries": "Zuli Dzhambotovna Yerizheva",
+      "dignitaryBorn": "1912",
+      "dignitaryDied": "1989",
+      "tribe": "Abazin",
+      "notes": "Memorial plaque of Zuli Dzhambotovna Yerizheva on her house in Psyzh",
+      "image": "images/913.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/913_KCHR_20th_Zuli+Dzhambotovna+Yerizheva.jpg"
+    },
+    {
+      "id": 961,
+      "title": "Syrian president Ahmad Nami",
+      "period": "20th",
+      "dateTaken": "1926",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Syria",
+      "region": "Damascus",
+      "names": "Ahmad Nami",
+      "dignitaries": "Ahmad Nami",
+      "dignitaryBorn": "1873",
+      "dignitaryDied": "1963",
+      "book": "Almusawar magazine, Cairo, Issue No 90",
+      "notes": "Ahmad Ibrahim Fakhri Nami (Damat Ahmet Nami). Married to Aysha, the daughter of Ottoman Sultan Abdul Hamid II. He was a prominent political figure who served as the second President of Syria and its fifth Prime Minister.",
+      "context": {
+        "other": "President"
+      },
+      "image": "images/961.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/961_SYR_20th_Syrian+president+Ahmad+Nami.jpg"
+    },
+    {
+      "id": 962,
+      "title": "Syrian president Ahmad Nami",
+      "period": "20th",
+      "dateTaken": "1926",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Syria",
+      "region": "Damascus",
+      "names": "Ahmad Nami in the center",
+      "dignitaries": "Ahmad Nami",
+      "dignitaryBorn": "1873",
+      "dignitaryDied": "1963",
+      "book": "Almusawar magazine, Cairo, Issue No 83",
+      "notes": "Ahmad Nami is standing in the center among his government. Ahmad Ibrahim Fakhri Nami (Damat Ahmet Nami). Married to Aysha, the daughter of Ottoman Sultan Abdul Hamid II. He was a prominent political figure who served as the second President of Syria and its fifth Prime Minister.",
+      "context": {
+        "other": "President"
+      },
+      "image": "images/962.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/962_SYR_20th_Syrian+president+Ahmad+Nami.jpg"
+    },
+    {
+      "id": 963,
+      "title": "A Circassian in front of Jerash colonnade",
+      "period": "19th",
+      "dateTaken": "1867 - 1899",
+      "location": "Diaspora",
+      "country": "Jordan",
+      "region": "Jerash",
+      "photographer": "Félix Bonfils (Maison Bonfils)",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "French",
+      "notes": "Titled Extrémité nord de la grande colonnade.--Djerach The north-end of the grand colonnade / / Bonfils. It shows the northern end of the colonnaded street in the ancient city of Jerash",
+      "image": "images/963.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/963_JRD_19th_A+Circassian+in+front+of+Jerash+colonnade.jpg"
+    }
+  ]
+}

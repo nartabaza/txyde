@@ -1,0 +1,427 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 213,
+      "description": "A 1940 photograph from Quneitra, Syria, in the Circassian diaspora, showing the music band of the Adyghe School with its drums, together with Akef Sharif Khonagua and Ismael Anzor. The school was established in 1932 and continued operating until 1942. It was the first Circassian elementary school in the diaspora where the entire curriculum was taught in the Circassian language, except for Arabic language classes.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption on the mount reads \"القنيطرة - ١٩٤٠ / الفرقة الموسيقية للمدرسة الأديكية\" (Quneitra - 1940 / the music band of the Adyghe School). Matches the date taken and the title."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "No researcher notes. Background sentences reused from the approved description of ID 7 (same title), as on ID 215."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 1170 in this batch gives 1934 as the founding year; that clash is raised on ID 1170."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which of the men are Akef Sharif Khonagua and Ismael Anzor? Three men in suits sit and stand in the middle of the group. The draft names them without positions."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Akef Sharif Khonagua is spelled as in the names field; the approved description of ID 66 has Akeff Khonako (decided: keep)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the place category (Qunaitra → Quneitra), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the fashion category (Traditional male Adyghe school costume → Traditional male Adyghe School costume), not yet in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1170,
+      "description": "A 20th-century photograph from Quneitra, Syria, in the Circassian diaspora, showing students of the Adyghe School performing physical exercises outdoors in a stone-walled field. The school was established in 1934 under the leadership of Amin Samkough. As the first Circassian school in the Golan Heights, it taught primary education, sports and traditional heritage while preserving the native Adyghebze language.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "text": "The notes say the school was established in 1934; the approved descriptions of IDs 7 and 215 say 1932 (open until 1942). Which year is right?"
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Amin Samkough is spelled as in the notes; ID 221's title has Amin Ayob Samgugh."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Exact year of the photograph?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the place category (Qunaitra → Quneitra), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the fashion category (Traditional male and female Adyghe school costume → Traditional male and female Adyghe School costume), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the notes (Adyghe school → Adyghe School), not yet in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 230,
+      "description": "A 20th-century photograph from Syria, in the Circassian diaspora, showing a large group of men of the Cherkess Squadron in the Circassian traditional male costume, with three men in light uniforms seated in the centre and bugles and pennants laid in front. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526 (Circassian Squadron in Syria), as on the other squadron photos."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed. Is this the squadron's band? Many of the men wear medals."
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "description": "A 20th-century photograph from Damascus, Syria, in the Circassian diaspora, showing mounted Circassian troops during the French mandate with Philibert Collet, commander of the Circassian Cavalry. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same image as ID 1142 (identical file), which has another title (Circassian Cavalry Squadron in Syria), date taken 1922 - 1946 instead of 1922 -, and no notes. Keep both, and which title and date?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Date taken reads \"1922 -\" (decided: keep); the draft uses \"20th-century\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which rider is Philibert Collet? Possibly the man in the light kepi and uniform in the centre. The draft names him without a position."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526 (Circassian Squadron in Syria); the sentence on Collet is left out, as the notes already name him."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the keywords column AM (horses → Horse), not yet in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1138,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, featuring Mohamad Salim Safar Baktamar on horseback with Jankari Shkai standing on his shoulders holding a lance, both of the Circassian Cavalry Squadron in the Circassian traditional male costume. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": false,
+          "text": "The names field reads \"Sitting: Mohamad Salim Safar Baktamar, and standing: Jankari Shkai\"; the draft reads sitting as on horseback and standing as on his shoulders."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 1139 shows the same act with Baktamar on a dark horse and two more men; this one is a different photograph (white horse)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526 (Circassian Squadron in Syria), as on the other squadron photos."
+        }
+      ]
+    },
+    {
+      "id": 1139,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, featuring Mohamad Salim Safar Baktamar on horseback with a man standing on his shoulders holding a lance, and Jawad Talostan Anzor (1900-1948) standing on the right, with a fourth man standing on the left, all of the Circassian Cavalry Squadron. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": false,
+          "text": "The names field reads \"Sitting: Mohamad Salim Safar Baktamar, andon the right Jawad Anzor\"; the draft reads sitting as on horseback."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Jawad Talostan Anzor is written as in the dignitaries field; the names field has Jawad Anzor."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the man on his shoulders and the man on the left? ID 1138 names Jankari Shkai on the shoulders in the same act."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526 (Circassian Squadron in Syria), as on the other squadron photos."
+        }
+      ]
+    },
+    {
+      "id": 1142,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing a line of mounted riders of the Circassian Cavalry Squadron in the Circassian traditional male costume, with a rider in a light uniform and kepi in the centre. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same image as ID 231 (identical file), titled Cherkess Squadron, dated \"1922 -\", with notes placing it in Damascus during the French mandate with Philibert Collet. Keep both, and which title, date and place?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: exact year, place, occasion and names still needed. Is the rider in the light kepi a French officer?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526 (Circassian Squadron in Syria), as on the other squadron photos."
+        }
+      ]
+    },
+    {
+      "id": 1147,
+      "description": "A photograph dating to 1923 - 1946 from Syria, in the Circassian diaspora, featuring four men of the Circassian Cavalry Squadron in uniform and fur hats, posing with a machine gun. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and place still needed. Date taken starts at 1923, the other squadron photos at 1922: is 1923 intended?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526 (Circassian Squadron in Syria), as on the other squadron photos."
+        }
+      ]
+    },
+    {
+      "id": 308,
+      "description": "A 1908 photograph from Krasnodar, Russia, featuring Fatima Natyrbova (Sheretlukova) (1890-1983) in Circassian traditional costume. She took part in the Circassian charity evening in Ekaterinodar (Krasnodar city) in 1908, where she was introduced to her future husband Kutchuk Natyrbov, and they married in 1909. In 1919 they moved to the Ottoman Empire, where she established the Circassian Woman Committee and helped refugees. In 1923 she moved to the USA with her husband, four children and two sisters, and continued her activism for the Circassians until she passed away.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Was this photograph taken at the 1908 charity evening? Date taken is 1908; the draft does not say so."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 309 shows the dress she wore at the charity evening."
+        }
+      ]
+    },
+    {
+      "id": 309,
+      "description": "The Circassian traditional costume that Fatima Natyrbova (Sheretlukova) wore at the Circassian charity evening in Ekaterinodar (Krasnodar city), shown with a veil on a dress form.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Where is the dress kept now? A museum? The dress form is labelled \"WOLF … U.S.A.\" (a maker's label)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the charity evening: 1908, as in the notes of ID 308? The draft leaves it out."
+        }
+      ]
+    },
+    {
+      "id": 232,
+      "description": "A photograph dating to 1870 - 1889 from Kabardino-Balkaria, featuring an elderly Kabardian man in the Circassian traditional male costume with a dagger at his belt, held at the Museum of Anthropology and Ethnography, St. Petersburg (Kunstkamera).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption under the photograph reads \"Кабардинецъ Kabardiner\" (Kabardian man), and the print is numbered \"92.\". Matches the title."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the man?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is the photograph itself kept at the Museum of Anthropology and Ethnography (Kunstkamera)? Any inventory number?"
+        }
+      ]
+    },
+    {
+      "id": 994,
+      "description": "A photograph from around 1890, from Ulap, Adygea, featuring Lyubov Edygovna Dokshokova, née Shekhova, from the village, in Circassian traditional costume, held at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Village spelled Ulap, as in the sub-locality; the notes have Ulyap."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The fashion category reads \"Traditional male costume\", but she wears the female costume (the ornaments category has \"Traditional female costume\"). The draft follows the image."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is the photograph itself kept at the National Museum of the Republic of Adygea?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the ornaments category (Traditional female costume, → Traditional female costume), not yet in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "description": "A 19th-century studio photograph by Dmitry Ivanovich Yermakov, featuring a young Kabardian girl in Circassian traditional costume, in profile. The photograph may have been taken in Yermakov's own studio in Tbilisi.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 1005 (same pose, folds and caption; another scan), and as IDs 1006 and 1007 from round 5. Keep all?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"14683. Кабардинка дѣвушка 1291.\" (14683. Kabardian girl 1291). Matches the title."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Where was it taken? The country field says Kabardino-Balkaria; the notes say it could have been taken in Tbilisi. The draft gives no place in the opening."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Photographer written Yermakov, as in the photographer field; the notes have Ermakov."
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "description": "A 19th-century studio photograph by Dmitry Ivanovich Yermakov, featuring a young Kabardian girl in Circassian traditional costume, in profile. The photograph may have been taken in Yermakov's own studio in Tbilisi.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 1004 (same pose, folds and caption; another scan), and as IDs 1006 and 1007 from round 5. Keep all?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"14683. Кабардинка дѣвушка 1291.\" (14683. Kabardian girl 1291). Matches the title. Watermark at top right in Georgian: \"ეროვნული ბიბლიოთეკა\" (National Library)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Where was it taken? The country field says Kabardino-Balkaria; the notes say it could have been taken in Tbilisi. The draft gives no place in the opening."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Photographer written Yermakov, as in the photographer field; the notes have Ermakov."
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "description": "A 1909 photograph from Tugurgoi, Adygea, showing a wedding in the village, with an older man and women in Circassian traditional costume and white veils. The series was rescued and compiled for the public by the archival historian and collector Boris Nikolaevich Ustinov.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Village spelled Tugurgoi, as in the sub-locality; the title and notes have Tugurgoy."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Ustinov's book (The History of Kuban Photography: 1860–1917, История Кубанской фотографии, 2013) is left out, as book titles do not go in the description."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is the woman in the centre with the long white veil the bride?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the ornaments category (Traditional female costume, → Traditional female costume), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the ritual category (wedding → Wedding), not yet in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "description": "A 1909 photograph from Tugurgoi, Adygea, showing wedding guests, women in Circassian traditional costume and white veils and men beside a horse-drawn carriage. The series was rescued and compiled for the public by the archival historian and collector Boris Nikolaevich Ustinov. The photograph is listed among the collections of the E.D. Felitsyn Krasnodar State Historical and Archaeological Museum-Reserve.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Printed caption at the bottom, cut off on both sides, reads \"…909. Аулъ Тугургой близъ г. Екатеринодара. Выход…\" (…909. Aul Tugurgoy near the town of Ekaterinodar. Exit/Procession…). Matches the date taken and the place."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Village spelled Tugurgoi, as in the sub-locality; the title, notes and caption have Tugurgoy."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Ustinov's book (The History of Kuban Photography: 1860–1917, История Кубанской фотографии, 2013) is left out, as book titles do not go in the description."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the ritual category (wedding → Wedding), not yet in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1015,
+      "description": "A photograph dating to 1935 - 1936 from Adygea, showing a woman and a man of the Nalmes Ensemble dancing in a dance circle (Dzhegu) to an accordion (pshine). The group was officially organized and consolidated in 1936. Its early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 1016 (this one is cropped tighter and retouched). Their dates differ: \"1935 - 1936\" here, \"1936 - 1936\" in ID 1016. Keep both, and which date?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the dancers and the accordion player?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the ornaments category (Traditional female costume, → Traditional female costume), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the dance category (dance circle (Dzhegu) → Dance circle (Dzhegu)), not yet in the sheet."
+        }
+      ]
+    }
+  ]
+}

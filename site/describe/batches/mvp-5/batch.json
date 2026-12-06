@@ -1,0 +1,474 @@
+{
+  "batch": "mvp-5",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 671,
+      "title": "Abkhazian man",
+      "period": "19th",
+      "dateTaken": "1870",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "tribe": "Abkhaz",
+      "artType": "Lithograph",
+      "creator": "Vasily Vereshchagin",
+      "artDate": "1870",
+      "book": "from Il Giro del mondo (World Tour), Journal of geography, travel and costumes, Volume IV, Issue 3, January 20, 1870. and another publishing The Universal Geography by Élisée Reclus.",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "French",
+      "notes": "Abkhazia man, drawing by Vasily Vereshchagin from Travel in Transcaucasia 1864-1865, by Vasily Vereshchagin (1842-1904), from Il Giro del mondo (World Tour), Journal of geography, travel and costumes, Volume IV, Issue 3, January 20, 1870. The engraving was created by Morice, and it has some other identical publishings in1877 (Peoples of Russia) and 1885 without the original signiture and with side notes (Fig 25 Abkhasian Type). Abkhazian hairstyles were both a distinctive military sign of Abkhazian men, demonstrating their readiness to fulfill their military duty, and also an indicator of the independent social status of the owner of such a hairstyle.",
+      "context": {
+        "art": "The engraving was created by Morice",
+        "other": "Hairstyle"
+      },
+      "image": "images/671.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/671_ABK_19th_Abkhazian+man.png"
+    },
+    {
+      "id": 679,
+      "title": "Khadzhimukov family",
+      "period": "20th",
+      "dateTaken": "1930",
+      "location": "Homeland",
+      "country": "Adygea",
+      "notes": "Two sisters",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional female costume",
+        "other": "Family"
+      },
+      "image": "images/679.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/679_ADG_20th_Khadzhimukov+family.jpg"
+    },
+    {
+      "id": 699,
+      "title": "Abkhazians",
+      "period": "19th",
+      "dateTaken": "1870 - 1886",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "photographer": "George Kennan",
+      "tribe": "Abkhaz",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "African, Afro-Abkhazian,"
+      },
+      "image": "images/699.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/699_ABK_19th_Abkhazians.jpg"
+    },
+    {
+      "id": 701,
+      "title": "Abkhazian children",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "names": "Nutsa Abash, Shamil Chanba and Tsiba Chanba",
+      "tribe": "Abkhaz",
+      "book": "https://www.loc.gov/resource/sn82015425/1936-12-26/ed-1/?sp=3&st=image&r=0.626,0.114,0.471,0.382,0",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "context": {
+        "other": "African, Afro-Abkhazian,"
+      },
+      "image": "images/701.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/701_ABK_20th_Abkhazian+children.jpg"
+    },
+    {
+      "id": 713,
+      "title": "Portrait of a Kabardian Prince",
+      "period": "19th",
+      "dateTaken": "1888",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "region": "Sukhum",
+      "tribe": "Abkhaz",
+      "artType": "Painting",
+      "creator": "Ilya Repin",
+      "artDate": "1888",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "the painting is mentioned as Abkhaz or handsome Abkhaz in some unofficial sources and it probably it is about an Abkhazian person while it was painted in Sukhum but we are using the official name",
+      "context": {
+        "art": "Oil on canvas on board",
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/713.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/713_ABK_19th_Portrait+of+a+Kabardian+Prince.jpg"
+    },
+    {
+      "id": 715,
+      "title": "The Adyg Soviet Party school",
+      "period": "20th",
+      "dateTaken": "1926",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Krasnodar",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "a Soviet literacy school in Krasnodar, Adygean Soviet Party School, the education of Circassian female students.",
+      "context": {
+        "other": "Education, School,"
+      },
+      "image": "images/715.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/715_RUS_20th_The+Adyg+Soviet+Party+school.jpg"
+    },
+    {
+      "id": 730,
+      "title": "Kuratse Kashirgova",
+      "period": "20th",
+      "dateTaken": "1931",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "names": "Standing: Qazi Mamysh, Syzhazhe Qylshykue and Shogen Asaad, Sitting: Qaziev Bilal, Kashirgova Kuratse, Tabukhava K., Khazhkhuzheva Kh., Amshokov Mukhtar.",
+      "originalNames": "Кураца Измаиловна Каширгова",
+      "dignitaries": "Kashirgova Kuratse",
+      "dignitaryBorn": "1899",
+      "dignitaryDied": "1974",
+      "notes": "Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR.In November 1931, Kuratse Kashirgova took part in the first Kabardino-Balkarian Regional Olympiad of Arts of Mountain Peoples, and it's interesting that in the photo you can see also the great traditional musician Qazi Mamysh, Syjaje Qylshukue and Shogen Asaad",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "instrument": "Pshine"
+      },
+      "changed": [
+        {
+          "column": "BW",
+          "old": "pshine",
+          "new": "Pshine"
+        }
+      ],
+      "image": "images/730.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/730_KBR_20th_Kuratse+Kashirgova.jpg"
+    },
+    {
+      "id": 731,
+      "title": "Kuratse Kashirgova",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "names": "A. Isakov, T. Ashurov, Kashirgova Kuratse",
+      "originalNames": "Кураца Измаиловна Каширгова",
+      "dignitaries": "Kashirgova Kuratse",
+      "dignitaryBorn": "1899",
+      "dignitaryDied": "1974",
+      "book": "https://smikbr.ru/arhiv/2024/kbp/01/18.pdf",
+      "notes": "Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "instrument": "Pshine"
+      },
+      "changed": [
+        {
+          "column": "BW",
+          "old": "pshine",
+          "new": "Pshine"
+        }
+      ],
+      "image": "images/731.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/731_KBR_20th_Kuratse+Kashirgova.jpg"
+    },
+    {
+      "id": 734,
+      "title": "Kuratse Kashirgova",
+      "period": "20th",
+      "dateTaken": "1949",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "names": "Sitting in the middle Kuratse Kashirgova and Standing in the middle A. Pokrovsky",
+      "originalNames": "Кураца Измаиловна Каширгова",
+      "dignitaries": "Kashirgova Kuratse",
+      "dignitaryBorn": "1899",
+      "dignitaryDied": "1974",
+      "notes": "Kuratse Kashirgova and A. Pokrovsky in a group with the Song and Dance Ensemble. 1949",
+      "context": {
+        "fashion": "Traditional male and female costumes"
+      },
+      "image": "images/734.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/734_KBR_20th_Kuratse+Kashirgova.jpg"
+    },
+    {
+      "id": 735,
+      "title": "Kuratse Kashirgova",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "names": "Kashirgova Kuratse",
+      "originalNames": "Кураца Измаиловна Каширгова",
+      "dignitaries": "Kashirgova Kuratse",
+      "dignitaryBorn": "1899",
+      "dignitaryDied": "1974",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR",
+      "image": "images/735.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/735_KBR_20th_Kuratse+Kashirgova.jpg"
+    },
+    {
+      "id": 751,
+      "title": "The horseman",
+      "period": "19th",
+      "dateTaken": "1823",
+      "location": "Homeland",
+      "artType": "Painting",
+      "creator": "Alexander Orlowski",
+      "artDate": "1823",
+      "artOwner": "Krasnoyarsk Art Museum",
+      "museum": "Krasnoyarsk Art Museum",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Weapons"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/751.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/751_nAn_19th_The+horseman.jpg"
+    },
+    {
+      "id": 752,
+      "title": "Cherkess on a grey horse",
+      "period": "19th",
+      "dateTaken": "1828",
+      "location": "Homeland",
+      "artType": "Painting",
+      "creator": "Alexander Orlowski",
+      "artDate": "1828",
+      "artOwner": "The National Museum in Krakow",
+      "museum": "The National Museum in Krakow, Object number: MNK XX-k-2009",
+      "context": {
+        "art": "glass film / negatives (photographs)",
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Weapons"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/752.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/752_nAn_19th_Cherkess+on+a+grey+horse.jpg"
+    },
+    {
+      "id": 754,
+      "title": "Circassian on a Horse",
+      "period": "19th",
+      "dateTaken": "1816",
+      "location": "Homeland",
+      "artType": "Painting",
+      "artDate": "1816",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Weapons"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/754.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/754_nAn_19th_Circassian+on+a+Horse.jpg"
+    },
+    {
+      "id": 756,
+      "title": "Caucasian Horseman",
+      "period": "19th",
+      "dateTaken": "1814",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "artType": "Painting",
+      "creator": "Alexander Orlowski",
+      "artDate": "1814",
+      "artOwner": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+      "museum": "Dagestan Museum of Fine Arts named after P.S. Gamzatova",
+      "context": {
+        "art": "Paper pasted on cardboard, watercolour, ceruse",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "changed": [
+        {
+          "column": "K",
+          "old": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+          "new": "Dagestan Museum of Fine Arts named after P.S. Gamzatova"
+        }
+      ],
+      "image": "images/756.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/756_nAn_19th_Caucasian+Horseman.jpg"
+    },
+    {
+      "id": 757,
+      "title": "Caucasian Horseman",
+      "period": "19th",
+      "dateTaken": "1814",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "artType": "Painting",
+      "creator": "Alexander Orlowski",
+      "artDate": "1814",
+      "artOwner": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+      "museum": "Dagestan Museum of Fine Arts named after P.S. Gamzatova",
+      "inscription": "Watermark",
+      "inscriptionLanguage": "English",
+      "context": {
+        "art": "Paper pasted on cardboard, watercolour, ceruse",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "changed": [
+        {
+          "column": "K",
+          "old": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+          "new": "Dagestan Museum of Fine Arts named after P.S. Gamzatova"
+        }
+      ],
+      "image": "images/757.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/757_nAn_19th_Caucasian+Horseman.jpg"
+    },
+    {
+      "id": 771,
+      "title": "Circassian Cavalryman",
+      "period": "19th",
+      "dateTaken": "1857",
+      "location": "Homeland",
+      "artType": "Painting",
+      "creator": "Franz Krüger",
+      "artDate": "1857",
+      "artOwner": "State Museum of Berlin",
+      "book": "State Museum of Berlin",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "German",
+      "notes": "And it is named Tscherkesse as well. This drawing may have been one of Franz Krüger last unfinished studies, but the original sketches for this study could actually date back to his last trip in 1851,",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Sketch, Weapons,"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/771.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/771_nAn_19th_Circassian+Cavalryman.jpg"
+    },
+    {
+      "id": 772,
+      "title": "Russian Guards in Tsarskoye Selo",
+      "period": "19th",
+      "dateTaken": "1832 - 1842",
+      "location": "Diaspora",
+      "country": "Russia",
+      "artType": "Painting",
+      "creator": "Franz Krüger",
+      "artDate": "1832",
+      "artOwner": "Alexander Palace, city Pushkin.",
+      "book": "Portrait Hall of the Alexander Palace, city Pushkin.",
+      "notes": "There are two Circassian cavalrymen with different attires",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Military, Weapons,"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/772.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/772_RUS_19th_Russian+Guards+in+Tsarskoye+Selo.jpg"
+    },
+    {
+      "id": 773,
+      "title": "Russian Guards in Tsarskoye Selo",
+      "period": "19th",
+      "dateTaken": "1832 - 1842",
+      "location": "Diaspora",
+      "country": "Russia",
+      "artType": "Painting",
+      "creator": "Franz Krüger",
+      "artDate": "1832",
+      "artOwner": "Alexander Palace, city Pushkin.",
+      "book": "Portrait Hall of the Alexander Palace, city Pushkin.",
+      "notes": "This is a fragment of the original painting showing a Circassian cavalryman",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Military, Weapons,"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/773.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/773_RUS_19th_Russian+Guards+in+Tsarskoye+Selo.jpg"
+    },
+    {
+      "id": 774,
+      "title": "Russian Guards in Tsarskoye Selo",
+      "period": "19th",
+      "dateTaken": "1832 - 1842",
+      "location": "Diaspora",
+      "country": "Russia",
+      "artType": "Painting",
+      "creator": "Franz Krüger",
+      "artDate": "1832",
+      "artOwner": "Alexander Palace, city Pushkin.",
+      "book": "Portrait Hall of the Alexander Palace, city Pushkin.",
+      "notes": "This is a fragment of the original painting showing a Circassian cavalryman",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Military, Weapons,"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/774.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/774_RUS_19th_Russian+Guards+in+Tsarskoye+Selo.jpg"
+    },
+    {
+      "id": 777,
+      "title": "A Grandee of Circassia",
+      "period": "19th",
+      "dateTaken": "1799 - 1801",
+      "location": "Homeland",
+      "artType": "Lithograph",
+      "artDate": "1799-1801",
+      "museum": "https://www.britishmuseum.org/collection/object/P_1869-0508-296",
+      "book": "plate 19 of a French edition of Peter Simon Pallas, 'Travels through the southern provinces of the Russian Empire'",
+      "notes": "This is probably a copy of the original lithograph, but this one is mentioned as Circassian Prince and Commoner.",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Weapons"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        },
+        {
+          "column": "Z",
+          "old": "1799-1801",
+          "new": "1799 - 1801"
+        }
+      ],
+      "image": "images/777.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/777_nAn_19th_A+Grandee+of+Circassia.jpg"
+    }
+  ]
+}

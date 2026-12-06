@@ -1,0 +1,495 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 671,
+      "description": "An 1870 engraving by Morice after a drawing by Vasily Vereshchagin (1842-1904), showing the head of an Abkhazian man with a shaved crown and a long lock of hair at the side. The drawing comes from Vereshchagin's travels in Transcaucasia in 1864-1865, and the engraving was published again in 1877 and 1885, without the original signature and with side notes. Abkhazian hairstyles were a military sign of Abkhazian men, showing their readiness to fulfil their military duty, and also marked the independent social status of the man who wore them.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"ABKHASE. Dessin de B. Vereschaguine, d'après nature.\" (Abkhaz. Drawing by V. Vereshchagin, from life). Matches the title and creator."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Engraver's signature at lower right reads \"MORICE SC.\" Matches the notes (engraving by Morice). A monogram at lower left was not read."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Caption spells the artist \"B. Vereschaguine\" (French form); the draft uses the creator field, Vasily Vereshchagin."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Art type is Lithograph but the notes and context call it an engraving; the draft follows the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Publication titles (Il Giro del mondo, The Universal Geography) left out of the description, as book titles do not go in it."
+        }
+      ]
+    },
+    {
+      "id": 679,
+      "description": "A 1930 photograph from Adygea, featuring two sisters of the Khadzhimukov family, the one seated on the left in Circassian traditional female costume.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the two sisters?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Town or village in Adygea?"
+        }
+      ]
+    },
+    {
+      "id": 699,
+      "description": "A photograph dating to 1870 - 1886, taken by George Kennan in Abkhazia, featuring an Afro-Abkhazian man in Circassian traditional male costume, seated and holding a dagger.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"Afro-Abkhazian\" comes from the context field (\"African, Afro-Abkhazian\")."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The title is plural (\"Abkhazians\") but the photograph shows one man. Name of the man, or is this one of a set?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is the blade a qama (Circassian short sword)? Draft says \"dagger\"."
+        }
+      ]
+    },
+    {
+      "id": 701,
+      "description": "A 20th-century newspaper photograph from Abkhazia, featuring (left to right) Nutsa Abash, Shamil Chanba and Tsiba Chanba, three Afro-Abkhazian children. The caption, datelined Sukhimi, describes them as part of a community working on a collective farm in the Ochemchir district of the Abkhazian Autonomous Soviet Republic.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Headline reads \"A Happy Colored Russian Trio\". Caption reads \"SUKHIMI, U.S.S.R.—(ANP)—These smiling youngsters answer to the names of—left to right—Abash Nutsa, [Shamil] Chanba and Tsiba Chanba, three of the rising generation of that colony of colored Russians engaged in working a collective farm in the Ochemchir district of the Abkhazian Autonomous Soviet Republic, which is a part of Soviet Georgia.\" The left-to-right order matches the names field."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The caption's middle name is hard to read (it looks like \"Saamit\" or \"Shamil\"); the draft uses the names field, Shamil Chanba. The caption puts the first name as \"Abash Nutsa\"; the draft uses the names field order, Nutsa Abash."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"Afro-Abkhazian\" comes from the context field. Place names Sukhimi and Ochemchir are given as printed in the caption."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The book link is a newspaper issue dated 26 December 1936 (loc.gov, sn82015425/1936-12-26). Use 1936 as the date? Draft says \"20th-century\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Present-day names for Sukhimi and the Ochemchir district, to add in brackets?"
+        }
+      ]
+    },
+    {
+      "id": 713,
+      "description": "A painting by Ilya Repin, dating to 1888, titled Portrait of a Kabardian Prince, showing a bearded man in Circassian traditional male costume with a brown hood over his head. The painting was made in Sukhum (Sukhumi) and is called Abkhaz in some unofficial sources, as the sitter was probably Abkhazian; the archive uses its official title.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Inscription reads \"4 іюнь Сухумъ 1888\" (4 June, Sukhum, 1888) and is signed \"И. Репин\" (I. Repin). Matches the date, region and creator."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Tribe is Abkhaz while the title says Kabardian; the notes explain this, so the draft keeps the official title and gives the other name."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Where is the original kept? No museum or owner in the data."
+        }
+      ]
+    },
+    {
+      "id": 715,
+      "description": "A 1926 photograph from Krasnodar, Russia, showing Circassian women at a literacy class of the Adyg Soviet Party School, seated at tables with several adults standing at the back. It was a Soviet literacy school in Krasnodar for the education of Circassian female students.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption on the mount reads \"Ликбез Адыг. С.П. Школы в классе. Черкешенки (1926 г.)\" (Literacy class of the Adyg Soviet Party School in the classroom. Circassian women, 1926). Matches the title and date."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Blackboard reads approximately \"Пусть красная касынка заменит чадру\" (Let the red headscarf replace the veil). Left out of the description."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Title says \"Adyg\", notes say \"Adygean\"; the draft uses the title's form."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Are the adults standing at the back teachers? Not stated in the data."
+        }
+      ]
+    },
+    {
+      "id": 730,
+      "description": "A 1931 photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974) with a group of musicians: standing, Qazi Mamysh, Syzhazhe Qylshykue and Shogen Asaad; seated, Qaziev Bilal, Kuratse Kashirgova, Tabukhava K., Khazhkhuzheva Kh. and Amshokov Mukhtar. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR. In November 1931 she took part in the first Kabardino-Balkarian Regional Olympiad of Arts of Mountain Peoples, and the photograph also shows the traditional musicians Qazi Mamysh, Syzhazhe Qylshykue and Shogen Asaad.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BW (pshine → Pshine), not yet in the sheet."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Notes spell \"Syjaje Qylshukue\", names field \"Syzhazhe Qylshykue\"; the draft uses the names field. Kuratse Kashirgova is in the title's order."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Names are given by row as in the names field (three standing, five seated), which fits the people shown; no left-to-right order is claimed."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Was this photograph taken at the November 1931 Olympiad? The notes imply it but do not say so."
+        }
+      ]
+    },
+    {
+      "id": 731,
+      "description": "A 20th-century photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974), seated on the right with an accordion, with A. Isakov and T. Ashurov playing a drum and a flute. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BW (pshine → Pshine), not yet in the sheet."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which of the two men is A. Isakov and which is T. Ashurov? Draft names them without positions."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the photograph? Draft uses \"20th-century\"."
+        }
+      ]
+    },
+    {
+      "id": 734,
+      "description": "A 1949 photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974), seated in the middle, and A. Pokrovsky, standing in the middle, in a group with the Song and Dance Ensemble, several of the women in Circassian traditional costume. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentence taken from the notes of IDs 730, 731 and 735 (same subject)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Full name of the Song and Dance Ensemble, and names of the other people?"
+        }
+      ]
+    },
+    {
+      "id": 735,
+      "description": "Kuratse Kashirgova (1899-1974) was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR. This 20th-century photograph shows her standing in a long dark dress with a lace shawl over her head.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year and place of the photograph?"
+        }
+      ]
+    },
+    {
+      "id": 751,
+      "description": "A painting by Alexander Orlowski, dating to 1823, titled The Horseman, showing a rider in a mail-hooded helmet, with a bow and a quiver of arrows, on a rearing white horse. Krasnoyarsk Art Museum.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Lower left carries a monogram with a date that appears to read \"18[monogram]23\", matching 1823."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is the rider identified as Circassian? The title does not say, so the draft does not."
+        }
+      ]
+    },
+    {
+      "id": 752,
+      "description": "A painting by Alexander Orlowski, dating to 1828, titled Cherkess on a Grey Horse, showing a Circassian horseman in a helmet, with a bow and quiver, on a dappled grey horse, with two riders behind him, seen here in a photograph on a glass negative. National Museum in Krakow, Object number: MNK XX-k-2009.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"Glass negative\" comes from the art context field (\"glass film / negatives (photographs)\"); the image is a photograph of the painting on a glass plate."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Does the Krakow object number MNK XX-k-2009 belong to the painting or to the glass negative?"
+        }
+      ]
+    },
+    {
+      "id": 754,
+      "description": "A painting dating to 1816, titled Circassian on a Horse, showing a Circassian horseman with a lance, a round shield and a bow, on a rearing grey horse.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Artist and where the original is kept? The style is close to the Alexander Orlowski works in this batch (751, 752, 756), but the data does not name him."
+        }
+      ]
+    },
+    {
+      "id": 756,
+      "description": "A painting by Alexander Orlowski, dating to 1814, titled Caucasian Horseman, showing a rider in a white hood and a fur cloak on a grey horse, in a mountain landscape. Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same painting as ID 757 (757 carries an ArtsDot.com watermark). Keep both?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to K (Daghestan Museum of Fine Arts named after P.S. Gamzatova → Dagestan Museum of Fine Arts named after P.S. Gamzatova), not yet in the sheet."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The artOwner field still reads \"Daghestan\"; the draft uses the decided museum spelling \"Dagestan\"."
+        }
+      ]
+    },
+    {
+      "id": 757,
+      "description": "A painting by Alexander Orlowski, dating to 1814, titled Caucasian Horseman, showing a rider in a white hood and a fur cloak on a grey horse, in a mountain landscape. Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same painting as ID 756; this copy carries a watermark. Keep both?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to K (Daghestan Museum of Fine Arts named after P.S. Gamzatova → Dagestan Museum of Fine Arts named after P.S. Gamzatova), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Watermark reads \"(C) ArtsDot.com - Aleksander Orlowski - Caucasian Horseman\". Matches the title and creator; the draft uses the creator field's spelling, Alexander."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The artOwner field still reads \"Daghestan\"; the draft uses the decided museum spelling \"Dagestan\"."
+        }
+      ]
+    },
+    {
+      "id": 771,
+      "description": "A drawing by Franz Krüger, dating to 1857, titled Circassian Cavalryman, showing studies of a Circassian horseman in chain mail, with details of his head, weapons and harness. It is also known as Tscherkesse. It may have been one of Krüger's last unfinished studies, but the original sketches for it could date back to his last trip in 1851. State Museum of Berlin.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Handwritten German colour notes on the sheet include \"silber\" (silver), \"schwarz\" (black), \"schwarz Leder\" (black leather) and \"gold\". Left out of the description."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Art type is Painting but the notes call it a drawing and the context says Sketch; the draft follows the notes."
+        },
+        {
+          "type": "date",
+          "blocking": false,
+          "text": "Draft uses 1857 from the date fields and gives the notes' 1851 as the possible date of the original sketches."
+        }
+      ]
+    },
+    {
+      "id": 772,
+      "description": "A painting by Franz Krüger, dating to 1832 - 1842, titled Russian Guards in Tsarskoye Selo, showing guards regiments assembled before a palace at Tsarskoye Selo (Pushkin), among them two Circassian cavalrymen in different attire. Portrait Hall of the Alexander Palace, Pushkin.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": false,
+          "text": "Location is \"Diaspora\" but the country is Russia. For an artwork the Location column says where it is kept, so this does not change the description; left for the data checks."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "artDate is 1832 and date taken 1832 - 1842; the draft uses the range. Is 1832 the exact year?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "IDs 773 and 774 are fragments of this painting, each showing one of the two Circassian cavalrymen."
+        }
+      ]
+    },
+    {
+      "id": 773,
+      "description": "A fragment of a painting by Franz Krüger, dating to 1832 - 1842, titled Russian Guards in Tsarskoye Selo, showing a Circassian cavalryman in a mail hood and red coat, with a bow and quiver, on a rearing white horse. Portrait Hall of the Alexander Palace, Pushkin.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": false,
+          "text": "Location is \"Diaspora\" but the country is Russia. For an artwork the Location column says where it is kept, so this does not change the description; left for the data checks."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Fragment of the painting in ID 772, as the notes say; not a duplicate."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "artDate is 1832 and date taken 1832 - 1842; the draft uses the range. Is 1832 the exact year?"
+        }
+      ]
+    },
+    {
+      "id": 774,
+      "description": "A fragment of a painting by Franz Krüger, dating to 1832 - 1842, titled Russian Guards in Tsarskoye Selo, showing a Circassian cavalryman in a red coat and fur hat, holding a lance, among mounted guardsmen. Portrait Hall of the Alexander Palace, Pushkin.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": false,
+          "text": "Location is \"Diaspora\" but the country is Russia. For an artwork the Location column says where it is kept, so this does not change the description; left for the data checks."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Fragment of the painting in ID 772, showing the second Circassian cavalryman (ID 773 shows the first). The notes are the same as 773's."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "artDate is 1832 and date taken 1832 - 1842; the draft uses the range. Is 1832 the exact year?"
+        }
+      ]
+    },
+    {
+      "id": 777,
+      "description": "A coloured lithograph dating to 1799 - 1801, titled A Grandee of Circassia, showing two Circassian men, one (left) in a mail hood with a bow and a sword, the other in a fur cloak leaning on a staff. It is probably a copy of the original lithograph, and it is also known as Circassian Prince and Commoner. British Museum.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BM (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to Z (1799-1801 → 1799 - 1801), not yet in the sheet."
+        },
+        {
+          "type": "date",
+          "blocking": false,
+          "text": "The date 1799 - 1801 begins in the 18th century while the period column is 19th; the draft gives the range only."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"British Museum\" is taken from the museum link (britishmuseum.org, object P_1869-0508-296). Book title (Pallas, plate 19) left out of the description."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which man is the prince and which the commoner, to add positions?"
+        }
+      ]
+    }
+  ]
+}

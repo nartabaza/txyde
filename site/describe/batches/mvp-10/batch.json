@@ -1,0 +1,355 @@
+{
+  "batch": "mvp-10",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 1058,
+      "title": "Tsebeldins",
+      "period": "19th",
+      "dateTaken": "1861 - 1865",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "originalNames": "Кавказские типы. Цебельдинцы",
+      "tribe": "Abkhaz",
+      "book": "State Historical Museum (Inventory: И VI 14252)",
+      "keywords": "St. George Cross",
+      "notes": "Titled \"Types of the Caucasus. Tsebelda residents\". This 1861–1865 photograph is preserved in the State Historical Museum (Inventory: И VI 14252). It features four armed Abkhazian highlanders. some sources indicate that they are members of the native militia fighting alongside the imperial troops.",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/1058.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1058_ABK_19th_Tsebeldins.jpg"
+    },
+    {
+      "id": 1065,
+      "title": "Bzhedug young girl",
+      "period": "20th",
+      "dateTaken": "1910 - 1913",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Takhtamukaysky District",
+      "sublocality": "Starobzhegokay",
+      "photographer": "Alexander Alexandrovich Miller",
+      "tribe": "Bzhedug/Bjedugh",
+      "museum": "The Russian Museum of Ethnography in St. Petersburg",
+      "inscription": "Watermark",
+      "inscriptionLanguage": "Russian",
+      "keywords": "(Э.О.Р.М. И. АЛ. III. 1913)",
+      "notes": "The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The photograph was taken in 1910 by the prominent Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection",
+      "context": {
+        "ornaments": "Traditional female hat",
+        "fashion": "Traditional female hat",
+        "other": "Expedition"
+      },
+      "image": "images/1065.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1065_ADG_20th_Bzhedug+young+girl.jpg"
+    },
+    {
+      "id": 1066,
+      "title": "Bzhedug young girl",
+      "period": "20th",
+      "dateTaken": "1910 - 1913",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Takhtamukaysky District",
+      "sublocality": "Starobzhegokay",
+      "photographer": "Alexander Alexandrovich Miller",
+      "tribe": "Bzhedug/Bjedugh",
+      "museum": "The Russian Museum of Ethnography in St. Petersburg",
+      "inscription": "Watermark",
+      "inscriptionLanguage": "Russian",
+      "keywords": "(Э.О.Р.М. И. АЛ. III. 1913)",
+      "notes": "The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The photograph was taken in 1910 by the prominent Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection",
+      "context": {
+        "ornaments": "Traditional female hat",
+        "fashion": "Traditional female hat",
+        "other": "Expedition"
+      },
+      "image": "images/1066.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1066_ADG_20th_Bzhedug+young+girl.jpg"
+    },
+    {
+      "id": 1078,
+      "title": "Abzakh girl",
+      "period": "19th",
+      "dateTaken": "1870",
+      "dateType": "Circa",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Maykop",
+      "photographer": "A. S. Starzhevsky",
+      "tribe": "Abzakh/Abadzekh",
+      "book": "https://cyberleninka.ru/article/n/iz-fondov-muzeya-antropologii-mgu-fotografii-narodov-severnogo-kavkaza-v-ekspozitsii-antropologicheskoy-vystavki-1879-goda-abadzehi/viewer",
+      "notes": "A Circassian girl from the Abdzekh tribe, from Kuban region, Maykop district,by the photographer A. Starzhevsky. 1870s. This specific photograph belongs to an archival collection preserved at the D.N. Anuchin Research Institute and Museum of Anthropology of Lomonosov Moscow State University. The collection was originally brought together by the prominent Caucasian researcher E. D. Felitsyn for the landmark Moscow Anthropological Exhibition of 1879.",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "ethnographic portraiture"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "Traditional female costume,",
+          "new": "Traditional female costume"
+        },
+        {
+          "column": "CL",
+          "old": "Abdzekh girl",
+          "new": "Abzakh girl"
+        }
+      ],
+      "image": "images/1078.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1078_ADG_19th_Abdzekh+girl.jpg"
+    },
+    {
+      "id": 1081,
+      "title": "A card of a Circassian",
+      "period": "19th",
+      "dateTaken": "1881",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1881",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/631432",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art Under the title of Circassia, from the Races of Mankind series (T181) issued by Abdul Cigarettes, Object Number: 63.350.246.181.8",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Military halmet from the late Middle Ages.",
+        "other": "Trade card, ephemera"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military halmet from the late middle ages.",
+          "new": "Military halmet from the late Middle Ages."
+        }
+      ],
+      "image": "images/1081.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1081_USA_19th_A+card+of+a+Circassian.jpg"
+    },
+    {
+      "id": 1109,
+      "title": "Circassia on a map of the Blacksea Basin",
+      "period": "18th",
+      "dateTaken": "1720",
+      "dateType": "Estimate",
+      "location": "Diaspora",
+      "country": "Germany",
+      "region": "Nuremberg",
+      "inscription": "Both",
+      "inscriptionLanguage": "Latin",
+      "notes": "An 18th-century hand-colored copperplate engraved map titled Tabula geographica qua pars Rusiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, created by German cartographer Johann Baptist Homann around 1720 in Nuremberg",
+      "context": {
+        "map": "A hand-colored copperplate engraved ma",
+        "other": "Circassia"
+      },
+      "image": "images/1109.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1109_121_DEU_18th_Circassia+on+the+map+of+the+Blacksea+basin.jpg"
+    },
+    {
+      "id": 1114,
+      "title": "Hadji-Khan Dzhandarov",
+      "period": "19th",
+      "dateTaken": "1871 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Hadji-Khan Dzhandarov",
+      "tribe": "Abazin",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "This historical photograph, cataloged as number 3504, was taken by the photographer Dmitry Ivanovich Ermakov between the 1870s and 1890s. The image captures Hadji-Khan Dzhandarov and a female companion, in Loovsky aul, an Abaza settlement located in the Kuban Oblast of the Russian Empire, which is known today as the village of Krasny Vostok in the Karachay-Cherkess Republic. Original prints and negatives from this ethnographic series are preserved today within the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg.",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "other": "Wooden fence,"
+      },
+      "image": "images/1114.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1114_KChR_19th_Hadji-Khan+Dzhandarov.jpg"
+    },
+    {
+      "id": 1118,
+      "title": "Sasa Sagidovna Khurum",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Takhtamukaysky District",
+      "sublocality": "Pseytuk",
+      "names": "Sasa Sagidovna Khurum",
+      "notes": "This portrait captures Sasa Sagidovna Khurum from Pseytuk in traditional Circassian festive attire with long split sleeves represent an ancient tradition, hanging loosely from the shoulder rather than serving as the modern, open-front pendants. This photograph remains a vital testament to a handcrafted family heirloom lost during wartime evacuation. The photo was taken at the Bolshoi Theatre in Moscow for the anniversary of the October Revolution.",
+      "context": {
+        "fashion": "Traditional female costume, split sleeves,"
+      },
+      "changed": [
+        {
+          "column": "CM",
+          "old": "This portrait captures Sasa Sagidovna Khurum from Pseituk in traditional Circassian festive attire with long split sleeves represent an ancient tradition, hanging loosely from the shoulder rather than serving as the modern, open-front pendants. This photograph remains a vital testament to a handcrafted family heirloom lost during wartime evacuation. The photo was taken at the Bolshoi Theatre in Moscow for the anniversary of the October Revolution.",
+          "new": "This portrait captures Sasa Sagidovna Khurum from Pseytuk in traditional Circassian festive attire with long split sleeves represent an ancient tradition, hanging loosely from the shoulder rather than serving as the modern, open-front pendants. This photograph remains a vital testament to a handcrafted family heirloom lost during wartime evacuation. The photo was taken at the Bolshoi Theatre in Moscow for the anniversary of the October Revolution."
+        }
+      ],
+      "image": "images/1118.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1118_ADG_20th_Sasa+Sagidovna+Khurum.jpg"
+    },
+    {
+      "id": 1119,
+      "title": "Murat Khadzhokov",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Teuchezhsky District",
+      "sublocality": "Pshikuykhabl",
+      "names": "Murat Khadzhokov",
+      "originalNames": "Пщыкъуйхьабл",
+      "notes": "Murat Khadzhokov (Hadzhoque) from Pshikuykhabl in Adygea. it thought that it dates back to the late 19th century or early 20th century (circa 1890s–1910s).",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Sword, Dagger"
+      },
+      "image": "images/1119.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1119_ADG_nAn_Murat+Khadzhokov.jpg"
+    },
+    {
+      "id": 1125,
+      "title": "Batyrbek Shardanov and Mikhail Babych",
+      "period": "20th",
+      "dateTaken": "1911",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Krasnodar",
+      "names": "Middle row the first or the second Mikhail Pavlovich Babych, the third Batyrbek Bekmurazovich Shardanov, The third row seated the first Sultan Devlet-Girey",
+      "museum": "National Museum of the Republic of Adygea",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "A 1911 photograph depicts Batyrbek Shardanov, Mikhail Babych, and Sultan Devlet-Girey among the Circassians of the Kuban Oblast. Batyrbek Bekmurazovich (or Murzabekovich) Shardanov (1860–1937) was a prominent Circassian (Kabardian) nobleman, a pioneering civil engineer, an influential public intellectual, and a generous philanthropist. He holds a historic distinction as the first Kabardian railway engineer in the Russian Empire",
+      "image": "images/1125.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1125_RUS_20th_Batyrbek+Shardanov+and+Mikhail+Babych.jpg"
+    },
+    {
+      "id": 1161,
+      "title": "Hadji-Khan Dzhandarov",
+      "period": "19th",
+      "dateTaken": "1871 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Hadji-Khan Dzhandarov",
+      "tribe": "Abazin",
+      "notes": "This historical photograph, cataloged as number 3504, was taken by the photographer Dmitry Ivanovich Ermakov between the 1870s and 1890s. The image captures Hadji-Khan Dzhandarov and a female companion, in Loovsky aul, an Abaza settlement located in the Kuban Oblast of the Russian Empire, which is known today as the village of Krasny Vostok in the Karachay-Cherkess Republic. Original prints and negatives from this ethnographic series are preserved today within the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. and some sources inform that this edition was a part of J. Guthrie Watson's album. J. Guthrie Watson (c. 1850–1913) was an English traveller. A member of the Conservative Club in London, Watson appears to have been a former military officer and was, in his words, “well acquainted with the Caucasus (particularly that portion known as Circassia).” In 1889 he embarked on a journey across the Russian Empire, which included Circassia in the North Caucasus. He published the photo-album “A Journey Across Russia” upon his return to England in 1889. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London.",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "other": "Wooden fence,"
+      },
+      "image": "images/1161.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1161_KChR_19th_Hadji-Khan+Dzhandarov.jpg"
+    },
+    {
+      "id": 1171,
+      "title": "Syrian president Ahmad Nami",
+      "period": "20th",
+      "dateTaken": "1926",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Syria",
+      "region": "Damascus",
+      "names": "Ahmad Nami",
+      "dignitaries": "Ahmad Nami",
+      "dignitaryBorn": "1873",
+      "dignitaryDied": "1963",
+      "book": "Almusawar magazine, Cairo, Issue No 90",
+      "notes": "Ahmad Ibrahim Fakhri Nami (Damat Ahmet Nami). Married to Aysha, the daughter of Ottoman Sultan Abdul Hamid II. He was a prominent political figure who served as the second President of Syria and its fifth Prime Minister.",
+      "context": {
+        "other": "President"
+      },
+      "image": "images/1171.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1171_SYR_20th_Syrian+president+Ahmad+Nami.jpg"
+    },
+    {
+      "id": 28,
+      "title": "Kfar Kama",
+      "period": "21st",
+      "location": "Diaspora",
+      "country": "Israel",
+      "sublocality": "Kfar Kama",
+      "names": "Apsha Rustam, !",
+      "context": {
+        "house": "A style in Diaspora, Black stone,",
+        "fashion": "Fasha,Tsai,"
+      },
+      "image": "images/28.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/28_ISR_21st_Kfar+Kama.jpeg"
+    },
+    {
+      "id": 42,
+      "title": "Students of Kabekhabl",
+      "period": "20th",
+      "dateTaken": "1913 - 1915",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Shovgenovsky District",
+      "sublocality": "Kabekhabl",
+      "names": "Galim Shaov",
+      "keywords": "Necklaces, Students, Young girls",
+      "notes": "Some sources refer to this as it is from Panazhkuay",
+      "context": {
+        "place": "Panazhikuay",
+        "fashion": "Traditional male and female costumes",
+        "other": "Necklaces,"
+      },
+      "image": "images/42.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/42_ADG_20th_Students+of+Kabekhabl.jpg"
+    },
+    {
+      "id": 102,
+      "title": "Chapshe",
+      "period": "20th",
+      "dateTaken": "1927",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Shovgenovsky District",
+      "sublocality": "Hakurynehebl",
+      "photographer": "V. Kanatov",
+      "names": "Lying down is Talib Khataovich Kubov, Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\" Khadjikhan Shalikhovna",
+      "originalNames": "КӀапщэ",
+      "keywords": "Azze the healer, \"Dae\" a young woman who cares for the patient until recovery, plowshare and a hammer, neckless",
+      "notes": "One of the rituals when a person gets sick is that people visit and play music, sing, and play games in merrying atmosphere, believing hat helps the ill to recover quickly and show the respect and hostality to the mighty (lord) of sickness and health (Sozeresh). Residents of the Circassian village of Khakurinokhabl perform a traditional healing ritual, \"Klapshch,\" in connection with a broken leg sustained by 15-year-old rider Talib Kubov during a race. Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\"—a young woman who cares for the patient until recovery—Khadjikhan Shalikhovna Meretukova. On the ground in front of the patient's bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "context": {
+        "ritual": "Chapshe"
+      },
+      "image": "images/102.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/102_ADG_20th_Chapshe.png"
+    },
+    {
+      "id": 121,
+      "title": "Circassia on the map of the Blacksea basin",
+      "period": "18th",
+      "dateTaken": "1720",
+      "dateType": "Estimate",
+      "location": "Diaspora",
+      "country": "Germany",
+      "region": "Nuremberg",
+      "photographer": "Homann, Johann Baptist",
+      "inscription": "Both",
+      "inscriptionLanguage": "Latin",
+      "notes": "An 18th-century hand-colored copperplate engraved map titled Tabula geographica qua pars Rusiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, created by German cartographer Johann Baptist Homann around 1720 in Nuremberg",
+      "context": {
+        "map": "hand-colored copperplate engraved map",
+        "other": "Circassia"
+      },
+      "changed": [
+        {
+          "column": "CC",
+          "old": "Black sea basin",
+          "new": "Black Sea basin"
+        }
+      ],
+      "image": "images/121.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/121_DEU_18th_Circassia+on+the+map+of+the+Blacksea+basin.jpg"
+    }
+  ]
+}

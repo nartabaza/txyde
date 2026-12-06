@@ -1,0 +1,490 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 778,
+      "description": "A lithograph dating to 1799 - 1802, titled Noble Circassian and Princess, showing a Circassian nobleman (right) smoking a long pipe and a princess (left) in Circassian traditional costume, held at the British Museum.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to Date taken (1799-1802 → 1799 - 1802), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum name is taken from the link in the Museum field (britishmuseum.org, object P_1869-0508-295)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The book (plate 18 of a French edition of Peter Simon Pallas, 'Travels through the southern provinces of the Russian Empire') is left out of the description, as book titles do not go in it. No writing on the image."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Positions follow the title: the man with the moustache and pipe is taken as the nobleman, the figure in the long red robe and tall crowned hat as the princess."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        }
+      ]
+    },
+    {
+      "id": 779,
+      "description": "A lithograph dating to 1799 - 1803, titled Circassian on Horseback, showing a Circassian rider in chain mail with a bow and a red quiver on a white horse, held at the British Museum.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to Date taken (1799-1803 → 1799 - 1803), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to Fashion description (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum name is taken from the link in the Museum field (britishmuseum.org, object P_1869-0508-297). The book (plate 20 of a French edition of Pallas's travels) is left out. No writing on the image."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Plates 18 (ID 778) and 20 (this one) of the same edition have different date ranges, 1799 - 1802 and 1799 - 1803. Should they match?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        }
+      ]
+    },
+    {
+      "id": 789,
+      "description": "A 1910 photograph by Alexander Alexandrovich Miller from Adygea, featuring two Bzhedug girls in Circassian traditional costume and a boy holding a dagger. The source gives the place only as the Kuban region. The original measures 11.3 x 8.3 and is held at the Russian Ethnographic Museum.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Stamp at the top reads \"Э.О.Р.М.И.А.III.1913\" (an abbreviation with the year 1913). Draft does not expand the abbreviation."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The stamp year 1913 is later than the date taken (1910, Accurate). Is 1913 the year the print entered the collection? Draft uses 1910."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum name comes from the Museum field link (collection.ethnomuseum.ru) and the ethnomuseum.ru exhibition link on ID 791, whose address names the Russian Ethnographic Museum."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Notes give the dimensions as 11.3 x 8.3 with no unit. Centimetres?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Tribe written as Bzhedug, the first form in the field \"Bzhedug/Bjedugh\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the two girls and the boy, and the exact village?"
+        }
+      ]
+    },
+    {
+      "id": 791,
+      "description": "A 1910 photograph from Karachay-Cherkessia, featuring two men and three women in Circassian traditional costume in a garden, the men armed with sabres, daggers and rifles, held at the Russian Ethnographic Museum.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum name is taken from the Museum field link, whose address reads \"vystavka-kul-tura-bez-granic-nasledie-narodov-karachaevo-cherkesii-v-sobranii-rossijskogo-etnograficheskogo-muzeya\" (exhibition Culture without borders: the heritage of the peoples of Karachay-Cherkessia in the collection of the Russian Ethnographic Museum)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "A faint stamp at the top right ends in \"…1913\", like the stamp on ID 789; the date taken is 1910 (Accurate). Is 1913 the year the print entered the collection? Draft uses 1910."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the five people and the place in Karachay-Cherkessia?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        }
+      ]
+    },
+    {
+      "id": 793,
+      "description": "A 1906 photograph from the villages of Kudenetovo and Misostovo, Terek, Kabardino-Balkaria, showing a group of Kabardian men, most in Circassian traditional male costume with daggers, standing in front of a house with a tiled roof.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to House description (tiled roof → Tiled roof), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "A faint mark at the top right of the print is not legible."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "One man near the middle wears a cap and a European coat rather than the Circassian costume; the draft says \"most\" for that reason."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the men, or what the occasion was?"
+        }
+      ]
+    },
+    {
+      "id": 794,
+      "description": "A painting by Grigory Chernetsov, dating to 1832 - 1837, titled Parade Celebrating the End of Military Action in the Kingdom of Poland on Tsaritsa Meadow in St Petersburg on 6 October 1831. Among the crowd are Pshymakhue Tyghuen, Ali Tamby and Bekmirza Aydemir. The painting is housed in the main building of the State Russian Museum complex, the Mikhailovsky Palace.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Original title (Original names field) reads \"Парад по случаю окончания военных действий в Царстве Польском 6 октября 1831 года на Царицыном лугу в Петербурге\" (Parade on the occasion of the end of military action in the Kingdom of Poland, 6 October 1831, on Tsaritsa Meadow in Petersburg). Matches the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The three men are named without positions; ID 795 is the detail of this painting that shows them. No writing on the image."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Location is Diaspora with Saint-Petersburg, Russia, kept as decided (Moscow and Saint Petersburg are Diaspora). As a painting, the draft does not write \"from\" a place; the painting's own title gives St Petersburg."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Spelling: \"St Petersburg\" is kept inside the painting's title; the region field spells it Saint-Petersburg."
+        }
+      ]
+    },
+    {
+      "id": 795,
+      "description": "A fragment of a painting by Grigory Chernetsov, dating to 1832 - 1837, featuring the Kabardians Bekmirza Aydemir, Pshymakhue Tyghuen and Ali Tamby, a man in chain mail and two boys in Circassian traditional costume, among the crowd at the parade on Tsaritsa Meadow in St Petersburg on 6 October 1831. It is a small fragment of a panoramic painting housed in the main building of the State Russian Museum complex, the Mikhailovsky Palace.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The parade, place and date are taken from the notes of ID 794, the full painting of which this is a detail. Not a duplicate: this is a cropped detail."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to Fashion description (military costumes from the late middle ages. → Military costumes from the late Middle Ages.), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Spelling: names as in the title and Names field; the Original names field gives \"Айдемыр Бэчмырзэ, Тыгъуэн Пщымахуэ, Тамбий Алий\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which figure is which (the man in chain mail and the two boys)? Draft names them without positions."
+        }
+      ]
+    },
+    {
+      "id": 800,
+      "description": "A painting by Franz Roubaud, dating to around 1900, titled The End of the Caucasian War (or Reading the Manifesto on the End of the Caucasian War), showing Grand Duke Mikhail Nikolaevich reading a manifesto to Russian troops and local leaders. It depicts the end of the final military engagement of the Caucasian War, the Battle of Qbaada (or Kbaade), at present-day Krasnaya Polyana on 21 May 1864, signalling the end of the conflict and the annexation of Circassia by the Russian Empire. In April 2020 the Brussels antique art salon Au fil du temps SA put the painting up for sale.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Signature at the lower right reads \"F. Roubaud\", with \"München\" and a partly legible place and year (\"Gr…lfing\", \"19..\"). Matches the creator."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Title used is the one in the notes; the sheet title is \"Caucasian Truce of 1864\". Date written as \"around 1900\" as in the notes; the date type is empty."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Where is the painting kept now? The Art owner field gives only the 2020 sale."
+        }
+      ]
+    },
+    {
+      "id": 806,
+      "description": "Two 19th-century pkhechech (a Circassian musical instrument), each made of wooden plates on a handle carved with symbols, from Adygea, displayed at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Spelling Pkhechech as in the title and the glossary (decided: keep). The gloss \"a Circassian musical instrument\" comes from the Instrument field only."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "How the instrument is played, and what the carved symbols are?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        }
+      ]
+    },
+    {
+      "id": 821,
+      "description": "A sketch by Sir George Hayter, dating to 1827, titled Banditti of Kurdistan Assisting Georgians in Surprising and Carrying off Circassian Women, held at the Yale Center for British Art, New Haven.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Title used is the one in the notes; the sheet title is \"Kidnapping a Circassian woman\". The sketch is drawn over a squared grid. No legible writing on the image."
+        }
+      ]
+    },
+    {
+      "id": 846,
+      "description": "A painting by Ivan Maksimov, Dmitry Lvov and Kremlin Armoury gold-painters, dating to 1672, showing the coat of arms of the Kabardian lands: two crossed arrows, three stars and a shield with a crescent. It was created by court artists of the Posolsky Prikaz (Russian Foreign Ministry) for the Tsar's Book of Titles (Tsarsky Titulyarnik), produced in Moscow in 1672, and is kept at the Russian State Archive of Ancient Acts (RGADA).",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "text": "Date taken is 1872, but the art date, the notes (1672) and the period (17th) all point to 1672. Is 1872 a typo for 1672? Draft uses 1672."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Inscription reads \"Кабардинскiе земли\" (Kabardian lands)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to Ornaments description (coat of arms → Coat of arms), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Location is Diaspora with Moscow, Russia, kept as decided. The Tsar's Book of Titles is kept in the description because the notes give it as the object's origin, not as a reference book."
+        }
+      ]
+    },
+    {
+      "id": 856,
+      "description": "A 19th-century photograph from Karachay-Cherkessia, featuring Tatlustan Tabulov (1879-1956), first standing from the left and holding a primer, with seven other men in Circassian traditional male costume. He was the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on the Circassian and Abazin languages, and the first professional Abazin-speaking writer. He fought for the enlightenment of his people and for their acquisition of a written language, literature and culture.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The book he holds is marked \"БУКВАРЬ\" (Primer)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"A man of great spiritual charisma\" in the notes is left out as a judgement; \"passionately\" also dropped."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Spelling: name as in the title. The Dignitaries field has \"Tatlustan Zakerivich Tabulov\", the Original names field \"Татлустан Закериевич Табу́лов\" (Zakerievich)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The period is 19th, so he would be 20 or younger here. Exact year, and names of the other seven men?"
+        }
+      ]
+    },
+    {
+      "id": 857,
+      "description": "A 20th-century portrait of Tatlustan Tabulov (1879-1956) in Circassian traditional male costume. He was the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on the Circassian and Abazin languages, and the first professional Abazin-speaking writer. He fought for the enlightenment of his people and for their acquisition of a written language, literature and culture.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Same person and notes as ID 856; a different photograph, not a duplicate. No writing on the image."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"A man of great spiritual charisma\" in the notes is left out as a judgement; \"passionately\" also dropped."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Spelling: name as in the title. The Dignitaries field has \"Tatlustan Zakerivich Tabulov\", the Original names field \"Татлустан Закериевич Табу́лов\" (Zakerievich)."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year and place of the portrait?"
+        }
+      ]
+    },
+    {
+      "id": 859,
+      "description": "A 20th-century photograph showing a woman weaving a cattail mat on an upright loom beside a house, held at the National Museum of Armenia. Cattail was the main material for mats. The mats varied in colour, either by dyeing the cattail with natural and artificial dyes or by drying it: dried in the sun it turned yellow, dried in a dark, dry place it turned green, and placed directly on the riverbed it turned black.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The Museum field gives the National Museum of Armenia. Is that right for this photograph, and where was it taken? No country or place is given."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The Art type field reads \"Cattail mat\", which is the subject rather than a type; the image is a photograph."
+        }
+      ]
+    },
+    {
+      "id": 860,
+      "description": "A 21st-century photograph showing cattail mats hung on a wall and laid on a wooden bench, with a loom for weaving them on the left. The oldest mat found in the North Caucasus is from the Nalchik burial mound, dating back to the Maikop culture period (3rd-2nd millennia BC).",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The notes say \"the oldest puable mat\". What is \"puable\" meant to be (surviving, usable)? Draft leaves it out."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Where was this taken (a museum display)? No country, place or museum is given."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The Art type field reads \"Cattail mat\", which is the subject rather than a type; the image is a photograph."
+        }
+      ]
+    },
+    {
+      "id": 863,
+      "description": "A 1938 photograph from Nizhny Kurkuzhin, Bakhsan, Kabardino-Balkaria, showing the Kabardian broodmare Sholokh, born in 1928, of the village's collective farm, held by a man.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Рис. 111. Кабардинская матка Шолох, т. гн. 1928 г. с тавром Шолох /144-155-192-19/ из колхоза с. Нижний Куркужин 1938 г.\" (Fig. 111. Kabardian broodmare Sholokh, dark bay, 1928, with the brand Sholokh /144-155-192-19/, from the collective farm of the village of Nizhny Kurkuzhin, 1938). Matches the notes, the date and the place."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The collective farm is taken from the caption. \"т. гн.\" is read as dark bay (тёмно-гнедая); left out of the description."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The image is a figure reproduced from a publication (\"Рис. 111\")."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which publication is the figure from?"
+        }
+      ]
+    },
+    {
+      "id": 869,
+      "description": "A photograph from around 1930 from Al Quds, Palestine, in the Circassian diaspora, featuring two Circassian men in Circassian traditional male costume, one seated and one standing, held at the Berlin Ethnologisches Museum. The sources say these Circassians are from Syria, with no further details.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 870 (same two men, pose and setting), in a different print; both have the same title and data. Keep both?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the two men?"
+        }
+      ]
+    },
+    {
+      "id": 870,
+      "description": "A photograph from around 1930 from Al Quds, Palestine, in the Circassian diaspora, featuring two Circassian men in Circassian traditional male costume, one seated and one standing, held at the Berlin Ethnologisches Museum. The sources say these Circassians are from Syria, with no further details.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 869 (same two men, pose and setting), in a different print; both have the same title and data. Keep both?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Faint writing at the lower right (\"Ame… J…\") is not legible."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the two men?"
+        }
+      ]
+    },
+    {
+      "id": 873,
+      "description": "A photograph dating to 1913 - 1914 from Woolwich, London, United Kingdom, in the Circassian diaspora, featuring two Circassian dzhigits (horsemen) in Circassian traditional male costume, standing in an arena. It is held at the Museum of the Civilisations of Europe and the Mediterranean, Paris (Musée des Civilisations de l'Europe et de la Méditerranée).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"Intrepid\" in the notes' gloss of dzhigits is left out as a judgement adjective. No writing on the image."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the two men, and why they were in Woolwich?"
+        }
+      ]
+    },
+    {
+      "id": 874,
+      "description": "A sheet of sketches by E. Lanceray showing members of the Government of the Mountainous Republic at the opening of the Council of the Republic of the Union of Mountain Peoples, among them Najmuddin Gotsinsky, Mufti of the North Caucasus, and Prince Rashid-Khan Kaplanov, Minister of Internal Affairs. The people named also include Pshemakho Tamashevich Kotsev. The sketches are kept at the Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "text": "The sketches are signed \"Наброски Е. Лансерэ 20-25.5.1918\" (Sketches by E. Lanceray, 20-25 May 1918), but the date taken is 1919 (Accurate). Which year? Draft leaves the year out."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Writing at the top right reads \"Къ открытію Совѣта Республики Союза Горскихъ Народовъ\" (For the opening of the Council of the Republic of the Union of Mountain Peoples)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Labels read \"Нажмудинъ Гоцинскій, Муфтiй Сѣвернаго Кавказа\" (Najmuddin Gotsinsky, Mufti of the North Caucasus) and \"Князь Каплановъ, Мръ Внутреннихъ Дѣлъ\" (Prince Kaplanov, Minister of Internal Affairs). The large portrait at the left is labelled \"Предсѣдатель Совѣта Министровъ\" (Chairman of the Council of Ministers), with the name below it not legible; other labels name ministers of finance and of public education and a speaker \"на трибунѣ\" (on the rostrum). The labels are handwritten; the transcription is approximate."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The artist comes from the signature; the Creator field is empty. The image is a sheet of ink sketches, but the Art type field is empty."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is Kotsev the Chairman of the Council of Ministers at the left? Draft names him without a position."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is Buynaksk where the sketches were made? As artwork, the draft gives only where they are kept."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,380 @@
+{
+  "batch": "mvp-9",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 213,
+      "title": "The Adyghe School in Syria",
+      "period": "20th",
+      "dateTaken": "1940",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Syria",
+      "region": "Quneitra",
+      "names": "Akef Sharif Khonagua, Ismael Anzor",
+      "tribe": "All",
+      "collection": "عزالدين سطاس",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Arabic",
+      "keywords": "Education, School, Students, Circassian school uniform, Ensemble",
+      "context": {
+        "place": "Quneitra",
+        "fashion": "Traditional male Adyghe School costume",
+        "music": "Circassian school ensemble",
+        "instrument": "Marching drums",
+        "other": "The Circassian School"
+      },
+      "changed": [
+        {
+          "column": "AX",
+          "old": "Qunaitra",
+          "new": "Quneitra"
+        },
+        {
+          "column": "BM",
+          "old": "Traditional male Adyghe school costume",
+          "new": "Traditional male Adyghe School costume"
+        }
+      ],
+      "image": "images/213.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/213_SYR_20th_The+Adyghe+School+in+Syria.jpg"
+    },
+    {
+      "id": 1170,
+      "title": "The Adyghe School in Syria",
+      "period": "20th",
+      "location": "Diaspora",
+      "country": "Syria",
+      "region": "Quneitra",
+      "notes": "Students at the Adyghe School in Quneitra, Syria, perform physical exercises outdoors in a stone-walled field. Established in 1934 under the leadership of Amin Samkough, this first Circassian school in the Golan Heights taught primary education, sports, and traditional heritage while preserving the native Adyghebze language.",
+      "context": {
+        "place": "Quneitra",
+        "fashion": "Traditional male and female Adyghe School costume",
+        "other": "The Circassian School"
+      },
+      "changed": [
+        {
+          "column": "AX",
+          "old": "Qunaitra",
+          "new": "Quneitra"
+        },
+        {
+          "column": "BM",
+          "old": "Traditional male and female Adyghe school costume",
+          "new": "Traditional male and female Adyghe School costume"
+        },
+        {
+          "column": "CM",
+          "old": "Students at the Adyghe school in Quneitra, Syria, perform physical exercises outdoors in a stone-walled field. Established in 1934 under the leadership of Amin Samkough, this first Circassian school in the Golan Heights taught primary education, sports, and traditional heritage while preserving the native Adyghebze language.",
+          "new": "Students at the Adyghe School in Quneitra, Syria, perform physical exercises outdoors in a stone-walled field. Established in 1934 under the leadership of Amin Samkough, this first Circassian school in the Golan Heights taught primary education, sports, and traditional heritage while preserving the native Adyghebze language."
+        }
+      ],
+      "image": "images/1170.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1170_SYR_20th_The+Adyghe+School+in+Syria.jpg"
+    },
+    {
+      "id": 230,
+      "title": "Cherkess Squadron",
+      "period": "20th",
+      "location": "Diaspora",
+      "country": "Syria",
+      "tribe": "All",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Army, Circassian Cavalry"
+      },
+      "image": "images/230.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/230_SYR_20th_Cherkess+Squadron.jpg"
+    },
+    {
+      "id": 231,
+      "title": "Cherkess Squadron",
+      "period": "20th",
+      "dateTaken": "1922 -",
+      "location": "Diaspora",
+      "country": "Syria",
+      "tribe": "All",
+      "notes": "An original photograph from Damascus of the Circassian troops during the French mandate with Philibert Collet, Commander of the Circassian Cavalry.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Army, Circassian Cavalry"
+      },
+      "changed": [
+        {
+          "column": "AM",
+          "old": "horses",
+          "new": "Horse"
+        }
+      ],
+      "image": "images/231.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/231_SYR_20th_Cherkess+Squadron.jpg"
+    },
+    {
+      "id": 1138,
+      "title": "Circassian Cavalry Squadron in Syria",
+      "period": "20th",
+      "dateTaken": "1922 - 1946",
+      "location": "Diaspora",
+      "country": "Syria",
+      "names": "Sitting: Mohamad Salim Safar Baktamar, and standing: Jankari Shkai",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Badge, Groupement Cherkess, Circassian Squadron"
+      },
+      "image": "images/1138.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1138_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg"
+    },
+    {
+      "id": 1139,
+      "title": "Circassian Cavalry Squadron in Syria",
+      "period": "20th",
+      "dateTaken": "1922 - 1946",
+      "location": "Diaspora",
+      "country": "Syria",
+      "names": "Sitting: Mohamad Salim Safar Baktamar, andon the right Jawad Anzor",
+      "dignitaries": "Jawad Talostan Anzor",
+      "dignitaryBorn": "1900",
+      "dignitaryDied": "1948",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Badge, Groupement Cherkess, Circassian Squadron"
+      },
+      "image": "images/1139.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1139_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg"
+    },
+    {
+      "id": 1142,
+      "title": "Circassian Cavalry Squadron in Syria",
+      "period": "20th",
+      "dateTaken": "1922 - 1946",
+      "location": "Diaspora",
+      "country": "Syria",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Groupement Cherkess, Circassian Squadron"
+      },
+      "image": "images/1142.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1142_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg"
+    },
+    {
+      "id": 1147,
+      "title": "Circassian Cavalry Squadron in Syria",
+      "period": "20th",
+      "dateTaken": "1923 - 1946",
+      "location": "Diaspora",
+      "country": "Syria",
+      "context": {
+        "other": "Groupement Cherkess, Circassian Squadron"
+      },
+      "image": "images/1147.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1147_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg"
+    },
+    {
+      "id": 308,
+      "title": "Fatima Natyrbova (Sheretlukova)",
+      "period": "20th",
+      "dateTaken": "1908",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Krasnodar",
+      "names": "Fatima Natyrbova (Sheretlukova)",
+      "dignitaries": "Fatima Natyrbova (Sheretlukova)",
+      "dignitaryBorn": "1890",
+      "dignitaryDied": "1983",
+      "notes": "Participated in the Circassian charity evening in Ekaterinodar in 1908 and got indroduced to her future husband Kutchuk Natyrbov and got married in 1909. In 1919 they moved to the Ottman Empire and she established there The Circassian woman Committee and helped refugees. She moved with her husband, 4 children, and two sisters to USA in 1923 and kept her activism for the circassian till she passed away.",
+      "context": {
+        "ornaments": "Traditional female costumes",
+        "fashion": "Traditional female costume"
+      },
+      "image": "images/308.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/308_RUS_20th_Fatima+Natyrbova+%28Sheretlukova%29.jpg"
+    },
+    {
+      "id": 309,
+      "title": "The traditional dress of Fatima Natyrbova",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Russia",
+      "notes": "This is the traditional circassian dress Fatima Natyrbova (Sheretlukova) was wearing in the Circassian charity evening in Ekaterinodar.",
+      "context": {
+        "ornaments": "Traditional female costumes",
+        "fashion": "Traditional female costume"
+      },
+      "image": "images/309.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/309_RUS_20th_The+traditional+dress+of+Fatima+Natyrbova.jpg"
+    },
+    {
+      "id": 232,
+      "title": "Kabardian",
+      "period": "19th",
+      "dateTaken": "1870 - 1889",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "museum": "Museum of Anthropology and Ethnography, St. Petersburg (Kunstkamera).",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian, French",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Photo Session"
+      },
+      "image": "images/232.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/232_KBR_19th_Kabardian.jpg"
+    },
+    {
+      "id": 994,
+      "title": "Lyubov Dokshokova",
+      "period": "19th",
+      "dateTaken": "1890",
+      "dateType": "Circa",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Krasnogvardeysky District",
+      "sublocality": "Ulap",
+      "names": "Lyubov Edygovna Dokshokova, née Shekhova",
+      "museum": "National Museum of the Republic of Adygea",
+      "notes": "Featuring Lyubov Edygovna Dokshokova, née Shekhova, from the village of Ulyap.",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional male costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "changed": [
+        {
+          "column": "AV",
+          "old": "Traditional female costume,",
+          "new": "Traditional female costume"
+        }
+      ],
+      "image": "images/994.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/994_ADG_19th_Lyubov+Dokshokova.jpg"
+    },
+    {
+      "id": 1004,
+      "title": "Kabardian girl",
+      "period": "19th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "Young Kabardian girl in traditional regional attire, captured by the prominent Caucasian photographer Dmitry Ermakov. The photo could been taken in Tbilisi in his own studio.",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/1004.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1004_KBR_19th_Kabardian+girl.jpg"
+    },
+    {
+      "id": 1005,
+      "title": "Kabardian girl",
+      "period": "19th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian, Georgian",
+      "notes": "Young Kabardian girl in traditional regional attire, captured by the prominent Caucasian photographer Dmitry Ermakov. The photo could been taken in Tbilisi in his own studio.",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/1005.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1005_KBR_19th_Kabardian+girl.jpg"
+    },
+    {
+      "id": 1009,
+      "title": "A wedding in Tugurgoy",
+      "period": "20th",
+      "dateTaken": "1909",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Teuchezhsky District",
+      "sublocality": "Tugurgoi",
+      "originalNames": "Тыгъургъой",
+      "collection": "Boris Nikolaevich Ustinov",
+      "notes": "A wedding in the village of Tugurgoy, Adygea, from 1909.Boris Nikolaevich Ustinov the modern archival historian and collector who rescued and compiled this series for the public. Ustinov’s life's work culminated in the landmark book \"The History of Kuban Photography: 1860–1917\" (История Кубанской фотографии), published in 2013.",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "ritual": "Wedding",
+        "fashion": "Traditional male and female costumes"
+      },
+      "changed": [
+        {
+          "column": "AV",
+          "old": "Traditional female costume,",
+          "new": "Traditional female costume"
+        },
+        {
+          "column": "BD",
+          "old": "wedding",
+          "new": "Wedding"
+        }
+      ],
+      "image": "images/1009.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1009_ADG_20th_A+wedding+in+Tugurgoy.jpg"
+    },
+    {
+      "id": 1012,
+      "title": "A wedding in Tugurgoy",
+      "period": "20th",
+      "dateTaken": "1909",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Teuchezhsky District",
+      "sublocality": "Tugurgoi",
+      "originalNames": "Тыгъургъой",
+      "collection": "Boris Nikolaevich Ustinov",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "A wedding in the village of Tugurgoy, Adygea, from 1909.Boris Nikolaevich Ustinov the modern archival historian and collector who rescued and compiled this series for the public. Ustinov’s life's work culminated in the landmark book \"The History of Kuban Photography: 1860–1917\" (История Кубанской фотографии), published in 2013. This photo is mentioned as one of the collections of Krasnodar Territory State Budgetary Cultural Institution \"E.D. Felitsyn Krasnodar State Historical and Archaeological Museum-Reserve\"",
+      "context": {
+        "ritual": "Wedding",
+        "fashion": "Traditional male and female costumes",
+        "other": "Horse-drawn carriage"
+      },
+      "changed": [
+        {
+          "column": "BD",
+          "old": "wedding",
+          "new": "Wedding"
+        }
+      ],
+      "image": "images/1012.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1012_ADG_20th_A+wedding+in+Tugurgoy.jpg"
+    },
+    {
+      "id": 1015,
+      "title": "Nalmes Ensemble",
+      "period": "20th",
+      "dateTaken": "1935 - 1936",
+      "location": "Homeland",
+      "country": "Adygea",
+      "originalNames": "Нальмэс",
+      "notes": "The group was officially organized and consolidated in 1936. The masterminds behind the collection and transcription of the troupe's early repertoire are known historical figures—namely the artistic director Shaban Kubov and the composer Abdul Bedzhashev",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional male and female costumes",
+        "dance": "Dance circle (Dzhegu)",
+        "instrument": "Accordion (pshine)"
+      },
+      "changed": [
+        {
+          "column": "AV",
+          "old": "Traditional female costume,",
+          "new": "Traditional female costume"
+        },
+        {
+          "column": "BQ",
+          "old": "dance circle (Dzhegu)",
+          "new": "Dance circle (Dzhegu)"
+        }
+      ],
+      "image": "images/1015.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1015_ADG_20th_Nalmes+Ensemble.jpg"
+    }
+  ]
+}

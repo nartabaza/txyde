@@ -1,0 +1,411 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 1058,
+      "description": "A photograph dating to 1861 - 1865 from Abkhazia, titled Types of the Caucasus. Tsebelda residents, featuring four armed Abkhazian highlanders, three standing and one seated. Some sources indicate that they were members of the native militia fighting alongside the imperial troops. The photograph is preserved in the State Historical Museum. Inventory: И VI 14252.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Original title “Кавказские типы. Цебельдинцы” (Types of the Caucasus. Tsebelda residents). Matches the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Handwriting along the top edge and a letter “Ш” at the bottom right are cut off and could not be read."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Several men wear medals on their chests; the keywords give St. George Cross. The draft does not name the medals."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the four men?"
+        }
+      ]
+    },
+    {
+      "id": 1065,
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in a traditional embroidered hat with a tassel. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": false,
+          "text": "Date taken is 1910 - 1913; the notes say the photo was taken in 1910 and stamped in 1913. The draft uses 1910, from the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mirror text at the top reads “Э.О.Р.М.И.АЛ.III.1913” (Ethnographic Department of the Russian Museum of Emperor Alexander III, 1913), partly cut off at the right edge. Matches the notes and the keywords."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Same notes as ID 1066, a different photograph of a girl in a hat of the same pattern."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the girl? Is she the same girl as in ID 1066?"
+        }
+      ]
+    },
+    {
+      "id": 1066,
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in a traditional embroidered hat with a tassel. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": false,
+          "text": "Date taken is 1910 - 1913; the notes say the photo was taken in 1910 and stamped in 1913. The draft uses 1910, from the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mirror text at the top reads “Э.О.Р.М.И.АЛ.III.1913” (Ethnographic Department of the Russian Museum of Emperor Alexander III, 1913). Matches the notes and the keywords."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Same notes as ID 1065, a different photograph of a girl in a hat of the same pattern."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the girl? Is she the same girl as in ID 1065?"
+        }
+      ]
+    },
+    {
+      "id": 1078,
+      "description": "A photograph from around 1870, from Maykop, Adygea, featuring an Abzakh girl in Circassian traditional costume, taken by the photographer A. S. Starzhevsky. The photograph belongs to an archival collection preserved at the D.N. Anuchin Research Institute and Museum of Anthropology of Lomonosov Moscow State University. The collection was originally brought together by the Caucasian researcher E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the title, column CL (Abdzekh girl → Abzakh girl), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to column BM (“Traditional female costume,” → “Traditional female costume”), not yet in the sheet."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes spell the tribe Abdzekh; the tribe field has Abzakh/Abadzekh. The draft uses the title’s Abzakh."
+        },
+        {
+          "type": "date",
+          "blocking": false,
+          "text": "Date taken is circa 1870; the notes say 1870s. The draft uses “around 1870”."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the girl?"
+        }
+      ]
+    },
+    {
+      "id": 1081,
+      "description": "An 1881 trade card issued by Abdul Cigarettes, titled Circassia, from the Races of Mankind series (T181), showing a bearded man in a mail hood and a spiked helmet. It is part of The Jefferson R. Burdick Collection at The Metropolitan Museum of Art. Object Number: 63.350.246.181.8.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Card text reads “CIRCASSIA.” Matches the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to column BM (“military halmet from the late middle ages.” → “Military halmet from the late Middle Ages.”), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The earlier draft noted the same picture on IDs 1080 and 1082, outside this batch."
+        }
+      ]
+    },
+    {
+      "id": 1109,
+      "description": "A hand-coloured copperplate engraved map by the German cartographer Johann Baptist Homann, created in Nuremberg around 1720, titled Tabula geographica qua pars Russiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, marking CIRCASSIA seu REGIO CIRCASSIORUM, PETIGORIA and CABARDINIA.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same image as ID 121 (same map, same scan), and the image file name starts “1109_121_”. Keep both rows or merge them?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Cartouche reads “Tabula Geographica qua pars Russiæ Magnæ, Pontus Euxinus seu Mare Nigrum et Tartaria Minor cum finitimis Bulgariæ, Romaniæ et Natoliæ Provinciis exhibetur a Ioh. Baptista Homanno Sac. Cæs. Majestatis Geographo Noribergae. Cum Privilegio S.C.M.” (A geographic map showing part of Great Russia, the Euxine Sea or Black Sea and Lesser Tartary, with the neighbouring provinces of Bulgaria, Romania and Anatolia, by Johann Baptist Homann, Geographer to His Sacred Imperial Majesty, Nuremberg. With the privilege of His Sacred Imperial Majesty). Matches the notes."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes spell “Rusiae”; the map prints “RUSSIÆ”. The draft uses Russiae, as on the map."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Circassia is labelled “CIRCASSIA seu REGIO CIRCASSIORUM” (Circassia, or the region of the Circassians), with PETIGORIA and CABARDINIA below it, copied as printed. The draft does not say “from Nuremberg” as the place shown; Nuremberg is where the notes say the map was created."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The cartographer comes from the notes; the creator and photographer fields are empty here, while ID 121 has Homann in the photographer field."
+        }
+      ]
+    },
+    {
+      "id": 1114,
+      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse in front of a thatched house. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 1161 (same riders, horse, house and fence; both notes give catalogue number 3504). ID 1161 is a wider print with children on the left. Keep both rows?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads “3504 Кубанская область. Лоовскій аулъ. […] Джандарова, Хаджи-ханъ верхомъ и Ло[…]” (3504 Kuban Oblast. Loovsky aul. […] Dzhandarova, Hadji-Khan on horseback and Lo[…]). A mark hides the word before “Джандарова” and the end is cut off. Matches the notes for the number, place and name."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Photographer: the field gives Yermakov (Ermakov), the notes Ermakov. The draft uses the field’s Yermakov."
+        },
+        {
+          "type": "date",
+          "blocking": false,
+          "text": "Date taken is 1871 - 1890; the notes say between the 1870s and 1890s. The draft uses the date field."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the female companion? The caption may name her (“Джандарова”, “Ло[…]”)."
+        }
+      ]
+    },
+    {
+      "id": 1118,
+      "description": "A 20th-century photograph featuring Sasa Sagidovna Khurum from Pseytuk, Adygea, in Circassian traditional festive costume with long split sleeves, taken at the Bolshoi Theatre in Moscow for the anniversary of the October Revolution. The split sleeves represent an ancient tradition, hanging loosely from the shoulder rather than serving as the modern open-front pendants. The costume was a handcrafted family heirloom, lost during a wartime evacuation.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to the notes, column CM (Pseituk → Pseytuk), not yet in the sheet."
+        },
+        {
+          "type": "place",
+          "blocking": false,
+          "text": "The place fields give Pseytuk, Adygea, and the notes say the photo was taken at the Bolshoi Theatre in Moscow. The draft gives Pseytuk as where she was from and Moscow as where the photo was taken."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the photograph, or which anniversary of the October Revolution?"
+        }
+      ]
+    },
+    {
+      "id": 1119,
+      "description": "A photograph thought to date to the late 19th or early 20th century (circa 1890s–1910s), featuring Murat Khadzhokov (Hadzhoque) from Pshikuykhabl, Adygea, on horseback in Circassian traditional male costume with a sword.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The period field is empty; the notes say circa 1890s–1910s. Set the period?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The original names field holds “Пщыкъуйхьабл”, the village name Pshikuykhabl in Circassian, not a person’s name."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The draft uses the title’s Murat Khadzhokov and adds the notes’ form Hadzhoque in brackets."
+        }
+      ]
+    },
+    {
+      "id": 1125,
+      "description": "A 1911 photograph from Krasnodar, Russia, featuring Batyrbek Shardanov, Mikhail Pavlovich Babych and Sultan Devlet-Girey among the Circassians of the Kuban Oblast. Batyrbek Bekmurazovich Shardanov (1860–1937) was a Circassian (Kabardian) nobleman, civil engineer, public intellectual and philanthropist, and the first Kabardian railway engineer in the Russian Empire. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads “Б. Б. ШАРДАНОВ И М. П. БАБЫЧ СРЕДИ ЧЕРКЕСОВ КУБАНСКОЙ ОБЛАСТИ. ФОТО 1911 г.” (B. B. Shardanov and M. P. Babych among the Circassians of the Kuban Oblast. Photo 1911). Matches the title, date and notes."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes give the patronymic as Bekmurazovich (or Murzabekovich); the names field has Bekmurazovich. The draft uses Bekmurazovich."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Positions: the names field puts Babych first or second in the middle row, Shardanov third in the middle row and Devlet-Girey first in the seated row. The draft names them without positions. Which one is Babych?"
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Dates or background for Mikhail Pavlovich Babych and Sultan Devlet-Girey?"
+        }
+      ]
+    },
+    {
+      "id": 1161,
+      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse, with children standing by the house on the left. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. Some sources say this print was part of the album of J. Guthrie Watson (c. 1850–1913), an English traveller and member of the Conservative Club in London, who appears to have been a former military officer. In 1889 he journeyed across the Russian Empire, including Circassia in the North Caucasus, and on his return to England published the photo-album A Journey Across Russia. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 1114 (same riders, horse, house and fence; both notes give catalogue number 3504). This is a wider print showing children on the left. Keep both rows?"
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Photographer: the field gives Yermakov (Ermakov), the notes Ermakov. The draft uses the field’s Yermakov."
+        },
+        {
+          "type": "date",
+          "blocking": false,
+          "text": "Date taken is 1871 - 1890; the notes say between the 1870s and 1890s. The draft uses the date field."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the female companion? Who are the children by the house?"
+        }
+      ]
+    },
+    {
+      "id": 1171,
+      "description": "A 1926 photograph from Damascus, Syria, in the Circassian diaspora, featuring Ahmad Nami (1873–1963), full name Ahmad Ibrahim Fakhri Nami (Damat Ahmet Nami). He served as the second President of Syria and its fifth Prime Minister, and was married to Aysha, the daughter of Ottoman Sultan Abdul Hamid II.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The source is Almusawar magazine, Cairo, issue 90; the draft leaves the publication out, as the style guide does for books."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The notes do not say how he is linked to the Circassians. Add it?"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "description": "A 21st-century photograph from Kfar Kama, Israel, in the Circassian diaspora, featuring a man and a woman in Circassian traditional costume dancing in front of a black stone house.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The names field reads “Apsha Rustam, !” and looks unfinished. Who are the two dancers?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The costume field lists Fasha and Tsai; the draft says Circassian traditional costume."
+        }
+      ]
+    },
+    {
+      "id": 42,
+      "description": "A photograph dating to 1913 - 1915 from Kabekhabl, Adygea, featuring Galim Shaov with students in Circassian traditional costume, the girls wearing necklaces. Some sources say the photograph is from Panazhkuay.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which one is Galim Shaov? Two older men are seated: one in a white turban holding a book, one in a fur hat holding a cane."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is 1913 - 1915 an estimate? No date type is given."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes spell Panazhkuay; the place category note has Panazhikuay. The draft uses the notes’ Panazhkuay."
+        }
+      ]
+    },
+    {
+      "id": 102,
+      "description": "A 1927 photograph from Hakurynehebl, Adygea, showing residents of the village performing Chapshe, a traditional healing ritual, for the 15-year-old rider Talib Khataovich Kubov, who broke his leg during a race. Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the “Dae”, a young woman who cares for the patient until recovery, Khadjikhan Shalikhovna Meretukova. When a person fell sick, people visited, played music, sang and played games, believing this helped the ill recover quickly and showed respect to Sozeresh, the lord of sickness and health. On the ground in front of the bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Ritual name: the title has Chapshe, the notes “Klapshch”, the original name “КӀапщэ”. The draft uses the title’s Chapshe."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes spell the village Khakurinokhabl; the draft uses the place field’s Hakurynehebl."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Surname Meretukova comes from the notes; the names field gives only Khadjikhan Shalikhovna. Patronymic Khataovich comes from the names field."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Writing at the bottom left reads “В Канатов” (V. Kanatov), matching the photographer field. The draft leaves the photographer out."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "description": "A hand-coloured copperplate engraved map by the German cartographer Johann Baptist Homann, created in Nuremberg around 1720, titled Tabula geographica qua pars Russiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, marking CIRCASSIA seu REGIO CIRCASSIORUM, PETIGORIA and CABARDINIA.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same image as ID 1109 (same map, same scan; 1109’s image file name starts “1109_121_”). Keep both rows or merge them?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to column CC (Black sea basin → Black Sea basin), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Cartouche reads “Tabula Geographica qua pars Russiæ Magnæ, Pontus Euxinus seu Mare Nigrum et Tartaria Minor cum finitimis Bulgariæ, Romaniæ et Natoliæ Provinciis exhibetur a Ioh. Baptista Homanno Sac. Cæs. Majestatis Geographo Noribergae. Cum Privilegio S.C.M.” (A geographic map showing part of Great Russia, the Euxine Sea or Black Sea and Lesser Tartary, with the neighbouring provinces of Bulgaria, Romania and Anatolia, by Johann Baptist Homann, Geographer to His Sacred Imperial Majesty, Nuremberg. With the privilege of His Sacred Imperial Majesty). Matches the notes."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes spell “Rusiae”; the map prints “RUSSIÆ”. The draft uses Russiae, as on the map."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Circassia is labelled “CIRCASSIA seu REGIO CIRCASSIORUM” (Circassia, or the region of the Circassians), with PETIGORIA and CABARDINIA below it, copied as printed. The draft does not say “from Nuremberg” as the place shown; Nuremberg is where the notes say the map was created."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Homann is entered in the photographer field; the draft calls him the cartographer, as the notes do."
+        }
+      ]
+    }
+  ]
+}

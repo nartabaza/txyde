@@ -1,0 +1,427 @@
+{
+  "batch": "mvp-6",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 778,
+      "title": "Noble Circassian and Princess",
+      "period": "19th",
+      "dateTaken": "1799 - 1802",
+      "location": "Homeland",
+      "artType": "Lithograph",
+      "artDate": "1799-1802",
+      "museum": "https://www.britishmuseum.org/collection/object/P_1869-0508-295",
+      "book": "plate 18 of a French edition of Peter Simon Pallas, 'Travels through the southern provinces of the Russian Empire'",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "other": "Weapons, long pipe"
+      },
+      "changed": [
+        {
+          "column": "Z",
+          "old": "1799-1802",
+          "new": "1799 - 1802"
+        }
+      ],
+      "image": "images/778.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/778_nAn_19th_Noble+Circassian+and+Princess.jpg"
+    },
+    {
+      "id": 779,
+      "title": "Circassian on Horseback",
+      "period": "19th",
+      "dateTaken": "1799 - 1803",
+      "location": "Homeland",
+      "artType": "Lithograph",
+      "artDate": "1799-1803",
+      "museum": "https://www.britishmuseum.org/collection/object/P_1869-0508-297",
+      "book": "plate 20 of a French edition of Peter Simon Pallas, 'Travels through the southern provinces of the Russian Empire'",
+      "context": {
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Weapons"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        },
+        {
+          "column": "Z",
+          "old": "1799-1803",
+          "new": "1799 - 1803"
+        }
+      ],
+      "image": "images/779.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/779_nAn_19th_Circassian+on+Horseback.jpg"
+    },
+    {
+      "id": 789,
+      "title": "Two girls and a boy",
+      "period": "20th",
+      "dateTaken": "1910",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Adygea",
+      "photographer": "Alexander Alexandrovich Miller",
+      "tribe": "Bzhedug/Bjedugh",
+      "museum": "https://collection.ethnomuseum.ru/entity/OBJECT/389446?utm_source=Pinterest&utm_medium=organic",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "The original dimentions 11.3 x 8.3, Kuban region (The source doesn't mention the exact city or place)",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional female costume"
+      },
+      "image": "images/789.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/789_ADG_20th_Two+girls+and+a+boy.jpg"
+    },
+    {
+      "id": 791,
+      "title": "Circassian of Kuban",
+      "period": "20th",
+      "dateTaken": "1910",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "museum": "https://ethnomuseum.ru/events1/exhibitions/past/vystavka-kul-tura-bez-granic-nasledie-narodov-karachaevo-cherkesii-v-sobranii-rossijskogo-etnograficheskogo-muzeya/",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional male and female costumes",
+        "other": "Weapons"
+      },
+      "image": "images/791.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/791_KCHR_20th_Circassian+of+Kuban.jpg"
+    },
+    {
+      "id": 793,
+      "title": "Circassian of Terek",
+      "period": "20th",
+      "dateTaken": "1906",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Terek",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "villages of Kudenetovo and Misostovo",
+      "context": {
+        "house": "Tiled roof",
+        "fashion": "Traditional male costume",
+        "other": "dagger"
+      },
+      "changed": [
+        {
+          "column": "BB",
+          "old": "tiled roof",
+          "new": "Tiled roof"
+        }
+      ],
+      "image": "images/793.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/793_KBR_20th_Circassian+of+Terek.jpg"
+    },
+    {
+      "id": 794,
+      "title": "The Parade in St Petersburg",
+      "period": "19th",
+      "dateTaken": "1832 - 1837",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Saint-Petersburg",
+      "names": "Pshymakhue Tyghuen, Ali Tamby, and Bekmirza Aydemir",
+      "originalNames": "Парад по случаю окончания военных действий в Царстве Польском 6 октября 1831 года на Царицыном лугу в Петербурге",
+      "dignitaries": "Bekmirza Aydemir",
+      "artType": "Painting",
+      "creator": "Grigory Chernetsov",
+      "artDate": "1832 - 1837",
+      "artOwner": "The State Russian Museum, Mikhailovsky Palace",
+      "museum": "The State Russian Museum, Mikhailovsky Palace",
+      "notes": "Parade Celebrating the End of Military Action in the Kingdom of Poland on Tsaritsa Meadow in St Petersburg on 6 october 1831, and the painting is housed inside the main building of the museum complex, the Mikhailovsky Palace.",
+      "context": {
+        "place": "St. petersburg",
+        "art": "oil on canvas",
+        "other": "Parade Celebration"
+      },
+      "image": "images/794.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/794_RUS_19th_The+Parade+in+St+Petersburg.jpg"
+    },
+    {
+      "id": 795,
+      "title": "Bekmirza Aydemir with Pshymakhue and Tamby",
+      "period": "19th",
+      "dateTaken": "1832 - 1837",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Saint-Petersburg",
+      "names": "Pshymakhue Tyghuen, Ali Tamby, and Bekmirza Aydemir",
+      "originalNames": "Айдемыр Бэчмырзэ, Тыгъуэн Пщымахуэ, Тамбий Алий",
+      "dignitaries": "Bekmirza Aydemir",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "artType": "Painting",
+      "creator": "Grigory Chernetsov",
+      "artDate": "1832 - 1837",
+      "artOwner": "The State Russian Museum, Mikhailovsky Palace",
+      "museum": "The State Russian Museum, Mikhailovsky Palace",
+      "notes": "It is a very small fragment of a panoramic painting and it is housed inside the main building of the museum complex, the Mikhailovsky Palace.",
+      "context": {
+        "art": "oil on canvas",
+        "fashion": "Military costumes from the late Middle Ages.",
+        "other": "Parade Celebration"
+      },
+      "changed": [
+        {
+          "column": "BM",
+          "old": "military costumes from the late middle ages.",
+          "new": "Military costumes from the late Middle Ages."
+        }
+      ],
+      "image": "images/795.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/795_RUS_19th_Bekmirza+Aydemir+with+Pshymakhue+and+Tamby.jpg"
+    },
+    {
+      "id": 800,
+      "title": "Caucasian Truce of 1864",
+      "period": "20th",
+      "dateTaken": "1900",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Krasnodar",
+      "locality": "Sochi",
+      "sublocality": "Krasnaya Polyana",
+      "names": "Grand Duke Mikhail Nikolaevich",
+      "artType": "Painting",
+      "creator": "Franz Roubaud",
+      "artDate": "1900",
+      "artOwner": "In April 2020, the Brussels antique art salon \"Au fil du temps SA\" put this painting up for sale",
+      "notes": "This painting is titled \"The End of the Caucasian War\" (or \"Reading the Manifesto on the End of the Caucasian War\") by Russian artist Franz Roubaud, created around 1900. It depicts the final military engagement of the Caucasian War, known as the Battle of Qbaada (or Kbaade), which took place in present-day Krasnaya Polyana on May 21, 1864. The scene shows Grand Duke Mikhail Nikolaevich reading a manifesto to Russian troops and local leaders, signaling the end of the conflict and the annexation of Circassia by the Russian Empire.",
+      "context": {
+        "place": "Krasnaya Polyana",
+        "art": "oil on canvas",
+        "fashion": "Traditional male costume",
+        "other": "Russian-Circassian war, truce"
+      },
+      "image": "images/800.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/800_RUS_20th_Caucasian+Truce+of+1864.jpg"
+    },
+    {
+      "id": 806,
+      "title": "Pkhechech",
+      "period": "19th",
+      "location": "Homeland",
+      "country": "Adygea",
+      "museum": "National Museum of the Republic of Adygea",
+      "context": {
+        "ornaments": "Symbols on wood",
+        "instrument": "Pkhechech"
+      },
+      "image": "images/806.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/806_ADG_19th_Pkhechech.jpg"
+    },
+    {
+      "id": 821,
+      "title": "Kidnapping a Circassian woman",
+      "period": "19th",
+      "dateTaken": "1827",
+      "location": "Homeland",
+      "artType": "Sketch",
+      "creator": "Sir George Hayter",
+      "artDate": "1827",
+      "artOwner": "New Haven, Yale Center for British Art",
+      "museum": "New Haven, Yale Center for British Art",
+      "notes": "Banditti of Kurdistan Assisting Georgians in Surprising and Carrying off Circassian Women",
+      "context": {
+        "other": "Kidnapping"
+      },
+      "image": "images/821.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/821_nAn_19th_Kidnapping+a+Circassian+woman.jpg"
+    },
+    {
+      "id": 846,
+      "title": "Kabardian coat of arms",
+      "period": "17th",
+      "dateTaken": "1872",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Moscow",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "artType": "Painting",
+      "creator": "Ivan Maksimov, Dmitry Lvov, and Kremlin Armoury gold-painters",
+      "artDate": "1672",
+      "artOwner": "Russian State Archive of Ancient Acts (RGADA)",
+      "book": "\"Tsarsky Titulyarnik\" (Tsar's Titular Book)",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "It's created by Court artists of the Posolsky Prikaz (Russian Foreign Ministry), and printed in the Tsar's Book of Titles (Tsarsky Titulyarnik) in 1672 in Moscow.",
+      "context": {
+        "ornaments": "Coat of arms",
+        "art": "ink, watercolors, gold leaf, and tempera on paper",
+        "other": "Coat of arms"
+      },
+      "changed": [
+        {
+          "column": "AV",
+          "old": "coat of arms",
+          "new": "Coat of arms"
+        }
+      ],
+      "image": "images/846.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/846_RUS_17th_Kabardian+coat+of+arms.jpg"
+    },
+    {
+      "id": 856,
+      "title": "Tatlustan Tabulov",
+      "period": "19th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Tatlustan Tabulov first standing from left",
+      "originalNames": "Татлустан Закериевич Табу́лов",
+      "dignitaries": "Tatlustan Zakerivich Tabulov",
+      "dignitaryBorn": "1879",
+      "dignitaryDied": "1956",
+      "tribe": "Abazin",
+      "notes": "Tatlustan Tabulov is the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on Circassian and Abazin languages, the first professional abazin-speaking writer. He was a man of great spiritual charisma, passionately fought for the enlightenment of his people, acquisition of written language, great literature and culture by them.",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/856.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/856_KCHR_19th_Tatlustan+Tabulov.jpg"
+    },
+    {
+      "id": 857,
+      "title": "Tatlustan Tabulov",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "names": "Tatlustan Tabulov",
+      "originalNames": "Татлустан Закериевич Табу́лов",
+      "dignitaries": "Tatlustan Zakerivich Tabulov",
+      "dignitaryBorn": "1879",
+      "dignitaryDied": "1956",
+      "tribe": "Abazin",
+      "notes": "Tatlustan Tabulov is the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on Circassian and Abazin languages, the first professional abazin-speaking writer. He was a man of great spiritual charisma, passionately fought for the enlightenment of his people, acquisition of written language, great literature and culture by them.",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/857.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/857_KCHR_20th_Tatlustan+Tabulov.jpg"
+    },
+    {
+      "id": 859,
+      "title": "Making mats",
+      "period": "20th",
+      "location": "Homeland",
+      "artType": "Cattail mat",
+      "museum": "The National Museum of Armenia",
+      "notes": "The main material for mats was cattail. The mats varied in color. This multicolored appearance was achieved either by dyeing the cattail with natural and artificial dyes, or by drying it. If the cattail was dried in the sun, it turned yellow; if it was dried in a dark, dry place, it turned green; and if the material was placed directly on the riverbed, it turned black",
+      "context": {
+        "ornaments": "Cattail mat"
+      },
+      "image": "images/859.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/859_nAn_20th_Making+mats.jpg"
+    },
+    {
+      "id": 860,
+      "title": "Cattail mats",
+      "period": "21st",
+      "location": "Homeland",
+      "artType": "Cattail mat",
+      "notes": "The oldest puable mat ever found in the North Caucasus is a mat from the Nalchik burial mound, dating back to the Maikop culture period (3rd-2nd millennia BC).",
+      "context": {
+        "ornaments": "Cattail mat"
+      },
+      "image": "images/860.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/860_nAn_21st_Cattail+mats.jpg"
+    },
+    {
+      "id": 863,
+      "title": "Kabardian horse",
+      "period": "20th",
+      "dateTaken": "1938",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Bakhsan",
+      "sublocality": "Nizhny Kurkuzhin",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "A broodmare named or branded as Sholokh, the horse was born in 1928",
+      "context": {
+        "fashion": "Peasant costume"
+      },
+      "image": "images/863.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/863_KBR_20th_Kabardian+horse.jpg"
+    },
+    {
+      "id": 869,
+      "title": "Two Circassians in Al Quds",
+      "period": "20th",
+      "dateTaken": "1930",
+      "dateType": "Circa",
+      "location": "Diaspora",
+      "country": "Palestine",
+      "region": "Al Quds",
+      "museum": "Berlin Ethnologisches Museum",
+      "notes": "The sources mention that these Circassian are from Syria with no additional details",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/869.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/869_Palestine_20th_Two+Circassians+in+Al+Quds.jpg"
+    },
+    {
+      "id": 870,
+      "title": "Two Circassians in Al Quds",
+      "period": "20th",
+      "dateTaken": "1930",
+      "dateType": "Circa",
+      "location": "Diaspora",
+      "country": "Palestine",
+      "region": "Al Quds",
+      "museum": "Berlin Ethnologisches Museum",
+      "notes": "The sources mention that these Circassian are from Syria with no additional details",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/870.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/870_Palestine_20th_Two+Circassians+in+Al+Quds.jpg"
+    },
+    {
+      "id": 873,
+      "title": "Two Circassian Dzhigits in London",
+      "period": "20th",
+      "dateTaken": "1913 - 1914",
+      "location": "Diaspora",
+      "country": "United Kingdom",
+      "region": "London",
+      "sublocality": "Woolwich",
+      "museum": "Museum of the Civilisations of Europe and the Mediterranean, Paris.",
+      "notes": "Two Circassian Dzhigits (intrepid horsemen) in Woolwich, London, England, 1913/1914. Provenance: Museum of the Civilisations of Europe and the Mediterranean, Paris. [Musée des Civilisations de l'Europe et de la Méditerranée, Paris]",
+      "context": {
+        "fashion": "Traditional male costume except the dagger"
+      },
+      "image": "images/873.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/873_UK_20th_Two+Circassian+Dzhigits+in+London.jpg"
+    },
+    {
+      "id": 874,
+      "title": "Mountain Republic",
+      "period": "20th",
+      "dateTaken": "1919",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Dagestan",
+      "locality": "Buynaksk",
+      "names": "Pshemakho Tamashevich Kotsev, Najmuddin Gotsinsky, and Rashid-Khan Kaplanov.",
+      "museum": "Dagestan Museum of Fine Arts named after P.S. Gamzatova",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "Members of the Government of the Mountainous Republic",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Mountain Republic"
+      },
+      "image": "images/874.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/874_DAG_20th_Mountain+Republic.jpg"
+    }
+  ]
+}

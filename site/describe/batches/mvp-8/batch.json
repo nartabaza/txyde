@@ -1,0 +1,381 @@
+{
+  "batch": "mvp-8",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 964,
+      "title": "A Circassian in front of Jerash colonnade",
+      "period": "19th",
+      "dateTaken": "1867 - 1899",
+      "location": "Diaspora",
+      "country": "Jordan",
+      "region": "Jerash",
+      "photographer": "Félix Bonfils (Maison Bonfils)",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "French",
+      "notes": "Titled Extrémité nord de la grande colonnade.--Djerach The north-end of the grand colonnade / / Bonfils. It shows the northern end of the colonnaded street in the ancient city of Jerash",
+      "image": "images/964.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/964_JRD_19th_A+Circassian+in+front+of+Jerash+colonnade.jpeg"
+    },
+    {
+      "id": 980,
+      "title": "Circassian girl from Starobzhegokay",
+      "period": "20th",
+      "dateTaken": "1910 - 1913",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Takhtamukaysky District",
+      "sublocality": "Starobzhegokay",
+      "photographer": "Alexander Alexandrovich Miller",
+      "tribe": "Bzhedug/Bjedugh",
+      "inscription": "Watermark",
+      "inscriptionLanguage": "Russian",
+      "notes": "The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The photograph was taken in 1910 by the prominent Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region, the village of Starobzhegokay. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection",
+      "context": {
+        "ornaments": "Traditional female costume, chest accessory, Belt",
+        "fashion": "Traditional female costume"
+      },
+      "image": "images/980.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/980_ADG_20th_Circassian+girl+from+Starobzhegokay.jpg"
+    },
+    {
+      "id": 981,
+      "title": "Shyble sacred dance",
+      "period": "20th",
+      "dateTaken": "1920",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Krasnogvardeysky District",
+      "sublocality": "Bzhedugkhabl",
+      "originalNames": "Шыблэ",
+      "notes": "A group of women during a sacred dance in honor of the thunder deity Shyblae. Ethnographic photo. Bzhedugkhabl. Adygea, 1920s",
+      "context": {
+        "ritual": "Sacred dance in honor of the thunder deity Shyble",
+        "dance": "Sacred dance in honor of the thunder deity Shyble"
+      },
+      "changed": [
+        {
+          "column": "BD",
+          "old": "sacred dance in honor of the thunder deity Shyble",
+          "new": "Sacred dance in honor of the thunder deity Shyble"
+        },
+        {
+          "column": "BQ",
+          "old": "sacred dance in honor of the thunder deity Shyble",
+          "new": "Sacred dance in honor of the thunder deity Shyble"
+        }
+      ],
+      "image": "images/981.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/981_ADG_20th_Shyble+sacred+dance.jpg"
+    },
+    {
+      "id": 983,
+      "title": "Djezu Dzhereshtieva",
+      "period": "20th",
+      "dateTaken": "1910",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Stavropol",
+      "sublocality": "Kislovodsk",
+      "photographer": "Grigory Raev (Раев, Григорий Иванович)",
+      "names": "Djezu Dzharashtieva",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "Djezu Dzhereshtieva is a Kabardian girl whose Surename belongs to Karachay and Balkar family that a branch of the family integrated into the noble class of Kabarda.",
+      "context": {
+        "ornaments": "Traditional female costume,",
+        "fashion": "Traditional female costume",
+        "other": "Postcard, Photo session, Profile side"
+      },
+      "image": "images/983.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/983_RUS_20th_Djezu+Dzhereshtieva.jpg"
+    },
+    {
+      "id": 1095,
+      "title": "A card of a Circassian",
+      "period": "19th",
+      "dateTaken": "1889",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1889",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/712832",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A 1889 commercial color lithograph trade card, depicting a Unfamiliar dancing costume, issued by William S. Kimball & Company as part of their \"Dancing Women\" series (N186) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: 63.350.216.186.19",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Unfamiliar dancing costume",
+        "instrument": "Oriantal riqq",
+        "other": "Trade card, ephemera"
+      },
+      "image": "images/1095.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1095_USA_19th_A+card+of+a+Circassian.jpg"
+    },
+    {
+      "id": 1096,
+      "title": "A card of a Circassian",
+      "period": "19th",
+      "dateTaken": "1889",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1889",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/712832",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A 1889 commercial color lithograph trade card, depicting a Unfamiliar dancing costume, issued by William S. Kimball & Company as part of their \"Dancing Women\" series (N186) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: 63.350.216.186.20",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Unfamiliar dancing costume",
+        "instrument": "Oriantal riqq",
+        "other": "Trade card, ephemera"
+      },
+      "image": "images/1096.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1096_USA_19th_A+card+of+a+Circassian.jpg"
+    },
+    {
+      "id": 1177,
+      "title": "Ossetian and Kabardian",
+      "period": "19th",
+      "dateTaken": "1950 - 1961",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Saint-Petersburg",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "artType": "Lithograph",
+      "creator": "Franz Teichel",
+      "artDate": "1950 - 1961",
+      "artOwner": "major museums and libraries worldwide",
+      "book": "Description ethnographique des peuples de la Russie (1862) by Gustave Theodor Pauly",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian, French",
+      "notes": "An ethnographic portrait depicting two men from the North Caucasus—an Ossetian on the left and a Kabardian (Circassian) on the right. Drawn from life by German painter Franz Teichel (b. 1816) in the 1850s (circa 1852–1861) while working in the Russian Empire. The artwork was transferred onto lithographic stones by French artist Jules Laurens and printed as a multi-color chromolithograph by the renowned Parisian firm Imprimerie Lemercier. Released in 1862 in St. Petersburg as part of Gustave Theodor Pauly's landmark ethnographic album, Description ethnographique des peuples de la Russie, published to mark the millennium of the Russian state. so this artwork was Drawn in the Russian Empire (Caucasus/St. Petersburg), printed in Paris, and published in St. Petersburg (1862).",
+      "context": {
+        "art": "Chromolithograph by Jules Laurens",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "image": "images/1177.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1177_RUS_19th_Ossetian+and+Kabardian.jpeg"
+    },
+    {
+      "id": 1178,
+      "title": "Ossetian and Kabardian",
+      "period": "21st",
+      "dateTaken": "2026",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Moscow",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "artType": "Digital edit",
+      "artDate": "2026",
+      "artOwner": "State Historical Museum in Moscow, Russia",
+      "notes": "A modern digital adaptation created by the design team of the State Historical Museum (GIM) in Moscow, rather than a separate 19th-century edition. It was produced specifically as the key promotional banner for the museum's exhibition \"Peoples of Russia. Adyghe (Circassians)\" (Народы России. Адыги (Черкесы)), which opened in November 2026. Graphic designers took the original 1862 vertical plate by Franz Teichel and Jules Laurens, removed the borders and text, enhanced the color contrast, and used digital outpainting to extend the landscape into a wide panoramic format with snow-capped Caucasus peaks for website headers and exhibition posters. The original artwork is an ethnographic portrait depicting two men from the North Caucasus—an Ossetian on the left and a Kabardian (Circassian) on the right",
+      "context": {
+        "art": "Color-enhanced and extended digital edit of an 1862 chromolithograph.",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "image": "images/1178.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1178_RUS_21st_Ossetian+and+Kabardian.jpg"
+    },
+    {
+      "id": 1179,
+      "title": "The Circassian Guards",
+      "period": "19th",
+      "dateTaken": "1880",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "France",
+      "region": "Paris",
+      "artType": "Painting",
+      "creator": "Stanisław Chlebowski (1835–1884)",
+      "artDate": "1880",
+      "notes": "A 1880 artwork Painted in Paris, France (depicting a scene in Constantinople / Istanbul), by Stanisław Chlebowski. The Circassian Guards exemplifies 19th-century Orientalist art. Drawing on sketches and studies from his twelve-year tenure as court painter to Sultan Abdülaziz, Chlebowski reconstructed this sunlit stone courtyard in his Parisian studio, showcasing meticulous architectural detail.",
+      "context": {
+        "ornaments": "Oriental",
+        "place": "Constantinople",
+        "art": "Oil on canvas, visual analysis",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "image": "images/1179.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1179_FRA_19th_The+Circassian+Guards.jpg"
+    },
+    {
+      "id": 1180,
+      "title": "The Circassian Guards",
+      "period": "19th",
+      "dateTaken": "1880",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "France",
+      "region": "Paris",
+      "artType": "Painting",
+      "creator": "Stanisław Chlebowski (1835–1884)",
+      "artDate": "1880",
+      "notes": "A 1880 artwork Painted in Paris, France (depicting a scene in Constantinople / Istanbul), by Stanisław Chlebowski. The Circassian Guards exemplifies 19th-century Orientalist art. Drawing on sketches and studies from his twelve-year tenure as court painter to Sultan Abdülaziz, Chlebowski reconstructed this sunlit stone courtyard in his Parisian studio, showcasing meticulous architectural detail.",
+      "context": {
+        "ornaments": "Oriental",
+        "place": "Constantinople",
+        "art": "Oil on canvas, visual analysis",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "image": "images/1180.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1180_FRA_19th_The+Circassian+Guards.jpg"
+    },
+    {
+      "id": 1181,
+      "title": "Frontier Guards",
+      "period": "19th",
+      "dateTaken": "1814",
+      "location": "Diaspora",
+      "country": "United Kingdom",
+      "artType": "Painting",
+      "creator": "William Allan (1782–1850)",
+      "artDate": "1814",
+      "artOwner": "Hermitage Museum",
+      "museum": "Hermitage, The Winter Palace, Room 301, ГЭ-6881",
+      "notes": "Circassian Prince on Horseback Selling Two Boys",
+      "context": {
+        "art": "Oil on canvas",
+        "fashion": "Traditional male costume",
+        "other": "watchtower"
+      },
+      "image": "images/1181.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1181_UK_19th_Frontier+Guards.jpeg"
+    },
+    {
+      "id": 1183,
+      "title": "A model of the Circassian Scout",
+      "period": "19th",
+      "dateTaken": "1881 - 1885",
+      "location": "Diaspora",
+      "country": "Germany",
+      "region": "Munich",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Polish, German",
+      "notes": "A photograph was taken around 1880 - 1885 in Alfred von Wierusz-Kowalski’s Munich studio, this reference photograph captures a model seated on a wooden sawhorse dummy. Dressed in authentic Circassian attire—including a sheepskin papakha, cherkeska coat, and rifle—from the artist’s personal collection, the staged pose served as a direct study for Ein kaukasischer Reiter. The print is preserved at the District Museum in Suwałki.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Painting Model"
+      },
+      "image": "images/1183.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1183_DEU_19th_A+model+of+the+Circassian+Scout.jpg"
+    },
+    {
+      "id": 1195,
+      "title": "Mehmed Emin Bey Lokh and Issa Nuri Anchok",
+      "period": "20th",
+      "dateTaken": "1910 - 1920",
+      "location": "Diaspora",
+      "country": "Türkiye",
+      "region": "Istanbul",
+      "names": "Mehmed Emin Bey Lokh (Lakh), Issa Nuri Anchok",
+      "dignitaries": "Issa Nuri Anchok",
+      "tribe": "Abazin, Abzakh/Abadzekh",
+      "notes": "Mehmed Emin Bey Lokh (Lakh) who was born in 1855 in the Northwest Caucasus, He was a Barakay Abazin nobleman, Ottoman military officer, political activist, and pioneering journalist. Exiled to Ottoman lands, he served as a gendarmerie major before joining the Young Turk opposition. In 1899, while exiled in Cairo, he established the Circassian Union Society and published İttihad, the world's first Circassian newspaper. and Issa (Isa) Nuri Anchok who was born in Biga in the Ottoman Empire, Issa was an Abzekh Circassian political activist and writer. During the Turkish War of Independence, he co-founded the Association for Securing the Rights of Near Eastern Circassians in 1921. Placed on the 150'likler exile list, he spent fifteen years writing in Syria before returning to Biga following the 1938 amnesty.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Dagger"
+      },
+      "image": "images/1195.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1195_TUR_20th_Mehmed+Emin+Bey+Lokh+and+Issa+Nuri+Anchok.jpg"
+    },
+    {
+      "id": 1196,
+      "title": "Yusuf Suad Neguch",
+      "period": "20th",
+      "dateTaken": "1910 - 1920",
+      "location": "Diaspora",
+      "country": "Türkiye",
+      "region": "Istanbul",
+      "names": "Yusuf Suad Neguch",
+      "dignitaries": "Yusuf Suad Neguch",
+      "dignitaryBorn": "1877",
+      "dignitaryDied": "1930",
+      "tribe": "Shapsugh",
+      "notes": "Yusuf Suad Neguch (1877–1930) was a prominent Circassian intellectual, journalist, lawyer, and educator. Born in Duzce to an exiled Shapsug family, he studied theology and law in Istanbul, where he co-founded cultural organizations, authored Adyghe textbooks, and edited the pioneering newspaper Ğuaze. Returning to Shapsugia to champion native education and autonomy, he endured Soviet exile and died in prison in 1930.",
+      "image": "images/1196.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1196_TUR_20th_Yusuf+Suad+Neguch.png"
+    },
+    {
+      "id": 1200,
+      "title": "A group of armed Abkhazians",
+      "period": "19th",
+      "dateTaken": "1870",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "tribe": "Abkhaz",
+      "museum": "Russian Ethnographic Museum",
+      "notes": "A group of armed Abkhazians from the 1870s, archived in collections such as the Russian Museum of Ethnography.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Weapons, Dagger,"
+      },
+      "image": "images/1200.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1200_ABK_19th_A+group+of+armed+Abkhazians.jpg"
+    },
+    {
+      "id": 1203,
+      "title": "The ring of Maria Temrukovna",
+      "period": "16th",
+      "dateTaken": "1560",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Moscow",
+      "museum": "State Historical Museum",
+      "inscriptionLanguage": "Russian",
+      "notes": "Crafted in the 1560s, this gold signet ring belonged to Tsaritsa Maria (Guasheney) Temrukovna, the Circassian princess and second wife of Ivan the Terrible. Its bezel features a double-headed eagle encircled by her royal Cyrillic seal inscription. Formerly held in the Kremlin Armory Chamber, this rare sixteenth-century artifact is preserved today at the State Historical Museum on Moscow's Red Square",
+      "context": {
+        "other": "Jewelry, Ring"
+      },
+      "image": "images/1203.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1203_RUS_16th_The+ring+of+Maria+Temrukovna.jpg"
+    },
+    {
+      "id": 1204,
+      "title": "The ring of Maria Temrukovna",
+      "period": "16th",
+      "dateTaken": "1560",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Moscow",
+      "museum": "State Historical Museum",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "Crafted in the 1560s, this gold signet ring belonged to Tsaritsa Maria (Guasheney) Temrukovna, the Circassian princess and second wife of Ivan the Terrible. Its bezel features a double-headed eagle encircled by her royal Cyrillic seal inscription. Formerly held in the Kremlin Armory Chamber, this rare sixteenth-century artifact is preserved today at the State Historical Museum on Moscow's Red Square",
+      "context": {
+        "other": "Jewelry, Ring"
+      },
+      "image": "images/1204.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1204_RUS_16th_The+ring+of+Maria+Temrukovna.jpg"
+    },
+    {
+      "id": 1205,
+      "title": "Two Abkhazians from Aibgha",
+      "period": "19th",
+      "dateTaken": "1860 - 1864",
+      "location": "Homeland",
+      "country": "Abkhazia",
+      "region": "Gagra District",
+      "sublocality": "Aibgha",
+      "tribe": "Abkhaz",
+      "inscription": "Watermark",
+      "inscriptionLanguage": "Russian",
+      "notes": "Taken in the early 1860s, this historical portrait depicts two Abkhazian men from the indigenous Aibga (Aibgha) mountain community in the upper Psou River gorge—modern-day Aibgha, Gagra District, Abkhazia. The Aibga community was one of the last mountain societies in the region to resist Russian Imperial forces, holding out until May 1864 before their population was largely displaced or exiled.",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/1205.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1205_ABK_19th_Two+Abkhazians+from+Aibgha.jpg"
+    }
+  ]
+}

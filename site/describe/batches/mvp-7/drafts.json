@@ -1,0 +1,435 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 881,
+      "description": "A 1960 photograph from Kfar Kama, Israel, in the Circassian diaspora, featuring Kheraldin and Husen Tyhaukhue, with Shebub in the middle, seated around a brazier. Kheraldin, who had a son named Ahmad, was the mayor of Kfar Kama at that time.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to CL (Circassian of Kfar kama → Circassian of Kfar Kama), not yet in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to CM (\"mayor of Kfar kama\" → \"mayor of Kfar Kama\"), not yet in the sheet."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which of the two outer men is Kheraldin and which is Husen? Draft names them without positions."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Does the surname Tyhaukhue apply to both Kheraldin and Husen, and what is Shebub's surname?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Photographer Boris Carmi is in the data and not in the description, as in the approved examples."
+        }
+      ]
+    },
+    {
+      "id": 895,
+      "description": "A 1939 photograph from Abkhazia, featuring an elderly Abkhazian man with a beard, wearing an Abkhazian headband.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed. Name of the man?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The context says \"profile view\"; the image shows the face turned three-quarters to the left. Draft leaves the view out."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The top edge of the image shows a black phone status bar from a screenshot; a clean scan would be better."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Date type is empty; draft uses 1939 as an exact year."
+        }
+      ]
+    },
+    {
+      "id": 898,
+      "description": "A 1927 photograph from Hakurynehebl, Adygea, showing residents of the village performing the Chapshe, a Circassian healing ritual, for 15-year-old rider Talib Kubov, who broke his leg during a race. Talib Khataovich Kubov lies in the bed; seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov, and standing on the right is the \"Dae\", a young woman who cares for the patient until recovery, Khadjikhan Shalikhovna Meretukova. When a person fell sick, people would visit, play music, sing and play games in a merry atmosphere, believing it helps the sick recover quickly and shows respect and hospitality to Sozeresh, the lord of sickness and health. On the ground in front of the bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to BB (outside → Outside), not yet in the sheet."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes spell the village \"Khakurinokhabl\"; draft uses \"Hakurynehebl\" from the sub-locality field."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "The notes call the ritual \"Klapshch\"; draft uses the title's \"Chapshe\" (original name КӀапщэ)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The names field gives the Dae as \"Khadjikhan Shalikhovna\"; draft adds the surname Meretukova from the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "A woman holding an accordion stands on the left and \"Azze the healer\" is in the keywords; neither is in the description."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Date type is empty; draft uses 1927 as an exact year. Photographer V. Kanatov is not in the description."
+        }
+      ]
+    },
+    {
+      "id": 900,
+      "description": "A photograph dating to 1920 - 1930, from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with family members, with an accordion at their feet. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which of the four people is Zuli, and who are the family members? Draft names her without a position."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Zuli was born in 1912, so she was 8 to 18 in 1920 - 1930. Is a narrower year known?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 901,
+      "description": "A 1930 photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) (left) and her husband Kaplan Dzyba (right). She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Positions follow from the image: a woman on the left and a man in a papakha (fur hat) on the right."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Date type is empty; draft uses 1930 as an exact year."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 902,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) in Circassian traditional costume, standing beside an accordion placed on a chair. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year and place of this studio portrait?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 903,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) playing the accordion while her son Georgy Dzyba dances in front of her, both in Circassian traditional costume. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year and place of the photo?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 904,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) playing the accordion on stage (left), with two men in Circassian traditional costume, one dancing and one holding a drum. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Names of the two men, year and the stage or ensemble?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The image looks like a still from a video; the image URL ends in .png while the other photos are .jpg."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Photographer Kostya Shkhagoshev is in the data and not in the description."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 905,
+      "description": "A 1950 photograph from Red Square, Moscow, Russia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with a group of men and women. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "text": "Location is \"Diaspora\" but the country is Russia (region Moscow). Should Location be Homeland, or is Diaspora meant for Moscow? Draft leaves out \"in the Circassian diaspora\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which person is Zuli, and what was the occasion of the visit?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "\"Red Square\" is from the place context \"The red square\"."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 906,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) holding an accordion in the centre of a large outdoor group of men and women in costume. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Most of the men wear Circassian traditional costume, while many women wear what looks like Russian folk dress. Is this a joint ensemble or festival, and which year?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Position \"in the center\" is from the names field."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 907,
+      "description": "A 1950 photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989), fourth from the left in the seated row, playing the accordion with an ensemble of men and women in Circassian traditional costume. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Position is from the names field (\"the forth sitting\"); the fourth seated person from the left is the woman with an accordion."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the ensemble?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Date type is empty; draft uses 1950 as an exact year."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 908,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with an accordion in a field beside a bus, with a young man, a young woman and a small child. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Is Zuli the woman holding the accordion, and who are the young man, the young woman and the child?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 909,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) in Circassian traditional costume, playing the accordion outdoors. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year and place of the photo?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 910,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) seated and playing the accordion while five women clap and dance in a room with posters and documents on the walls. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "The room looks like a museum exhibition; one poster partly reads \"...в Карачаево...\" (in Karachayevo). Which museum, and which year?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Same setting and session as ID 911, not a duplicate."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 911,
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) seated and playing the accordion. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "A newspaper on the wall partly reads \"...ковъ «Правды»\" (\"...of Pravda\"); not used in the description."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Same exhibition room as ID 910. Which museum, and which year?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 912,
+      "description": "A photograph dating to 1980 - 1989, from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with her granddaughter. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the granddaughter?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"celebrated\" from the notes (no judgement adjectives); the draft says \"an Abazin accordionist\"."
+        }
+      ]
+    },
+    {
+      "id": 913,
+      "description": "A memorial plaque on the house of Zuli Dzhambotovna Yerizheva (1912-1989) in Psyzh, Karachay-Cherkessia. The plaque reads that she lived in this house and was the accompanist of the Karachay-Cherkess State Song and Dance Ensemble, and the first highland woman in Karachay-Cherkessia to be named Honoured Artist of the Russian Federation.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Plaque reads \"В этом доме жила ЕРИЖЕВА ЗУЛИ ДЖАМБОТОВНА – концертмейстер Карачаево-Черкесского государственного ансамбля песни и танца, первая женщина-горянка в КЧР заслуженная артистка Российской Федерации. 1912 - 1989\" (Yerizheva Zuli Dzhambotovna lived in this house – accompanist of the Karachay-Cherkess State Song and Dance Ensemble, the first highland woman in the KChR [Karachay-Cherkess Republic] to be Honoured Artist of the Russian Federation. 1912 - 1989). Matches the dignitary's dates."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Psyzh is from the notes; the place fields give only the country."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "When was the photo of the plaque taken? The period is 20th, but the plaque was put up after her death in 1989; draft gives no date."
+        }
+      ]
+    },
+    {
+      "id": 961,
+      "description": "A 1926 photograph from Damascus, Syria, in the Circassian diaspora, featuring Ahmad Nami (1873-1963), who served as the second President of Syria and its fifth Prime Minister. Also known as Ahmad Ibrahim Fakhri Nami (Damat Ahmet Nami), he was married to Aysha, the daughter of Ottoman Sultan Abdul Hamid II.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"prominent\" from the notes (no judgement adjectives). The image is a portrait printed in Almusawar magazine (book field), not named in the description."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Was the portrait taken in Damascus, or only printed in the Cairo magazine in 1926?"
+        }
+      ]
+    },
+    {
+      "id": 962,
+      "description": "A 1926 photograph from Damascus, Syria, in the Circassian diaspora, featuring Ahmad Nami (1873-1963) standing in the centre among his government. Also known as Ahmad Ibrahim Fakhri Nami (Damat Ahmet Nami), he was married to Aysha, the daughter of Ottoman Sultan Abdul Hamid II, and served as the second President of Syria and its fifth Prime Minister.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Arabic numerals ١ to ٨ (1 to 8) are printed under the feet of eight men, with \"١\" (1) under the man in the centre; the magazine's key is not in the image. Names of the other members of the government?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Left out \"prominent\" from the notes (no judgement adjectives). Book field: Almusawar magazine, Cairo, Issue No 83."
+        }
+      ]
+    },
+    {
+      "id": 963,
+      "description": "A photograph dating to 1867 - 1899, from Jerash, Jordan, in the Circassian diaspora, showing a Circassian man standing in front of the northern end of the colonnaded street in the ancient city of Jerash.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption on the image reads \"Djerach. Extrémité nord de la gde colonnade\" (Jerash. North end of the great colonnade), signed \"Bonfils\". Matches the notes and the photographer field."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "That the man is Circassian comes from the title; the notes and the caption do not say."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Name of the man, or a narrower date than 1867 - 1899?"
+        }
+      ]
+    }
+  ]
+}
