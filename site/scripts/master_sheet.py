@@ -15,6 +15,7 @@ descriptions (place, ritual, art, dance…), keyed by category.
 from pathlib import Path
 
 import openpyxl
+from openpyxl.utils import column_index_from_string
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
@@ -129,7 +130,11 @@ def latest_master():
     return files[-1]
 
 
-def read_master(path):
+def read_master(path, changes=None):
+    """Yield one dict per photo. changes: {id: [(column letter, old value, new value), ...]}, cell
+    changes to read as if already made in the sheet (decided data checks not applied yet). A change
+    is used only while the cell still holds its old value; each photo lists the ones used in
+    photo["changed"] as (column letter, old, new)."""
     workbook = openpyxl.load_workbook(path, read_only=True, data_only=True)
     rows = workbook["Main"].iter_rows(values_only=True)
     header = None
@@ -139,7 +144,16 @@ def read_master(path):
             cols, context_cols = _columns(header)
         if n < FIRST_DATA_ROW or not text(row[cols["id"]]):
             continue
+        changed = []
+        if changes:
+            row = list(row)
+            for letter, old, new in changes.get(int(float(text(row[cols["id"]]))), []):
+                i = column_index_from_string(letter) - 1
+                if i < len(row) and text(row[i]) == text(old):
+                    row[i] = new
+                    changed.append((letter, old, new))
         photo = {key: text(row[i]) for key, i in cols.items()}
+        photo["changed"] = changed
         photo["id"] = int(float(photo["id"]))
         photo["country"] = country_name(row[cols["country"]])
         for flag in ("circassian", "credible", "titleApproved", "ready"):

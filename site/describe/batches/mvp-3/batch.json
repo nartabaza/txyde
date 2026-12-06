@@ -1,0 +1,478 @@
+{
+  "batch": "mvp-3",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 9,
+      "title": "Kabardian woman in Atazhukin",
+      "period": "19th",
+      "dateTaken": "1895",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Bakhsan",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "book": "https://epa.oszk.hu/00000/00030/02158/pdf/02158.pdf",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Hungarian",
+      "keywords": "Fasha, The expedition of Jenő Gróf Zichy",
+      "notes": "The expedition of Jenő Gróf Zichy, Full length photo of a woman in her fasha (The traditional Circassian costume)",
+      "context": {
+        "fashion": "Fasha"
+      },
+      "image": "images/9.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/9_KBR_19th_Kabardian+woman+in+Atazhukin.jpg"
+    },
+    {
+      "id": 31,
+      "title": "Ajeghafe mask and its tools",
+      "period": "20th",
+      "location": "Diaspora",
+      "keywords": "Animism, Mask, Goat mask, Ajeghafe, Wooden dagger, Mask ornament",
+      "notes": "Ajeghafe used some false objects like wooden daggers.",
+      "context": {
+        "ornaments": "Mask ornaments",
+        "ritual": "Ajeghafe",
+        "fashion": "Ajeghafe mask",
+        "other": "Ajeghafe"
+      },
+      "image": "images/31.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/31_nAn_20th_Ajeghafe+mask+and+its+tools.jpg"
+    },
+    {
+      "id": 120,
+      "title": "Circassian irregulars",
+      "period": "20th",
+      "dateTaken": "1916",
+      "location": "Diaspora",
+      "country": "Russia",
+      "museum": "Didn't find it on Internet but it's a side note on the pic",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/120.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/120_RUS_20th_Circassian+irregulars.jpg"
+    },
+    {
+      "id": 135,
+      "title": "Kabardian Girl",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "museum": "Museum of Ethnology, Vienna",
+      "notes": "Kabardian Girl from the Northwest Caucasus",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "Photo Session"
+      },
+      "image": "images/135.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/135_KBR_nAn_Kabardian+Girl.png"
+    },
+    {
+      "id": 136,
+      "title": "Married Kabardian Woman",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "museum": "Museum of Ethnology, Vienna",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "Photo Session"
+      },
+      "image": "images/136.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/136_KBR_nAn_Married+Kabardian+Woman.png"
+    },
+    {
+      "id": 339,
+      "title": "Djezu Dzhereshtieva",
+      "period": "20th",
+      "dateTaken": "1910",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Stavropol",
+      "sublocality": "Kislovodsk",
+      "photographer": "Grigory Raev (Раев, Григорий Иванович)",
+      "names": "Djezu Dzharashtieva",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "Djezu Dzhereshtieva is a Kabardian girl whose Surename belongs to Karachay and Balkar family that a branch of the family integrated into the noble class of Kabarda.",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional female costume",
+        "other": "Post card"
+      },
+      "image": "images/339.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/339_RUS_20th_Djezu+Dzhereshtieva.jpg"
+    },
+    {
+      "id": 365,
+      "title": "A Circassian man",
+      "period": "19th",
+      "dateTaken": "1865",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Türkiye",
+      "region": "Istanbul",
+      "photographer": "Abdullah Frères (1858-1899)",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A Circassian man in traditional garb in Constantinople in 1865, a year after the expulsion.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Photo session, Weapon"
+      },
+      "image": "images/365.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/365_TUR_19th_A+Circassian+man.jpg"
+    },
+    {
+      "id": 368,
+      "title": "Group of Circassian men with an Ottoman official",
+      "period": "19th",
+      "dateTaken": "1880",
+      "dateType": "Estimate",
+      "location": "Diaspora",
+      "country": "Türkiye",
+      "photographer": "Abdullah Frères (1858-1899)",
+      "keywords": "Medal",
+      "notes": "Group portrait of eight Circassian men in uniform, with another man, possibly an Ottoman official",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Photo session, Weapon,"
+      },
+      "image": "images/368.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/368_TUR_19th_Group+of+Circassian+men+with+an+Ottoman+official.jpg"
+    },
+    {
+      "id": 396,
+      "title": "Circassian officers of the Russian and Ottoman armies",
+      "period": "19th",
+      "dateTaken": "1881",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Türkiye",
+      "region": "Istanbul",
+      "names": "1. Shikhapl family.2.Zaurbech Tugurug.3.Shikhapl family.4.Sultan Salat Giray.5.Shikhapl family.6.Karabatyr Zanoko.7.Shikhapl family",
+      "keywords": "Dagger, Medal",
+      "notes": "Second from the right is Karabatyr Zanoko, son of the famous Adyghe political leader of the Caucasian War period, Seferbey Zanoko. First, third, fifth and seventh from left to right are the Shikhapl brothers, Ubykhs, all high-ranking officers of the Ottoman service.In the middle is Sultan Salat Giray (1832-1899), lieutenant, Bzhedug (Khamysheevsky) nobleman, cousin of the Circassian historian and ethnographer Sultan Khan Giray, father of the famous Adyghe socio-political figure of the early 20th century, Sultan Dovlet Giray. Second from the left is Zaurbech Tugurug.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Photo session, Weapon,"
+      },
+      "image": "images/396.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/396_TUR_19th_Circassian+officers+of+the+Russian+and+Ottoman+armies.jpg"
+    },
+    {
+      "id": 409,
+      "title": "Bekukh brothers",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Takhtamukaysky District",
+      "sublocality": "Shendzhy",
+      "names": "Medjid and Guecheshau Kyrymetovitch Bekukh",
+      "museum": "Национальный Музей РА",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Photo session,"
+      },
+      "image": "images/409.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/409_ADG_nAn_Bekukh+brothers.jpg"
+    },
+    {
+      "id": 410,
+      "title": "Shovgenov sisters",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Maykop",
+      "photographer": "Студия М.М. Амбражевича",
+      "museum": "Национальный Музей РА",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "Supposed to be Tembot shovgenov's daughters with their cousin.",
+      "context": {
+        "other": "Photo session,"
+      },
+      "image": "images/410.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/410_ADG_20th_Shovgenov+sisters.jpg"
+    },
+    {
+      "id": 412,
+      "title": "Nashkhue and Fatimat Kadhukov",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Maykop",
+      "names": "Nashkhue and Fatimat Kadhukov",
+      "museum": "Национальный Музей РА",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "other": "Photo session,"
+      },
+      "image": "images/412.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/412_ADG_nAn_Nashkhue+and+Fatimat+Kadhukov.jpg"
+    },
+    {
+      "id": 421,
+      "title": "Loovsko-Zelenchuksky",
+      "period": "19th",
+      "dateTaken": "1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "sublocality": "Inzhich-Chukun",
+      "photographer": "Dmitri Ivanovich Yermakov",
+      "collection": "Denis Beletsky",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "The village is Abazin, now is known as Inzhich-Chukun founded by the aristocratic Loov family. Characteristic smokers over wall-mounted fireplaces, made of wattle and clay.",
+      "context": {
+        "place": "Inzhich-Chukun (Loovsko-Zelenchuksky)",
+        "other": "Landscape, stove"
+      },
+      "image": "images/421.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/421_KCHR_19th_Loovsko-Zelenchuksky.jpg"
+    },
+    {
+      "id": 422,
+      "title": "Loovsko-Zelenchuksky",
+      "period": "19th",
+      "dateTaken": "1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "sublocality": "Inzhich-Chukun",
+      "photographer": "Dmitri Ivanovich Yermakov",
+      "collection": "Denis Beletsky",
+      "notes": "The village is Abazin, now is known as Inzhich-Chukun founded by the aristocratic Loov family. Characteristic smokers over wall-mounted fireplaces, made of wattle and clay.",
+      "context": {
+        "place": "Inzhich-Chukun (Loovsko-Zelenchuksky)",
+        "other": "Landscape, stove"
+      },
+      "image": "images/422.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/422_KCHR_19th_Loovsko-Zelenchuksky.jpg"
+    },
+    {
+      "id": 432,
+      "title": "Pshemakho Kotsev",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "names": "Pshemakho Tamashevich Kotsev",
+      "dignitaries": "Pshemakho Tamashevich Kotsev",
+      "dignitaryBorn": "1884",
+      "dignitaryDied": "1962",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "keywords": "Mustache",
+      "notes": "Prime Minister (between 1918 - 1919) of the Mountainous Republic of the Northern Caucasus",
+      "context": {
+        "other": "Mountainous Republic of the Northern Caucasus"
+      },
+      "image": "images/432.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/432_KBR_20th_Pshemakho+Kotsev.jpg"
+    },
+    {
+      "id": 434,
+      "title": "The Government of the Mountainous Republic",
+      "period": "20th",
+      "dateTaken": "1919",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Dagestan",
+      "locality": "Buynaksk",
+      "names": "Pshemakho Tamashevich Kotsev, Najmuddin Gotsinsky, and Rashid-Khan Kaplanov.",
+      "dignitaries": "Pshemakho Tamashevich Kotsev",
+      "dignitaryBorn": "1884",
+      "dignitaryDied": "1962",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "artType": "Painting",
+      "creator": "Евгений Лансере (Eugene Lanceray)",
+      "artDate": "1919",
+      "museum": "Dagestan Museum of Fine Arts named after P.S. Gamzatova",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "keywords": "Mustache",
+      "notes": "Sketches by artist Eugene Lanceray of portraits of participants in the congress of the parliament of the Mountain Republic. January 20-25, 1919. Title of the drawing: \"For the opening of the Council of the Republic of the Union of Mountain Peoples.\"",
+      "context": {
+        "other": "Mountainous Republic of the Northern Caucasus"
+      },
+      "changed": [
+        {
+          "column": "AD",
+          "old": "Homeland",
+          "new": "Diaspora"
+        }
+      ],
+      "image": "images/434.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/434_DAG_20th_The+Government+of+the+Mountainous+Republic"
+    },
+    {
+      "id": 461,
+      "title": "Russo Japanese war",
+      "period": "20th",
+      "dateTaken": "1905",
+      "location": "Homeland",
+      "country": "Russia",
+      "region": "Krasnodar",
+      "photographer": "Л. Гольденберг",
+      "book": "https://www.adygvoice.ru/single?post_id=78662",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "Circassian fighters from the village of Bzhegakay (presently, in Adigea) preparing to be mobilized to the east to join the Russo-Japanese War, 1905. It is thought that the picture was taken in Ekaterinodar (now, Krasnodar).",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Army, Russo-Japanese war"
+      },
+      "image": "images/461.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/461_RUS_20th_Russo+Japanese+war.jpg"
+    },
+    {
+      "id": 464,
+      "title": "Nazir Adilgeriovich Katkhanov",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "names": "Nazir Adilgeriovich Katkhanov",
+      "dignitaries": "Nazir Adilgeriovich Katkhanov",
+      "dignitaryBorn": "1891",
+      "dignitaryDied": "1928",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Sharia regiment"
+      },
+      "image": "images/464.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/464_KBR_20th_Nazir+Adilgeriovich+Katkhanov.jpg"
+    },
+    {
+      "id": 466,
+      "title": "Nazir Katkhanov and Bital Kalmikov",
+      "period": "20th",
+      "dateTaken": "1920",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "names": "the third: Nazir Adilgeriovich Katkhanov, Sergei Kirov, and Bital Edikovich Kalmikov",
+      "dignitaries": "Nazir Adilgeriovich Katkhanov",
+      "dignitaryBorn": "1891",
+      "dignitaryDied": "1928",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/466.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/466_KBR_20th_Nazir+Katkhanov+and+Bital+Kalmikov.jpg"
+    },
+    {
+      "id": 467,
+      "title": "Nazir Adilgeriovich Katkhanov",
+      "period": "20th",
+      "dateTaken": "1920",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "other": "Document"
+      },
+      "image": "images/467.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/467_KBR_20th_Nazir+Adilgeriovich+Katkhanov.jpg"
+    },
+    {
+      "id": 468,
+      "title": "Nazir Adilgeriovich Katkhanov",
+      "period": "20th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "other": "Document"
+      },
+      "image": "images/468.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/468_KBR_20th_Nazir+Adilgeriovich+Katkhanov.jpg"
+    },
+    {
+      "id": 469,
+      "title": "Nazir Adilgeriovich Katkhanov",
+      "period": "20th",
+      "dateTaken": "1991",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "other": "Document"
+      },
+      "image": "images/469.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/469_KBR_20th_Nazir+Adilgeriovich+Katkhanov.jpg"
+    },
+    {
+      "id": 537,
+      "title": "Kabardian Horse",
+      "period": "19th",
+      "dateTaken": "1889",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "Russia",
+      "region": "Saint-Petersburg",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "artType": "Painting",
+      "creator": "Бильдерлинг А.А.",
+      "artDate": "1889",
+      "book": "Иппологический атлас для наглядного изучения верховой лошади",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "fashion": "Traditional male costume",
+        "horses": "Kabardian"
+      },
+      "image": "images/537.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/537_RUS_19th_Kabardian+Horse.jpg"
+    },
+    {
+      "id": 553,
+      "title": "Costume of Kabardian Cavalry Regiment",
+      "period": "20th",
+      "dateTaken": "2011",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Nalchik",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "museum": "National museum of Nalchik",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "From National Museum of Nalchik. A Circassian costume of a Kabardian Cavalry regiment.",
+      "context": {
+        "fashion": "Costume of Kabardian Cavalry Regiment",
+        "other": "Kabardian Cavalry Regiment, National Museum of Nalchik."
+      },
+      "image": "images/553.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/553_KBR_20th_Costume+of+Kabardian+Cavalry+Regiment.JPG"
+    },
+    {
+      "id": 554,
+      "title": "Poster of the February revolution",
+      "period": "20th",
+      "dateTaken": "2011",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "locality": "Nalchik",
+      "museum": "National museum of Nalchik",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "notes": "From National Museum of Nalchik.",
+      "context": {
+        "other": "National Museum of Nalchik."
+      },
+      "image": "images/554.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/554_KBR_20th_Poster+of+the+February+revolution.JPG"
+    }
+  ]
+}

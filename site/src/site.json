@@ -22,7 +22,8 @@
     }
   ],
   "review": {
-    "endpoint": "https://script.google.com/macros/s/AKfycbzlRbCFC4ViI9AjFyjwtjY4hLJeyfk2LhPmsDQ09N3rspTlPqXLhnrZj4xVL--U3hkf/exec"
+    "endpoint": "https://script.google.com/macros/s/AKfycbzlRbCFC4ViI9AjFyjwtjY4hLJeyfk2LhPmsDQ09N3rspTlPqXLhnrZj4xVL--U3hkf/exec",
+    "batches": "mvp-"
   },
   "gate": {
     "enabled": true,

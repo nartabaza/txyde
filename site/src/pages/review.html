@@ -5,7 +5,7 @@ styles: gallery, review
 scripts: review, review-nav
 ---
 <div class="section section--contained">
-  <div class="gallery review" data-endpoint="{{ site.review.endpoint }}" data-base="{{ base }}">
+  <div class="gallery review" data-endpoint="{{ site.review.endpoint }}" data-show-batches="{{ site.review.batches }}" data-base="{{ base }}">
     <div class="gallery__inner">
       {{> review-nav }}
       <h1 class="text-h2 gallery__title" tabindex="-1">Description review</h1>

@@ -4,6 +4,8 @@
     python scripts/prep_batch.py NAME --next 20            the next 20 photos whose description needs review
     python scripts/prep_batch.py NAME --next 50 --from-end the same, counting from the end of the sheet
     python scripts/prep_batch.py NAME --ids 21 22 24       these photos (not those already marked ready)
+    python scripts/prep_batch.py mvp-4 --next 25 --mvp     the next 25 photos on the MVP list, stories first
+    python scripts/prep_batch.py NAME … --changes          read the sheet with the researcher's decided data checks
     python scripts/prep_batch.py examples --ids 7 13 …     rewrite describe/examples.json from approved photos
 
 Reads the newest data/PhotoArchive_Master_Sheet*.xlsx (or --sheet). A photo "needs review" when
@@ -19,10 +21,20 @@ Images come from S3 when the photo has a "Final file S3" link, else from the Goo
 "Final file link", which only works once the file is shared as "anyone with the link".
 Photos whose image cannot be fetched are left out (listed at the end) unless --allow-missing-images.
 
+--mvp takes the photo IDs from the "MVP IDs" tab of data/Txyde_Credibility_live.xlsx (made by
+pull_master.py), photos that belong to a story first, story by story.
+
+--changes reads describe/quality/changes.csv (quality_checks.py pull) and drafts from the sheet as
+if those cell changes were made, so drafts use the corrected spellings and years before the changes
+reach the sheet. A change is used only while its cell still holds the old value. Answers that write
+several spellings as one ("Shapsug/Shapsugh") are not used: the cell keeps its own spelling. Each
+item lists the changes used under "changed".
+
 Needs openpyxl and Pillow.
 """
 
 import argparse
+import csv
 import io
 import json
 import re
@@ -33,12 +45,14 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from master_sheet import latest_master, read_master  # noqa: E402
+from master_sheet import DATA, latest_master, read_master  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DESCRIBE = ROOT / "describe"
 BATCHES = DESCRIBE / "batches"
 IMAGE_COPIES = ROOT / "src" / "images.json"
+CHANGES = DESCRIBE / "quality" / "changes.csv"
+SCORES = DATA / "Txyde_Credibility_live.xlsx"
 MAX_SIDE = 1600
 
 # What the drafting may see, in this order. Never the current description (the thing being
@@ -93,6 +107,44 @@ def save_jpeg(image, dest):
     image.save(dest, "JPEG", quality=88)
 
 
+def several_forms(old, new):
+    """True for an answer that writes several spellings as one, like "Shapsug/Shapsugh"."""
+    return any("/" in word and word not in old.split() for word in new.split())
+
+
+def decided_changes(path=CHANGES):
+    """{id: [(column letter, old, new)]} from the decided data checks, without several-forms answers."""
+    changes, left = {}, 0
+    with path.open(encoding="utf-8-sig", newline="") as f:
+        for row in csv.DictReader(f):
+            if several_forms(row["old value"], row["new value"]):
+                left += 1
+                continue
+            changes.setdefault(int(float(row["id"])), []).append(
+                (row["column letter"], row["old value"], row["new value"]))
+    print(f"Read {sum(map(len, changes.values()))} decided cell changes from {path.name}"
+          + (f" ({left} several-forms answers not used)" if left else ""))
+    return changes
+
+
+def mvp_order():
+    """IDs on the MVP list: photos in a story first (story by story), then the rest, by ID."""
+    sys.path.insert(0, str(Path(__file__).resolve().parent))
+    from pull_master import table  # noqa: E402
+    if not SCORES.exists():
+        sys.exit(f"No {SCORES.name} in data/: run scripts/pull_master.py first")
+    rows = table(SCORES, "MVP IDs", 1, "ID")
+    order = []
+    for key, row in rows.items():
+        try:
+            photo_id = int(float(key))
+        except ValueError:
+            continue
+        story = str(row.get("Stody ID") or "").strip()  # sic, as in the workbook
+        order.append(((0, float(story)) if story.replace(".", "", 1).isdigit() else (1, 0), photo_id))
+    return [photo_id for _, photo_id in sorted(order)]
+
+
 def already_batched():
     ids = set()
     for file in BATCHES.glob("*/batch.json"):
@@ -125,6 +177,9 @@ def main():
     pick.add_argument("--ids", type=int, nargs="+")
     pick.add_argument("--next", type=int, metavar="N")
     parser.add_argument("--from-end", action="store_true", help="with --next: take photos from the end of the sheet")
+    parser.add_argument("--mvp", action="store_true", help="with --next: only photos on the MVP list, stories first")
+    parser.add_argument("--changes", nargs="?", const=CHANGES, type=Path, metavar="CSV",
+                        help="read the sheet with these decided cell changes made (default describe/quality/changes.csv)")
     parser.add_argument("--sheet", type=Path)
     parser.add_argument("--allow-missing-images", action="store_true")
     parser.add_argument("--include-ready", action="store_true",
@@ -134,7 +189,8 @@ def main():
     args = parser.parse_args()
 
     sheet = args.sheet or latest_master()
-    photos = {p["id"]: p for p in read_master(sheet)}
+    changes = decided_changes(args.changes) if args.changes else None
+    photos = {p["id"]: p for p in read_master(sheet, changes)}
     print(f"Read {len(photos)} photos from {sheet.name}")
 
     if args.name == "examples":
@@ -154,6 +210,9 @@ def main():
         chosen = [p for p in photos.values()
                   if p["status"] == "Accepted" and not p["ready"] and p["id"] not in done]
         chosen.sort(key=lambda p: p["id"], reverse=args.from_end)
+        if args.mvp:
+            rank = {photo_id: n for n, photo_id in enumerate(mvp_order())}
+            chosen = sorted((p for p in chosen if p["id"] in rank), key=lambda p: rank[p["id"]])
         missing = []
 
     copies = json.loads(IMAGE_COPIES.read_text(encoding="utf-8")) if IMAGE_COPIES.exists() else {}
@@ -187,6 +246,8 @@ def main():
             problems.append(f"{photo['id']}: no image ({'; '.join(errors) or 'no link'})")
             continue
         item = draft_input(photo)
+        if photo.get("changed"):
+            item["changed"] = [{"column": c, "old": o, "new": n} for c, o, n in photo["changed"]]
         item.update(image=f"images/{photo['id']}.jpg" if shown else None,
                     imageUrl="" if shown == "local" else shown)
         items.append(item)
@@ -194,7 +255,8 @@ def main():
     (folder / "batch.json").write_text(
         json.dumps({"batch": args.name, "sheet": sheet.name, "items": items}, ensure_ascii=False, indent=2) + "\n",
         encoding="utf-8")
-    print(f"{len(items)} photos ready in {folder}")
+    print(f"{len(items)} photos ready in {folder}"
+          + (f", {sum(1 for i in items if i.get('changed'))} of them read with decided changes" if changes else ""))
     if problems:
         print(f"{len(problems)} left out:")
         for problem in problems[:15]:

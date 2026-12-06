@@ -5,6 +5,10 @@
    approves, or rejects it. Each decision goes to the Review tab of the archive sheet through the
    Apps Script web app (data-endpoint). With no endpoint set, the page runs on the sample batch and
    keeps decisions in this browser only (demo mode).
+
+   data-show-batches (review.batches in src/site.json) limits the page to batches whose names start
+   with one of these comma-separated prefixes, e.g. "mvp-". Older batches stay in the sheet, hidden.
+   Add ?all to the address to see every batch.
    ========================================================================== */
 (() => {
   const root = document.querySelector('.review');
@@ -13,6 +17,10 @@
   const endpoint = root.dataset.endpoint || '';
   const base = root.dataset.base || '';
   const demo = !endpoint;
+  const prefixes = new URLSearchParams(location.search).has('all') ? []
+    : (root.dataset.showBatches || '').split(',').map((p) => p.trim()).filter(Boolean);
+  const shown = (item) => !prefixes.length || prefixes.some((p) => String(item.batch).startsWith(p));
+  const byName = (a, b) => a.localeCompare(b, undefined, { numeric: true });
 
   const KEY_STORE = 'txyde-review-key';
   const DEMO_STORE = 'txyde-review-demo';
@@ -84,6 +92,7 @@
         }
         items = data.items;
       }
+      items = items.filter(shown);
     } catch (err) {
       say(`The drafts could not be loaded (${err.message}). Please reload the page.`);
       return;
@@ -95,8 +104,10 @@
       item.checks = (item.checks || []).filter(Boolean);
     });
     const batches = [...new Set(items.map((i) => i.batch))];
-    // Open the latest batch that still has drafts to review.
-    batch = [...batches].reverse().find((b) => items.some((i) => i.batch === b && !i.status)) || batches.at(-1) || '';
+    // With a prefix set (mvp-1, mvp-2 …), open the first batch with drafts left to review, so they
+    // are done in order. Otherwise the latest one.
+    const order = prefixes.length ? batches.sort(byName) : [...batches].reverse();
+    batch = order.find((b) => items.some((i) => i.batch === b && !i.status)) || batches.at(-1) || '';
     say(demo ? 'Demo mode: these are sample drafts, and decisions are kept in this browser only.' : '');
     if (!items.length) say('There are no drafts to review yet.');
     panel.hidden = !items.length;
@@ -133,6 +144,7 @@
 
   function renderPanel() {
     const batches = [...new Set(items.map((i) => i.batch))];
+    if (prefixes.length) batches.sort(byName);
     $('[data-batches]').replaceChildren(...batches.map((b) => {
       const all = items.filter((i) => i.batch === b);
       const done = all.filter((i) => i.status).length;

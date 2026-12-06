@@ -1,0 +1,365 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 9,
+      "description": "An 1895 photograph from Bakhsan, Kabardino-Balkaria, featuring a Kabardian woman of Atazhukin in her fasha (Circassian traditional costume), taken during the expedition of Jenő Gróf Zichy.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"KABARD NŐ ATAZSUKIBAN, A BAKSZÁN-VÖLGYBEN\" (Kabardian woman in Atazhukin, in the Baksan valley). Matches the title."
+        },
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Place spelled Bakhsan (locality), as the place fields have it; the caption has Baksan."
+        }
+      ]
+    },
+    {
+      "id": 31,
+      "description": "Ajeghafe masks and wooden daggers displayed in a museum case. The Ajeghafe used false objects such as wooden daggers.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Which museum, and where? Location is Diaspora with no country."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Labels above the case mention \"Ossets\" and \"the Wastyrdzhi holy place\". They seem to belong to objects outside the frame. Confirm these masks are Circassian."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "A short gloss for Ajeghafe (who or what the Ajeghafe was)?"
+        }
+      ]
+    },
+    {
+      "id": 120,
+      "description": "A 1916 photograph from Archangel (Arkhangelsk), Russia, featuring nine Circassian irregulars of an urban military unit that guarded prisoners of war deployed to build the St. Petersburg-Murmansk Railroad. The original is kept at the Archangel Local History Museum.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Circassian irregulars of an urban military unit guarding prisoners of war deployed for the construction of the St. Petersburg-Murmansk Railroad, Archangel 1916. Archangel Local History Museum\". The place, the unit and the museum come from it."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Location is Diaspora with country Russia. The draft leaves out \"in the Circassian diaspora\", since these are soldiers on service far from home."
+        }
+      ]
+    },
+    {
+      "id": 135,
+      "description": "A photograph featuring a Kabardian girl from the Northwest Caucasus in Circassian traditional costume, seated with her chin resting on her hand. The photograph is kept at the Museum of Ethnology, Vienna.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year or period? None in the data."
+        }
+      ]
+    },
+    {
+      "id": 136,
+      "description": "A photograph featuring a married Kabardian woman in Circassian traditional costume, with a lace veil over her headdress and a fur-trimmed coat. The photograph is kept at the Museum of Ethnology, Vienna.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: names, year and background still needed."
+        }
+      ]
+    },
+    {
+      "id": 339,
+      "description": "A 1910 photograph by Grigory Raev from Kislovodsk, Russia, featuring Djezu Dzhereshtieva, a Kabardian girl in Circassian traditional costume. Her surname belongs to a Karachay and Balkar family, a branch of which joined the noble class of Kabarda.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Name spelled Dzhereshtieva, as in the title; the names column has Dzharashtieva."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Г. Раевъ … на Кавказѣ\" (G. Raev … in the Caucasus). Matches the photographer."
+        }
+      ]
+    },
+    {
+      "id": 365,
+      "description": "An 1865 photograph by Abdullah Frères from Constantinople (Istanbul), Türkiye, in the Circassian diaspora, featuring a Circassian man in Circassian traditional male costume. It was taken a year after the expulsion.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"CONSTANTINOPLE. Circassian.\" Matches the title and region."
+        }
+      ]
+    },
+    {
+      "id": 368,
+      "description": "A photograph from around 1880 by Abdullah Frères, from Türkiye, in the Circassian diaspora, featuring eight Circassian men in uniform with another man, possibly an Ottoman official, seated in the middle.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The title says \"with an Ottoman official\", the notes \"possibly an Ottoman official\". The draft follows the notes."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Mount is numbered 598. A catalogue number worth adding?"
+        }
+      ]
+    },
+    {
+      "id": 396,
+      "description": "An 1881 photograph from Istanbul, Türkiye, in the Circassian diaspora, featuring Circassian officers of the Russian and Ottoman armies. First, third, fifth and seventh from the left are the Shikhapl brothers, Ubykhs, all high-ranking officers in the Ottoman service. Second from the left is Zaurbech Tugurug. In the middle is Sultan Salat Giray (1832-1899), a lieutenant and Bzhedug (Khamysheevsky) nobleman, cousin of the Circassian historian and ethnographer Sultan Khan Giray and father of Sultan Dovlet Giray, an Adyghe socio-political figure of the early 20th century. Second from the right is Karabatyr Zanoko, son of Seferbey Zanoko, the Adyghe political leader of the Caucasian War period.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Sultan Dovlet Giray is spelled as in the notes. The spelling page has an open question on Devlet Girey; follow its answer."
+        }
+      ]
+    },
+    {
+      "id": 409,
+      "description": "A photograph from Shendzhy, Adygea, featuring the brothers Medjid and Guecheshau Kyrymetovitch Bekukh as young boys in Circassian traditional male costume. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "text": "Caption reads \"Меджид Кырыметович Бекух и Гучешао Бекух, а. Шенджий, 1835 г.\" (Medzhid Kyrymetovich Bekukh and Gucheshao Bekukh, aul Shendzhy, 1835). 1835 is too early for a photograph, and no period is set. Which year?"
+        },
+        {
+          "type": "who-is-who",
+          "blocking": false,
+          "text": "Which boy is which? The draft names them without positions."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Museum \"Национальный Музей РА\" translated as the National Museum of the Republic of Adygea."
+        }
+      ]
+    },
+    {
+      "id": 410,
+      "description": "An early 20th-century photograph from Maykop, Adygea, featuring two young women, thought to be the daughters of Tembot Shovgenov, with their cousin (seated, right), taken at the studio of M.M. Ambrazhevich. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"На фото предположительно дочери Тембота Шовгенова и их двоюродный брат. Студия М.М. Амбражевича. г. Майкоп, начало XX.\" (Presumably the daughters of Tembot Shovgenov and their cousin. Studio of M.M. Ambrazhevich, Maykop, early 20th century). \"Early 20th-century\" and the cousin being the man come from it."
+        }
+      ]
+    },
+    {
+      "id": 412,
+      "description": "A photograph from Maykop, Adygea, featuring Nashkhue and Fatimat Kadhukov, one seated with a fan and the other standing beside a stand. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": false,
+          "text": "Caption reads \"Нашхо Кадрукова и Фатимет Кадрукова. г. Майкоп.\" (Nashkho Kadrukova and Fatimet Kadrukova, Maykop). The caption has Kadrukov, the title Kadhukov. The draft uses the title's spelling; one of them may be a typo."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year or period? Which of them is seated?"
+        }
+      ]
+    },
+    {
+      "id": 421,
+      "description": "An 1890 photograph by Dmitri Ivanovich Yermakov from Loovsko-Zelenchuksky (Inzhich-Chukun), Karachay-Cherkessia, showing the Abazin village founded by the aristocratic Loov family. Its houses have the characteristic chimneys over wall-mounted fireplaces, made of wattle and clay. From the collection of Denis Beletsky.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Stamp reads \"Коллекция Беляцкого\" (Belyatsky collection); the collection field has Denis Beletsky. The draft uses the field."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 422 is the same photograph without the collection stamp."
+        }
+      ]
+    },
+    {
+      "id": 422,
+      "description": "An 1890 photograph by Dmitri Ivanovich Yermakov from Loovsko-Zelenchuksky (Inzhich-Chukun), Karachay-Cherkessia, showing the Abazin village founded by the aristocratic Loov family. Its houses have the characteristic chimneys over wall-mounted fireplaces, made of wattle and clay. From the collection of Denis Beletsky.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "text": "Same photograph as ID 421 (with the collection stamp). Both are on the MVP list. Keep both?"
+        }
+      ]
+    },
+    {
+      "id": 432,
+      "description": "Pshemakho Tamashevich Kotsev (1884-1962) was Prime Minister of the Mountainous Republic of the Northern Caucasus between 1918 and 1919.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the photograph?"
+        }
+      ]
+    },
+    {
+      "id": 434,
+      "description": "Sketches by Eugene Lanceray, dating to 1919, titled For the Opening of the Council of the Republic of the Union of Mountain Peoples, showing participants in the congress of the parliament of the Mountain Republic on 20-25 January 1919, among them Pshemakho Tamashevich Kotsev (1884-1962, left), Najmuddin Gotsinsky and Rashid-Khan Kaplanov. The drawing is displayed at the Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Drawing reads \"К открытию Совета Республики Союза Горских Народов\" (For the opening of the Council of the Republic of the Union of Mountain Peoples) and \"Наброски … 20-25-I-1919\". The large portrait on the left is labelled \"Председатель Совета Министров Коцев\" (Chairman of the Council of Ministers Kotsev), and \"Нажмудин Гоцинский, Муфтий Северного Кавказа\" (Najmuddin Gotsinsky, Mufti of the North Caucasus) is labelled at the bottom."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Read with the decided change to Location (Homeland → Diaspora), not yet in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 461,
+      "description": "A 1905 postcard showing Circassian fighters from the village of Bzhegakay, Adygea, preparing to be mobilised to the east to join the Russo-Japanese War. The photograph, by L. Goldenberg, is thought to have been taken in Ekaterinodar (Krasnodar city).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Горцы отправившиеся на Дальній Востокъ Аулъ Бжегакаевскій\" (Highlanders who left for the Far East, aul Bzhegakayevsky), and the side \"По фотографіи Л. Гольденберга\" (from a photograph by L. Goldenberg). Matches the notes and photographer."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "A handwritten message in German on the front is not transcribed."
+        }
+      ]
+    },
+    {
+      "id": 464,
+      "description": "A 20th-century photograph featuring Nazir Adilgeriovich Katkhanov (1891-1928) in Circassian traditional male costume.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: who was he, and the year? The category note says \"Sharia regiment\". ID 469 (1991 plaque decision) calls him an active participant in the revolution, the civil war and socialist construction in Kabardino-Balkaria. Add that here?"
+        }
+      ]
+    },
+    {
+      "id": 466,
+      "description": "A 1920 photograph from Kabardino-Balkaria featuring Nazir Adilgeriovich Katkhanov (1891-1928, third from the left), Sergei Kirov and Bital Edikovich Kalmikov, seated with four other men at a table with papers.",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": false,
+          "text": "The names column says \"the third: Nazir Adilgeriovich Katkhanov\", read as third from the left (he also looks like ID 464). Kirov and Kalmikov are named without positions."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Positions of Sergei Kirov and Bital Kalmikov?"
+        }
+      ]
+    },
+    {
+      "id": 467,
+      "description": "A 1920 personal card of the People's Commissariat of Internal Affairs of the RSFSR for Nazir Adilgeriovich Katkhanov, filled in by hand in Nalchik, recording him as a member of the Executive Committee of the Kabardian region, elected in 1920.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Card reads \"Народный Комиссариат Внутренних Дел. Личная карточка № 2\", \"Фамилия: Катханов\", \"Имя, отчество: Назыр Адыльгериевич\", \"Член Исполкома\", \"Кабардинской обл.\", \"города Нальчик\", \"избран с 1920 г.\". The handwriting is hard to read; please confirm."
+        }
+      ]
+    },
+    {
+      "id": 468,
+      "description": "A 20th-century mandate of the Kabarda Regional Executive Committee confirming that Nazir Adilgeriovich Katkhanov, a member of its Presidium, was a member of the Land Commission preparing material to establish the borders of the Kabardian region, with a deciding vote.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Typed text reads \"МАНДАТ. Предъявитель сего Член Президиума Облисполкома т. КАТХАНОВ Назыр действительно есть член Земельной Комиссии по подготовке и разработке материала для установления границ Кабардинской области с Комиссией ВЦИК…\", signed \"Предоблисполкома Кабарды\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Year of the mandate?"
+        }
+      ]
+    },
+    {
+      "id": 469,
+      "description": "A 1991 decision of the Executive Committee of the Nalchik City Council of People's Deputies to place a memorial plaque, for the 100th anniversary of his birth, on house No. 6 on Kabardinskaya Street in Nalchik, where Nazir Adilgeriovich Katkhanov lived. The plaque was to read: \"Katkhanov Nazir Adilgerievich (1891-1928), an active participant in the revolution, the civil war and socialist construction in Kabardino-Balkaria, lived in this house.\"",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Document reads \"РЕШЕНИЕ 02.07.91 г. № 939. Об установлении памятной мемориальной доски Н.А. Катханову\" and \"В этом доме жил Катханов Назир Адильгериевич (1891-1928 г.г.) - активный участник революции, гражданской войны и социалистического строительства в Кабардино-Балкарии\"."
+        }
+      ]
+    },
+    {
+      "id": 537,
+      "description": "A painting by A.A. Bilderling, dating to 1889, titled Kabardian Horse, showing a bay horse held by a man in Circassian traditional male costume. The caption describes the Kabardian, or mountain, horse as a Caucasian breed formed from several breeds, mostly dark bay or chestnut in colour.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Plate XLVII reads \"КАБАРДИНСКАЯ ЛОШАДЬ\" and \"Кабардинская или горская лошадь, кавказской породы, образовалась изъ разныхъ породъ… масть преимущественно караковая или рыжая\". Creator \"Бильдерлинг А.А.\" written as A.A. Bilderling."
+        }
+      ]
+    },
+    {
+      "id": 553,
+      "description": "A Circassian costume of the Kabardian Cavalry Regiment, with a belt and a riding whip, displayed at the National Museum of Nalchik, Kabardino-Balkaria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The image is turned on its side; the file needs rotating."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Period of the costume? Date taken (2011) is when the exhibit was photographed."
+        }
+      ]
+    },
+    {
+      "id": 554,
+      "description": "A poster of the February Revolution of 1917, showing a soldier raising a rifle with a bayonet against a red background, displayed at the National Museum of Nalchik, Kabardino-Balkaria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Poster reads \"Февральская буржуазно-демократическая революция. 1917 г.\" (The February bourgeois-democratic revolution, 1917)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The image is turned on its side; the file needs rotating."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "Who made the poster, and when? What links it to the Circassians?"
+        }
+      ]
+    }
+  ]
+}

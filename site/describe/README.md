@@ -22,6 +22,13 @@ Claude Code session on the subscription.
    Images come from S3 once the uploader has run (see setup, step 3). Until then, download them
    in a browser that is signed in to Drive and add `--images-from ~/Downloads` (files named
    `<id>_…` as Drive names them).
+   **MVP photos first:** `python scripts/prep_batch.py mvp-4 --next 25 --mvp --changes` takes the
+   next 25 photos on the credibility workbook's MVP list (stories first) and reads the sheet with the
+   researcher's decided data checks (`describe/quality/changes.csv`) as if they were applied, so
+   drafts use the corrected spellings and years. Answers that write several spellings as one
+   ("Shapsug/Shapsugh") are not used. Keep MVP batches to about 25, named `mvp-1`, `mvp-2` …
+   The review page shows only batches whose names start with `review.batches` in `src/site.json`
+   (now `mvp-`), oldest unfinished first; add `?all` to the address to see the older batches.
 2. **Draft:** in Claude Code, say *"Draft the descriptions for batch round-1, following
    describe/prompt.md."* This writes `batches/round-1/drafts.json`.
 3. **Send to the sheet:** `python scripts/push_drafts.py push round-1`. Only ready drafts go:

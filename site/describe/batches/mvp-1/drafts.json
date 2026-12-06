@@ -1,0 +1,356 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 369,
+      "description": "A photograph dating to 1932 - 1942 from Quneitra, Syria, in the Circassian diaspora, featuring Amin Ayob Samgugh (1903-1952) with students of the Adyghe School in front of a black stone building. The school was established in 1932 and continued operating until 1942. It was the first Circassian elementary school in the diaspora where the entire curriculum was taught in the Circassian language, except for Arabic language classes.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of ID 7 (approved), as on ID 215."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 374,
+      "description": "A photograph dating to 1932 - 1942 from Quneitra, Syria, in the Circassian diaspora, showing students of the Adyghe School in Circassian school uniform lined up with their teachers and flags at a school occasion. The school was established in 1932 and continued operating until 1942. It was the first Circassian elementary school in the diaspora where the entire curriculum was taught in the Circassian language, except for Arabic language classes.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of ID 7 (approved), as on ID 215."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 521,
+      "description": "A photograph from around 1940, from Syria, in the Circassian diaspora, featuring a member of the Circassian Squadron in the Circassian traditional male costume with a dagger and a sword. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 522,
+      "description": "A photograph from around 1940, from Syria, in the Circassian diaspora, featuring the commanders of the Circassian battalions, among them Jawad Talostan Anzor (1900-1948), Safou Qushha, Amin Anzor, Tawfiq Anzor, Haider Bek, Kamel Bek, Kamal Qushha, Tawfiq Kabartai, Nazem Bek Sanjer and Niazi Haidar. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian Cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"يرى في هذه الصورة قواد الكتائب الشركسية، وهم من اليمين السادة: صفو قوشحه، امين انزور، توفيق انزور، حيدر بك، كامل بك، كمال قوشحه، توفيق قبارطاي، جواد انزور شهيد معارك فلسطين، ناظم بك سنجر، نيازي حيدر وغيرهم\" (In this photo are the commanders of the Circassian battalions, from the right: Safou Qushha, Amin Anzor, Tawfiq Anzor, Haider Bek, Kamel Bek, Kamal Qushha, Tawfiq Kabartai, Jawad Anzor, martyr of the battles of Palestine, Nazem Bek Sanjer, Niazi Haidar and others). Matches the names field."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 524,
+      "description": "A photograph from around 1940, from Syria, in the Circassian diaspora, featuring officers of the Circassian regiments among the commanding officers of the French Army in the Levant: (1) Jawad Talostan Anzor (1900-1948), front left, (2) Wimar Qwbatiy, (3) Nejdet Qwbatiy, (4) Kamal Qaniqwe and (5) Kamal Qarebezhak, front right. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian Cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Officers of the Circassian Regiments standing among the Commanding Officers of the French Army in the Levant, c. early 1940s\", with the five numbered names in English and Circassian; positions follow the numbers on the photo. Matches the names field."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 525,
+      "description": "The banner of the Groupement d'Escadrons Tcherkess (Circassian Cavalry squadrons) in Syria, shown on both sides, embroidered with ten place names: Hadjilar, Djebel Druze, Kalaat Djendal, Mejdel Chems, Katana, Djebat el Khachab, Ghouta, Maaraba, Anti-Liban and Dreidje. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian Cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Banner reads \"GROUPEMENT D'ESCADRONS TCHERKESS\" and the ten place names; the reverse has a motto in Circassian in Latin letters."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Same banner as ID 1146 (in a display case); this is a different photo, of both sides."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 526,
+      "description": "A 1941 photograph from Syria, in the Circassian diaspora, showing a large group of members of a Groupement Tcherkess (Circassian Cavalry group) in uniform with Circassian fur hats. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian Cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Un Groupement Tcherkess\" (A Circassian group)."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 606,
+      "description": "A badge of the Groupement Tcherkess (Circassian cavalry group) in Syria, showing a Circassian rider with a raised sword inside a crescent. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Badge reads \"GROUPEMENT TCHERKESS\"."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 945 shows the same type of badge."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 607,
+      "description": "A 20th-century photograph from Syria, in the Circassian diaspora, featuring Nuradin Ahmad Stash, a Bzhedug member of the Circassian Squadron, in the Circassian traditional male costume with the squadron's crescent badge. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 927,
+      "description": "The flag of the 19th Circassian Cavalry Squadron (Escadron Tcherkess) in Syria, embroidered \"19ème Escadron Tcherkess\" around a star, with the motto Vaincre ou Mourir (Conquer or Die). Eight squadrons, numbered 12 to 19, were created in 1925–1926. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Flag reads \"19ème Escadron TCHERKESS ... Vaincre ou Mourir\". Matches the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 928 is the reverse of this flag."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 929,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, featuring officers of the Circassian Cavalry Squadron in the Circassian traditional male costume with a French officer and a squadron flag, among them Jawad Talostan Anzor (1900-1948), third from left in the front row. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": false,
+          "text": "Names field reads \"First row the third: Jawad Anzor\"; counted from the left."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 930,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, featuring a portrait of Jawad Talostan Anzor (1900-1948) of the Circassian Cavalry Squadron, in a French officer's uniform with medal ribbons and a Circassian fur hat. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 931,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing two portrait postcards side by side: on the right Jawad Talostan Anzor (1900-1948) in a French uniform with medals, and on the left an officer in the Circassian traditional male costume. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 932,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing a line of riders of the Circassian Cavalry Squadron in the Circassian traditional male costume on open ground, one carrying a pennant. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 933,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing mounted officers of the Circassian Cavalry Squadron with a squadron flag and a French officer on a white horse, watched by a crowd. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 934,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing officers of the Circassian Cavalry Squadron with a French officer under an arch reading Escadron Tcherkess, with a crescent and star, in front of their post. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Arch reads \"ESCADRON TCHERKESS\"."
+        },
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 935,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing a large formation of mounted riders of the Circassian Cavalry Squadron on open plain. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 936,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing members of the Circassian Cavalry Squadron with musicians and children gathered on open ground. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 937,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing members of the Circassian Cavalry Squadron standing in a circle and clapping, with an accordion player and children, at an outdoor gathering. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 938,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing two members of the Circassian Cavalry Squadron dancing in a circle of clapping comrades. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 939,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, showing a member of the Circassian Cavalry Squadron dancing before a line of clapping comrades. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 940,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, featuring two officers of the Circassian Cavalry Squadron in the Circassian traditional male costume with a French officer between them, on open ground. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    },
+    {
+      "id": 941,
+      "description": "A photograph dating to 1922 - 1946 from Syria, in the Circassian diaspora, featuring a member of the Circassian Cavalry Squadron in the Circassian traditional male costume with a dagger, standing against a wall. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "missing-info",
+          "blocking": false,
+          "text": "No researcher notes: year, place, occasion and names still needed."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Background sentences reused from the notes of IDs 522-526."
+        }
+      ],
+      "round": "stories-1"
+    }
+  ]
+}
