@@ -10,3 +10,7 @@ site/src/images.json
 # AWS keys: never commit
 .env
 *accessKeys*.csv
+
+# Local working notes: never commit
+* local.md
+* local/
