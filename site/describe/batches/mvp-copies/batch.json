@@ -1,0 +1,373 @@
+{
+  "batch": "mvp-copies",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 869,
+      "title": "Two Circassians in Al Quds",
+      "period": "20th",
+      "dateTaken": "1930",
+      "dateType": "Circa",
+      "location": "Diaspora",
+      "country": "Palestine",
+      "region": "Al Quds",
+      "museum": "Berlin Ethnologisches Museum",
+      "notes": "The sources mention that these Circassian are from Syria with no additional details",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/869.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/869_Palestine_20th_Two+Circassians+in+Al+Quds.jpg"
+    },
+    {
+      "id": 1004,
+      "title": "Kabardian girl",
+      "period": "19th",
+      "location": "Homeland",
+      "country": "Kabardino-Balkaria",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "Young Kabardian girl in traditional regional attire, captured by the prominent Caucasian photographer Dmitry Ermakov. The photo could been taken in Tbilisi in his own studio.",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/1004.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1004_KBR_19th_Kabardian+girl.jpg"
+    },
+    {
+      "id": 1016,
+      "title": "Nalmes Ensemble",
+      "period": "20th",
+      "dateTaken": "1936 - 1936",
+      "location": "Homeland",
+      "country": "Adygea",
+      "originalNames": "Нальмэс",
+      "notes": "The group was officially organized and consolidated in 1936. The masterminds behind the collection and transcription of the troupe's early repertoire are known historical figures—namely the artistic director Shaban Kubov and the composer Abdul Bedzhashev",
+      "context": {
+        "ornaments": "Traditional female costume,",
+        "fashion": "Traditional male and female costumes",
+        "dance": "dance circle (Dzhegu)",
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/1016.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1016_ADG_20th_Nalmes+Ensemble.jpg"
+    },
+    {
+      "id": 1094,
+      "title": "A card of a Circassian imperial body guard",
+      "period": "19th",
+      "dateTaken": "1888",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1888",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/725500",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A 1888 commercial color lithograph trade card, depicting a uniformed subject from 1886, issued by the Kinney Brothers Tobacco Company as part of their \"Military Series\" (N224) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: Burdick 218, N224.531",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "military costumes from the late middle ages.",
+        "other": "Trade card, ephemera"
+      },
+      "image": "images/1094.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1094_USA_19th_A+card+of+a+Circassian+imperial+body+guard.jpg"
+    },
+    {
+      "id": 1112,
+      "title": "Khimsad Loov",
+      "period": "19th",
+      "dateTaken": "1870 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Khimsad Loov",
+      "tribe": "Abazin",
+      "book": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ermakov_katalog_I_-_1896.pdf",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "keywords": "(Э.О.Р.М. И. АЛ. III. 1913), saddle",
+      "notes": "\"Khimsad Loov, an Abazin girl from the Loov family. It was captured between 1870 and 1890 by the photographer Dmitry Ivanovich Yermakov in Kumsko-Loovsky Aul (present-day Krasny Vostok, Karachay-Cherkessia) and is officially registered under master negative plate № 3502. Decades later, the glass negative was acquired by archaeologist and ethnographer Alexander Alexandrovich Miller during his regional field expeditions, leading to its formal indexing and top-stamping into the Ethnographic Department of the Russian Museum of Emperor Alexander III in 1913. Today, this foundational visual record is preserved within the permanent national collections of the Russian Museum of Ethnography in St. Petersburg [ROSPHOTO Works by Tiflis Photographer on the Verge of the ..., ROSPHOTO Writing with Light. Dmitry Yermakov].",
+      "context": {
+        "fashion": "Traditional female costume,"
+      },
+      "image": "images/1112.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1112_KChR_19th_Khimsad+Loov.jpg"
+    },
+    {
+      "id": 421,
+      "title": "Loovsko-Zelenchuksky",
+      "period": "19th",
+      "dateTaken": "1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "sublocality": "Inzhich-Chukun",
+      "photographer": "Dmitri Ivanovich Yermakov",
+      "collection": "Denis Beletsky",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "The village is Abazin, now is known as Inzhich-Chukun founded by the aristocratic Loov family. Characteristic smokers over wall-mounted fireplaces, made of wattle and clay.",
+      "context": {
+        "place": "Inzhich-Chukun (Loovsko-Zelenchuksky)",
+        "other": "Landscape, stove"
+      },
+      "image": "images/421.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/421_KCHR_19th_Loovsko-Zelenchuksky.jpg"
+    },
+    {
+      "id": 1088,
+      "title": "A card of Circassians",
+      "period": "20th",
+      "dateTaken": "1908",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "France",
+      "artType": "Lithograph",
+      "artDate": "1908",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "French",
+      "notes": "A collectible advertising trade card titled \"Au Caucase, pays et habitants\" (In the Caucasus, Countries and Inhabitants), issued around 1908 (Series S919) by the Liebig Company to promote their meat extract product",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Traditional male and female costumes",
+        "other": "Trade card, ephemera"
+      },
+      "image": "images/1088.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1088_FRA_20th_A+card+of+Circassians.jpg"
+    },
+    {
+      "id": 1181,
+      "title": "Frontier Guards",
+      "period": "19th",
+      "dateTaken": "1814",
+      "location": "Diaspora",
+      "country": "United Kingdom",
+      "artType": "Painting",
+      "creator": "William Allan (1782–1850)",
+      "artDate": "1814",
+      "artOwner": "Hermitage Museum",
+      "museum": "Hermitage, The Winter Palace, Room 301, ГЭ-6881",
+      "notes": "Circassian Prince on Horseback Selling Two Boys",
+      "context": {
+        "art": "Oil on canvas",
+        "fashion": "Traditional male costume",
+        "other": "watchtower"
+      },
+      "image": "images/1181.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1181_UK_19th_Frontier+Guards.jpeg"
+    },
+    {
+      "id": 898,
+      "title": "Chapshe",
+      "period": "20th",
+      "dateTaken": "1927",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Shovgenovsky District",
+      "sublocality": "Hakurynehebl",
+      "photographer": "V. Kanatov",
+      "names": "Lying down is Talib Khataovich Kubov, Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\" Khadjikhan Shalikhovna",
+      "originalNames": "КӀапщэ",
+      "keywords": "Azze the healer, \"Dae\" a young woman who cares for the patient until recovery, plowshare and a hammer, neckless",
+      "notes": "One of the rituals when a person gets sick is that people visit and play music, sing, and play games in merrying atmosphere, believing hat helps the ill to recover quickly and show the respect and hostality to the mighty (lord) of sickness and health (Sozeresh). Residents of the Circassian village of Khakurinokhabl perform a traditional healing ritual, \"Klapshch,\" in connection with a broken leg sustained by 15-year-old rider Talib Kubov during a race. Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\"—a young woman who cares for the patient until recovery—Khadjikhan Shalikhovna Meretukova. On the ground in front of the patient's bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "context": {
+        "house": "outside",
+        "ritual": "Chapshe",
+        "fashion": "Traditional male costume",
+        "instrument": "Accordion (pshine)"
+      },
+      "image": "images/898.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/898_ADG_20th_Chapshe.jpg"
+    },
+    {
+      "id": 964,
+      "title": "A Circassian in front of Jerash colonnade",
+      "period": "19th",
+      "dateTaken": "1867 - 1899",
+      "location": "Diaspora",
+      "country": "Jordan",
+      "region": "Jerash",
+      "photographer": "Félix Bonfils (Maison Bonfils)",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "French",
+      "notes": "Titled Extrémité nord de la grande colonnade.--Djerach The north-end of the grand colonnade / / Bonfils. It shows the northern end of the colonnaded street in the ancient city of Jerash",
+      "image": "images/964.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/964_JRD_19th_A+Circassian+in+front+of+Jerash+colonnade.jpeg"
+    },
+    {
+      "id": 231,
+      "title": "Cherkess Squadron",
+      "period": "20th",
+      "dateTaken": "1922 -",
+      "location": "Diaspora",
+      "country": "Syria",
+      "tribe": "All",
+      "notes": "An original photograph from Damascus of the Circassian troops during the French mandate with Philibert Collet, Commander of the Circassian Cavalry.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Army, Circassian Cavalry"
+      },
+      "image": "images/231.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/231_SYR_20th_Cherkess+Squadron.jpg"
+    },
+    {
+      "id": 1096,
+      "title": "A card of a Circassian",
+      "period": "19th",
+      "dateTaken": "1889",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1889",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/712832",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A 1889 commercial color lithograph trade card, depicting a Unfamiliar dancing costume, issued by William S. Kimball & Company as part of their \"Dancing Women\" series (N186) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: 63.350.216.186.20",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Unfamiliar dancing costume",
+        "instrument": "Oriantal riqq",
+        "other": "Trade card, ephemera"
+      },
+      "image": "images/1096.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1096_USA_19th_A+card+of+a+Circassian.jpg"
+    },
+    {
+      "id": 1092,
+      "title": "A card of Circassian Cavalry",
+      "period": "19th",
+      "dateTaken": "1888",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1888",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/725526",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A 1888 commercial color lithograph trade card, depicting a uniformed subject from 1886, issued by the Kinney Brothers Tobacco Company as part of their \"Military Series\" (N224) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: Burdick 218, N224.532",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Traditional male costume",
+        "other": "Trade card, ephemera"
+      },
+      "image": "images/1092.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1092_USA_19th_A+card+of+Circassian+Cavalry.jpg"
+    },
+    {
+      "id": 121,
+      "title": "Circassia on the map of the Blacksea basin",
+      "period": "18th",
+      "dateTaken": "1720",
+      "dateType": "Estimate",
+      "location": "Diaspora",
+      "country": "Germany",
+      "region": "Nuremberg",
+      "photographer": "Homann, Johann Baptist",
+      "inscription": "Both",
+      "inscriptionLanguage": "Latin",
+      "notes": "An 18th-century hand-colored copperplate engraved map titled Tabula geographica qua pars Rusiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, created by German cartographer Johann Baptist Homann around 1720 in Nuremberg",
+      "context": {
+        "map": "hand-colored copperplate engraved map",
+        "other": "Circassia"
+      },
+      "image": "images/121.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/121_DEU_18th_Circassia+on+the+map+of+the+Blacksea+basin.jpg"
+    },
+    {
+      "id": 756,
+      "title": "Caucasian Horseman",
+      "period": "19th",
+      "dateTaken": "1814",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "artType": "Painting",
+      "creator": "Alexander Orlowski",
+      "artDate": "1814",
+      "artOwner": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+      "museum": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+      "context": {
+        "art": "Paper pasted on cardboard, watercolour, ceruse",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "image": "images/756.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/756_nAn_19th_Caucasian+Horseman.jpg"
+    },
+    {
+      "id": 1179,
+      "title": "The Circassian Guards",
+      "period": "19th",
+      "dateTaken": "1880",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "France",
+      "region": "Paris",
+      "artType": "Painting",
+      "creator": "Stanisław Chlebowski (1835–1884)",
+      "artDate": "1880",
+      "notes": "A 1880 artwork Painted in Paris, France (depicting a scene in Constantinople / Istanbul), by Stanisław Chlebowski. The Circassian Guards exemplifies 19th-century Orientalist art. Drawing on sketches and studies from his twelve-year tenure as court painter to Sultan Abdülaziz, Chlebowski reconstructed this sunlit stone courtyard in his Parisian studio, showcasing meticulous architectural detail.",
+      "context": {
+        "ornaments": "Oriental",
+        "place": "Constantinople",
+        "art": "Oil on canvas, visual analysis",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "image": "images/1179.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1179_FRA_19th_The+Circassian+Guards.jpg"
+    },
+    {
+      "id": 1114,
+      "title": "Hadji-Khan Dzhandarov",
+      "period": "19th",
+      "dateTaken": "1871 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Hadji-Khan Dzhandarov",
+      "tribe": "Abazin",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "This historical photograph, cataloged as number 3504, was taken by the photographer Dmitry Ivanovich Ermakov between the 1870s and 1890s. The image captures Hadji-Khan Dzhandarov and a female companion, in Loovsky aul, an Abaza settlement located in the Kuban Oblast of the Russian Empire, which is known today as the village of Krasny Vostok in the Karachay-Cherkess Republic. Original prints and negatives from this ethnographic series are preserved today within the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg.",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "other": "Wooden fence,"
+      },
+      "image": "images/1114.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1114_KChR_19th_Hadji-Khan+Dzhandarov.jpg"
+    },
+    {
+      "id": 1161,
+      "title": "Hadji-Khan Dzhandarov",
+      "period": "19th",
+      "dateTaken": "1871 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Hadji-Khan Dzhandarov",
+      "tribe": "Abazin",
+      "notes": "This historical photograph, cataloged as number 3504, was taken by the photographer Dmitry Ivanovich Ermakov between the 1870s and 1890s. The image captures Hadji-Khan Dzhandarov and a female companion, in Loovsky aul, an Abaza settlement located in the Kuban Oblast of the Russian Empire, which is known today as the village of Krasny Vostok in the Karachay-Cherkess Republic. Original prints and negatives from this ethnographic series are preserved today within the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. and some sources inform that this edition was a part of J. Guthrie Watson's album. J. Guthrie Watson (c. 1850–1913) was an English traveller. A member of the Conservative Club in London, Watson appears to have been a former military officer and was, in his words, “well acquainted with the Caucasus (particularly that portion known as Circassia).” In 1889 he embarked on a journey across the Russian Empire, which included Circassia in the North Caucasus. He published the photo-album “A Journey Across Russia” upon his return to England in 1889. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London.",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "other": "Wooden fence,"
+      },
+      "image": "images/1161.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1161_KChR_19th_Hadji-Khan+Dzhandarov.jpg"
+    }
+  ]
+}

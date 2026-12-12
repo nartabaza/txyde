@@ -74,6 +74,8 @@
   // ---- Questions on the card --------------------------------------------------
 
   const QUESTION = /^Question: (.*?)(?: \[Suggested: (.*)\])?$/;
+  // "Copy 870: https://…": another copy of the photo, shown small above the question so he can compare.
+  const COPY = /^Copy (\d+): (https?:\S+)$/;
   const questionsOf = (item) => item.checks.map((c) => c.match(QUESTION)).filter(Boolean)
     .map(([, text, suggestion]) => ({ text, suggestion }));
   // "1. 1939\n2. Anzor on the left" -> ['1939', 'Anzor on the left']
@@ -97,6 +99,14 @@
     if (!questions.length) return;
     $('.review-card__label', box).textContent = questions.length > 1 ? 'Questions for you' : 'Question for you';
     const answers = readAnswers(unsaved()[answersKey(item)] ?? item.comment);
+    const copies = item.checks.map((c) => c.match(COPY)).filter(Boolean);
+    const row = $('.review-card__copies', box);
+    row.hidden = !copies.length;
+    row.replaceChildren(...copies.map(([, id, url]) => {
+      const link = Object.assign(document.createElement('a'), { href: url, target: '_blank', rel: 'noopener' });
+      link.append(Object.assign(document.createElement('img'), { src: url, alt: `Copy ${id}`, loading: 'lazy' }), `#${id}`);
+      return link;
+    }));
     $('ol', box).replaceChildren(...questions.map(({ text, suggestion }, i) => {
       const li = document.createElement('li');
       const label = document.createElement('label');
@@ -286,7 +296,7 @@
 
     renderQuestions(el, item);
     const asks = !$('.review-card__questions', el).hidden;
-    const notes = item.checks.filter((c) => !QUESTION.test(c));
+    const notes = item.checks.filter((c) => !QUESTION.test(c) && !COPY.test(c));
     const checks = $('.review-card__checks', el);
     checks.hidden = !notes.length;
     $('ul', checks).replaceChildren(...notes.map((c) => {

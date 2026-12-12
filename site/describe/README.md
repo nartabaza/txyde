@@ -42,6 +42,8 @@ Claude Code session on the subscription.
    suggestion is right, so accepting it needs no edit. `pull` brings the answers back in the `comment`
    column, numbered like the questions. Batch `mvp-questions` works this way. Try a batch on
    `/review/?demo` first (`push_drafts.py sample NAME`).
+   To show another copy of the photo beside the question, add a check with the text
+   `Copy ID: image address` (see batch `mvp-copies`).
 4. **Review:** the researcher opens `/review/` on the preview site and works through the batch.
 5. **Learn:** `python scripts/push_drafts.py pull round-1`, then ask Claude to compare the drafts
    with the researcher's versions and update `style-guide.md`, `prompt.md` and `examples.json`

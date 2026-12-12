@@ -1,0 +1,393 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 869,
+      "description": "A photograph from around 1930 from Al Quds, Palestine, in the Circassian diaspora, featuring two Circassian men in Circassian traditional male costume, one seated and one standing, held at the Berlin Ethnologisches Museum. The sources say these Circassians are from Syria, with no further details.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 869 (this card) is the museum version, softer and smaller. 870 is larger and sharper, but with strong contrast and an added black border.",
+          "suggestion": "869"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 870: https://cdn.txyde.com/03_Root_Final/870_Palestine_20th_Two+Circassians+in+Al+Quds.jpg"
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "description": "A 19th-century studio photograph by Dmitry Ivanovich Yermakov, featuring a young Kabardian girl in Circassian traditional costume, in profile. The photograph may have been taken in Yermakov's own studio in Tbilisi.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 1004 (this card) has the photographer's caption and no stamp, but is small. 1005 is the same print, larger, with a library stamp. 1006 has another caption, and 1007 has none.",
+          "suggestion": "1004"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1005: https://cdn.txyde.com/03_Root_Final/1005_KBR_19th_Kabardian+girl.jpg"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1006: https://cdn.txyde.com/03_Root_Final/1006_KBR_19th_Kabardian+girl.jpg"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1007: https://cdn.txyde.com/03_Root_Final/1007_KBR_19th_Kabardian+girl.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"14683. Кабардинка дѣвушка 1291.\" (14683. Kabardian girl 1291)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answer on ID 1006 about where the photo was taken covers this card too. If you settle on a place there, please add it here."
+        }
+      ]
+    },
+    {
+      "id": 1016,
+      "description": "A photograph dating to 1935 - 1936 from Adygea, featuring a man and a woman of the Nalmes Ensemble dancing in a dance circle (Dzhegu) to an accordion (pshine). The ensemble was officially organized in 1936. Its early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 1016 (this card) is the full print, with a torn top edge. 1015 is retouched and cropped tighter.",
+          "suggestion": "1016"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1015: https://cdn.txyde.com/03_Root_Final/1015_ADG_20th_Nalmes+Ensemble.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Date follows your answer on ID 1017: 1935 - 1936."
+        }
+      ]
+    },
+    {
+      "id": 1094,
+      "description": "An 1888 trade card by the Kinney Brothers Tobacco Company for Sweet Caporal cigarettes, from the Military Series (N224), showing a Circassian imperial body guard of Russia in 1886, held in the Jefferson R. Burdick Collection at the Metropolitan Museum of Art. Object Number: Burdick 218, N224.530",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 1094 (this card) is clean but smaller. 1093 is larger, but stained and with damaged lettering.",
+          "suggestion": "1094"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1093: https://cdn.txyde.com/03_Root_Final/1093_USA_19th_A+card+of+a+Circassian+imperial+body+guard.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description is the one you approved for ID 1093. The sheet gives this card N224.531, which belongs to the Circassian Cavalry card (1091 and 1092); it should be N224.530."
+        }
+      ]
+    },
+    {
+      "id": 1112,
+      "description": "A photograph dating to 1870 - 1890, showing Khimsad Loov, an Abazin girl from the Loov family, standing beside a saddle. It was taken by the photographer Dmitry Ivanovich Yermakov in Kumsko-Loovsky Aul (present-day Krasny Vostok, Karachay-Cherkessia) and is officially registered under master negative plate № 3502. Decades later, the glass negative was acquired by archaeologist and ethnographer Alexander Alexandrovich Miller during his regional field expeditions, leading to its formal indexing and top-stamping into the Ethnographic Department of the Russian Museum of Emperor Alexander III in 1913. Today, this foundational visual record is preserved within the permanent national collections of the Russian Museum of Ethnography in St. Petersburg.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 1112 (this card) is the photograph itself, with Yermakov's caption. 1111 is a postcard made from it.",
+          "suggestion": "1112"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1111: https://cdn.txyde.com/03_Root_Final/1111_KChR_19th_Khimsad+Loov.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description follows the one you wrote for ID 1111, without the postcard series."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"№ 3502. Куб. область. Лоовскій аулъ. Абазинка изъ фамиліи Лоова, дѣвушка Х[...]\" (No. 3502. Kuban Oblast, Loovsky aul. An Abazin woman from the Loov family, the girl Kh...). The end is cut off."
+        }
+      ]
+    },
+    {
+      "id": 421,
+      "description": "An 1890 photograph by Dmitri Ivanovich Yermakov from Loovsko-Zelenchuksky (Inzhich-Chukun), Karachay-Cherkessia, showing the Abazin village founded by the aristocratic Loov family. Its houses have the characteristic chimneys over wall-mounted fireplaces, made of wattle and clay. From the collection of Denis Beletsky.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 421 (this card) is slightly larger and has the collection's name written on it. 422 is clean.",
+          "suggestion": "421"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 422: https://cdn.txyde.com/03_Root_Final/422_KCHR_19th_Loovsko-Zelenchuksky.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description is the one you approved."
+        }
+      ]
+    },
+    {
+      "id": 1088,
+      "description": "A Liebig trade card from the series Au Caucase, pays et habitants (In the Caucasus, Countries and Inhabitants), issued around 1908, showing (left to right) a Circassian woman, a Kabardian woman and a Circassian man in front of an imagined Circassian village in the mountains.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 1088 (this card) is larger but a little soft. 1089 is crisper but smaller.",
+          "suggestion": "1088"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1089: https://cdn.txyde.com/03_Root_Final/1089_FRA_20th_A+card+of+Circassians.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description is the one you approved."
+        }
+      ]
+    },
+    {
+      "id": 1181,
+      "description": "A painting by William Allan (1782–1850), dating to 1814, titled Frontier Guards, showing a Circassian prince on horseback selling two boys, with a watchman on a raised wooden watchtower behind. It is displayed at the Hermitage, The Winter Palace, Room 301. Object Number: ГЭ-6881.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 1181 (this card) is larger, with more neutral colours. 93 is warmer and more saturated.",
+          "suggestion": "1181"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 93: https://cdn.txyde.com/large/03_Root_Final/93_nAn_19th_Frontier+Guards.webp"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description is the one you approved."
+        }
+      ]
+    },
+    {
+      "id": 898,
+      "description": "A 1927 photograph from Hakurynehebl, Adygea, showing residents of the village performing the Chapshe, a Circassian healing ritual, for 15-year-old rider Talib Kubov, who broke his leg during a race. Talib Khataovich Kubov lies in the bed; seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov, and standing on the right is the \"Dae\", a young woman who cares for the patient until recovery, Khadjikhan Shalikhovna Meretukova. When a person fell sick, people would visit, play music, sing and play games in a merry atmosphere, believing it helps the sick recover quickly and shows respect and hospitality to Sozeresh, the lord of sickness and health. On the ground in front of the bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 898 (this card) is larger and shows the whole print. 102 has the photographer's name, V. Kanatov, written on it.",
+          "suggestion": "898"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 102: https://cdn.txyde.com/03_Root_Final/102_ADG_20th_Chapshe.png"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description is the one you approved."
+        }
+      ]
+    },
+    {
+      "id": 964,
+      "description": "A photograph dating to 1867 - 1899 from Jerash, Jordan, in the Circassian diaspora, featuring a Circassian man standing at the northern end of the colonnaded street in the ancient city of Jerash. It was taken by Félix Bonfils (Maison Bonfils) and titled Extrémité nord de la grande colonnade.--Djerach (The north-end of the grand colonnade).",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? The others stay in the archive for later. 964 (this card) has the printed caption and the mount. 963 is larger, with a handwritten caption.",
+          "suggestion": "964"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 963: https://cdn.txyde.com/03_Root_Final/963_JRD_19th_A+Circassian+in+front+of+Jerash+colonnade.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description is the one you approved."
+        }
+      ]
+    },
+    {
+      "id": 231,
+      "description": "A photograph dating to 1922 - 1946 from Damascus, Syria, in the Circassian diaspora, showing mounted Circassian troops during the French mandate with Philibert Collet, commander of the Circassian Cavalry. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "The archive has this same picture twice. 231 is titled \"Cherkess Squadron\" and dated \"1922 -\". 1142 is titled \"Circassian Cavalry Squadron in Syria\" and dated 1922 - 1946. We keep 231, because it has your notes. Which title and date should it have?",
+          "suggestion": "Circassian Cavalry Squadron in Syria, 1922 - 1946"
+        },
+        {
+          "type": "who-is-who",
+          "blocking": true,
+          "ask": true,
+          "text": "Which rider is Philibert Collet? The draft names him without saying where he is."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The background on the Corps comes from your notes on IDs 522-526."
+        }
+      ]
+    },
+    {
+      "id": 1096,
+      "description": "An 1889 trade card by William S. Kimball & Company, from the Dancing Women series (N186), showing a woman labelled Circassian in an unfamiliar dancing costume, holding an Oriental riqq (tambourine) above her head. It is part of the Jefferson R. Burdick Collection at the Metropolitan Museum of Art. Object Number: 63.350.216.186.19.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "The notes say this card promoted Sweet Caporal cigarettes, but Sweet Caporal is the brand on the Kinney Brothers cards (1092 and 1094), and the museum's title for this one names only Wm. S. Kimball & Co. Should Sweet Caporal be left out?",
+          "suggestion": "Yes, leave it out"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The sheet gives this card object number …186.20. On the museum's website that is another card, \"Gypsy Dancer\"; the link in the sheet opens …186.19, \"Circassian Dancer\". The draft uses .19."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Kept instead of ID 1095, which is faded and less sharp."
+        }
+      ]
+    },
+    {
+      "id": 1092,
+      "description": "An 1888 trade card by the Kinney Brothers Tobacco Company for Sweet Caporal cigarettes, from the Military Series (N224), showing a Circassian cavalryman of Russia in 1886, held in the Jefferson R. Burdick Collection at the Metropolitan Museum of Art. Object Number: Burdick 218, N224.531",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The sheet gives this card N224.532. The number on the museum's website for this card is N224.531, so the draft uses that."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Kept instead of ID 1091, which is smaller and cropped."
+        }
+      ]
+    },
+    {
+      "id": 121,
+      "description": "A hand-coloured copperplate engraved map by the German cartographer Johann Baptist Homann, created in Nuremberg around 1720, titled Tabula geographica qua pars Russiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, marking CIRCASSIA seu REGIO CIRCASSIORUM, PETIGORIA and CABARDINIA.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Kept instead of ID 1109, which is the same file."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The map prints \"RUSSIÆ\"; the notes spell it \"Rusiae\". The draft uses Russiae, as on the map."
+        }
+      ]
+    },
+    {
+      "id": 756,
+      "description": "A painting by Alexander Orlowski, dating to 1814, titled Caucasian Horseman, showing a rider in a white hood and a fur cloak on a grey horse, in a mountain landscape. Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Kept instead of ID 757, which is the same picture with a website watermark."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The sheet has no notes for this painting. If you have any background on it, please add it."
+        }
+      ]
+    },
+    {
+      "id": 1179,
+      "description": "A painting by Stanisław Chlebowski (1835–1884), dating to 1880, titled The Circassian Guards, showing an armed Circassian guard holding a rifle in front of a carved stone gateway, with a second man seated in the doorway behind. Painted in Paris, France, it depicts a scene in Constantinople (Istanbul) and is an example of 19th-century Orientalist art. Chlebowski drew on sketches and studies from his twelve-year tenure as court painter to Sultan Abdülaziz to reconstruct the stone courtyard in his Parisian studio.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Kept instead of ID 1180, which is much smaller."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Signed lower right \"St. Chlebowski 1880\", which matches the date."
+        }
+      ]
+    },
+    {
+      "id": 1114,
+      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse in front of a thatched house. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This and ID 1161 are two different shots from the same moment, not copies: the horse has moved, and the children by the house in 1161 are not here. Both stay."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"3504 Кубанская область. Лоовскій аулъ. […] Джандарова, Хаджи-ханъ верхомъ и Ло[…]\" (3504 Kuban Oblast. Loovsky aul. […] Dzhandarova, Hadji-Khan on horseback and Lo[…]). The end, which may name the girl, is cut off."
+        }
+      ]
+    },
+    {
+      "id": 1161,
+      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse, with children standing by the house on the left. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. Some sources say this print was part of the album of J. Guthrie Watson (c. 1850–1913), an English traveller and member of the Conservative Club in London, who appears to have been a former military officer. In 1889 he journeyed across the Russian Empire, including Circassia in the North Caucasus, and on his return to England published the photo-album A Journey Across Russia. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This and ID 1114 are two different shots from the same moment, not copies. Both stay."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Both photos have catalogue number 3504 in the notes, but only 1114 shows it on the print."
+        }
+      ]
+    }
+  ]
+}

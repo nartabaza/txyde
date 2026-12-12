@@ -1,563 +1,32 @@
 {
   "items": [
     {
-      "id": 210,
-      "title": "The Adyghe School in Syria",
+      "id": 869,
+      "title": "Two Circassians in Al Quds",
       "period": "20th",
-      "dateTaken": "1939",
-      "dateType": "Accurate",
+      "dateTaken": "1930",
+      "dateType": "Circa",
       "location": "Diaspora",
-      "country": "Syria",
-      "region": "Quneitra",
-      "names": "Ismael Anzor, Akef Sharif Khonagua",
-      "tribe": "All, Kabardian/Kabartai/Kabardey",
-      "collection": "عزالدين سطاس",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "Arabic",
-      "keywords": "Education, School, Students, Circassian school uniform",
+      "country": "Palestine",
+      "region": "Al Quds",
+      "museum": "Berlin Ethnologisches Museum",
+      "notes": "The sources mention that these Circassian are from Syria with no additional details",
       "context": {
-        "fashion": "Traditional male hat",
-        "other": "Photo Session, The Circassian School"
+        "fashion": "Traditional male costume"
       },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/210_SYR_20th_The+Adyghe+School+in+Syria.jpg",
-      "draft": "A 1939 photograph from Quneitra, Syria, in the Circassian diaspora, featuring the teachers Ismael Anzor (seated, left) and Akef Sharif Khonagua (seated, right) with students of the Adyghe School at a graduation. The school was established in 1932 and continued operating until 1942. It was the first Circassian elementary school in the diaspora where the official curriculum, approved by the Syrian Ministry of Education, was taught in the Circassian language, while French was the supplementary language.",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/869_Palestine_20th_Two+Circassians+in+Al+Quds.jpg",
+      "draft": "A photograph from around 1930 from Al Quds, Palestine, in the Circassian diaspora, featuring two Circassian men in Circassian traditional male costume, one seated and one standing, held at the Berlin Ethnologisches Museum. The sources say these Circassians are from Syria, with no further details.",
       "checks": [
-        "Question: The year in the handwritten caption can be read as 1929 or 1939. The sheet says 1939, and the school opened in 1932. Which year is right? [Suggested: 1939]",
-        "Question: Who is who among the two seated teachers? The names field gives Ismael Anzor first, and the Arabic caption gives Akef Sharif Khonagua first. [Suggested: Ismael Anzor on the left, Akef Sharif Khonagua on the right]",
-        "Caption reads \"المدرسة الأديغية بمناسبة تخرج بعض الطلاب\" (the Adyghe School, on the graduation of some students).",
-        "Caption spells the name \"خوناكو\" (Khonako). Draft keeps Khonagua, as you decided in the data checks.",
-        "School background follows your edit on IDs 369 and 374."
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 869 (this card) is the museum version, softer and smaller. 870 is larger and sharper, but with strong contrast and an added black border. [Suggested: 869]",
+        "Copy 870: https://cdn.txyde.com/03_Root_Final/870_Palestine_20th_Two+Circassians+in+Al+Quds.jpg"
       ],
       "questions": [],
       "held": false,
-      "batch": "mvp-questions",
+      "batch": "mvp-copies",
       "promptVersion": "v5"
     },
     {
-      "id": 212,
-      "title": "The Adyghe School in Syria",
-      "period": "20th",
-      "dateTaken": "1935",
-      "dateType": "Accurate",
-      "location": "Diaspora",
-      "country": "Syria",
-      "region": "Quneitra",
-      "names": "Sharlot",
-      "tribe": "All",
-      "collection": "عزالدين سطاس",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "Arabic",
-      "keywords": "Education, School, Students, Circassian school uniform",
-      "context": {
-        "fashion": "Traditional male and female Adyghe school costume",
-        "other": "The Circassian School"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/212_SYR_20th_The+Adyghe+School+in+Syria.jpg",
-      "draft": "A 1935 photograph from Quneitra, Syria, in the Circassian diaspora, showing the fourth class of the Adyghe School with their teacher Charlotte, standing at the back by the window. The school was established in 1932 and continued operating until 1942. It was the first Circassian elementary school in the diaspora where the official curriculum, approved by the Syrian Ministry of Education, was taught in the Circassian language, while French was the supplementary language.",
-      "checks": [
-        "Question: The year in the handwritten caption can be read as 1925 or 1935. The sheet says 1935, and the school opened in 1932. Which year is right? [Suggested: 1935]",
-        "Question: The caption names the teacher \"شارلوت\", and the sheet has \"Sharlot\". Should it be Charlotte, and is she the woman standing at the back by the window? [Suggested: Charlotte, and yes, she is the woman by the window]",
-        "Caption reads \"الصف الرابع - المدرسة الأديغية مع المعلمة شارلوت\" (fourth class, the Adyghe School, with the teacher Charlotte).",
-        "School background follows your edit on IDs 369 and 374."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1170,
-      "title": "The Adyghe School in Syria",
-      "period": "20th",
-      "location": "Diaspora",
-      "country": "Syria",
-      "region": "Quneitra",
-      "notes": "Students at the Adyghe school in Quneitra, Syria, perform physical exercises outdoors in a stone-walled field. Established in 1934 under the leadership of Amin Samkough, this first Circassian school in the Golan Heights taught primary education, sports, and traditional heritage while preserving the native Adyghebze language.",
-      "context": {
-        "place": "Qunaitra",
-        "fashion": "Traditional male and female Adyghe school costume",
-        "other": "The Circassian School"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1170_SYR_20th_The+Adyghe+School+in+Syria.jpg",
-      "draft": "A 20th-century photograph from Quneitra, Syria, in the Circassian diaspora, showing students of the Adyghe School performing physical exercises outdoors in a stone-walled field. The school was established in 1932 under the leadership of Amin Samgugh. As the first Circassian school in the Golan Heights, it taught primary education, sports and traditional heritage while preserving the native Adyghebze language.",
-      "checks": [
-        "Question: The notes here say the school was established in 1934, but the approved descriptions of the other school photos say 1932. Which year is right? [Suggested: 1932]",
-        "The notes spell the name Amin Samkough. Draft uses Samgugh, as in the approved ID 369."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 409,
-      "title": "Bekukh brothers",
-      "location": "Homeland",
-      "country": "Adygea",
-      "locality": "Takhtamukaysky District",
-      "sublocality": "Shendzhy",
-      "names": "Medjid and Guecheshau Kyrymetovitch Bekukh",
-      "museum": "Национальный Музей РА",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "Russian",
-      "context": {
-        "fashion": "Traditional male costume",
-        "other": "Photo session,"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/409_ADG_nAn_Bekukh+brothers.jpg",
-      "draft": "A photograph from Shendzhy, Adygea, featuring the brothers Medjid (left) and Guecheshau (right) Kyrymetovitch Bekukh as young boys in Circassian traditional male costume. The photograph is kept at the National Museum of the Republic of Adygea.",
-      "checks": [
-        "Question: The printed caption says 1835, which is too early for a photograph. Which year or period is right? The draft leaves the date out.",
-        "Question: Which boy is which? The caption and the names field both give Medjid first. [Suggested: Medjid on the left, Guecheshau on the right]",
-        "Caption reads \"Меджид Кырыметович Бекух и Гучешао Бекух, а. Шенджий, 1835 г.\" (Medzhid Kyrymetovich Bekukh and Gucheshao Bekukh, aul Shendzhy, 1835)."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 846,
-      "title": "Kabardian coat of arms",
-      "period": "17th",
-      "dateTaken": "1872",
-      "location": "Diaspora",
-      "country": "Russia",
-      "region": "Moscow",
-      "tribe": "Kabardian/Kabartai/Kabardey",
-      "artType": "Painting",
-      "creator": "Ivan Maksimov, Dmitry Lvov, and Kremlin Armoury gold-painters",
-      "artDate": "1672",
-      "artOwner": "Russian State Archive of Ancient Acts (RGADA)",
-      "book": "\"Tsarsky Titulyarnik\" (Tsar's Titular Book)",
-      "inscription": "Script",
-      "inscriptionLanguage": "Russian",
-      "notes": "It's created by Court artists of the Posolsky Prikaz (Russian Foreign Ministry), and printed in the Tsar's Book of Titles (Tsarsky Titulyarnik) in 1672 in Moscow.",
-      "context": {
-        "ornaments": "coat of arms",
-        "art": "ink, watercolors, gold leaf, and tempera on paper",
-        "other": "Coat of arms"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/846_RUS_17th_Kabardian+coat+of+arms.jpg",
-      "draft": "A painting by Ivan Maksimov, Dmitry Lvov and Kremlin Armoury gold-painters, dating to 1672, showing the coat of arms of the Kabardian lands: two crossed arrows, three stars and a shield with a crescent. It was created by court artists of the Posolsky Prikaz (Russian Foreign Ministry) for the Tsar's Book of Titles (Tsarsky Titulyarnik), produced in Moscow in 1672, and is kept at the Russian State Archive of Ancient Acts (RGADA).",
-      "checks": [
-        "Question: Date taken says 1872, but the art date, the notes and the period (17th) all say 1672. Is 1872 a typing mistake? [Suggested: Yes, it should be 1672]",
-        "Inscription reads \"Кабардинскiе земли\" (Kabardian lands)."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 874,
-      "title": "Mountain Republic",
-      "period": "20th",
-      "dateTaken": "1919",
-      "dateType": "Accurate",
-      "location": "Diaspora",
-      "country": "Dagestan",
-      "locality": "Buynaksk",
-      "names": "Pshemakho Tamashevich Kotsev, Najmuddin Gotsinsky, and Rashid-Khan Kaplanov.",
-      "museum": "Dagestan Museum of Fine Arts named after P.S. Gamzatova",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "Russian",
-      "notes": "Members of the Government of the Mountainous Republic",
-      "context": {
-        "fashion": "Traditional male costume",
-        "other": "Mountain Republic"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/874_DAG_20th_Mountain+Republic.jpg",
-      "draft": "A sheet of sketches by E. Lanceray, dating to 1918, showing members of the Government of the Mountainous Republic at the opening of the Council of the Republic of the Union of Mountain Peoples, among them Najmuddin Gotsinsky, Mufti of the North Caucasus, and Prince Rashid-Khan Kaplanov, Minister of Internal Affairs. The people named also include Pshemakho Tamashevich Kotsev. The sketches are kept at the Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
-      "checks": [
-        "Question: The artist signed and dated the sheet 20-25 May 1918, but the sheet says 1919. Which year is right? [Suggested: 1918]",
-        "Signature reads \"Наброски Е. Лансерэ 20-25.5.1918\" (Sketches by E. Lanceray, 20-25 May 1918).",
-        "Writing at the top right reads \"Къ открытію Совѣта Республики Союза Горскихъ Народовъ\" (For the opening of the Council of the Republic of the Union of Mountain Peoples)."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1177,
-      "title": "Ossetian and Kabardian",
-      "period": "19th",
-      "dateTaken": "1950 - 1961",
-      "location": "Diaspora",
-      "country": "Russia",
-      "region": "Saint-Petersburg",
-      "tribe": "Kabardian/Kabartai/Kabardey",
-      "artType": "Lithograph",
-      "creator": "Franz Teichel",
-      "artDate": "1950 - 1961",
-      "artOwner": "major museums and libraries worldwide",
-      "book": "Description ethnographique des peuples de la Russie (1862) by Gustave Theodor Pauly",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "Russian, French",
-      "notes": "An ethnographic portrait depicting two men from the North Caucasus—an Ossetian on the left and a Kabardian (Circassian) on the right. Drawn from life by German painter Franz Teichel (b. 1816) in the 1850s (circa 1852–1861) while working in the Russian Empire. The artwork was transferred onto lithographic stones by French artist Jules Laurens and printed as a multi-color chromolithograph by the renowned Parisian firm Imprimerie Lemercier. Released in 1862 in St. Petersburg as part of Gustave Theodor Pauly's landmark ethnographic album, Description ethnographique des peuples de la Russie, published to mark the millennium of the Russian state. so this artwork was Drawn in the Russian Empire (Caucasus/St. Petersburg), printed in Paris, and published in St. Petersburg (1862).",
-      "context": {
-        "art": "Chromolithograph by Jules Laurens",
-        "fashion": "Traditional male costume",
-        "other": "Weapons"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1177_RUS_19th_Ossetian+and+Kabardian.jpeg",
-      "draft": "An 1862 chromolithograph after a drawing by Franz Teichel, showing two men from the North Caucasus, an Ossetian (left) and a Kabardian (Circassian) (right), both armed with daggers and swords. Drawn from life by the German painter Franz Teichel (b. 1816) in the 1850s while he worked in the Russian Empire, the artwork was transferred onto lithographic stones by the French artist Jules Laurens and printed as a multi-colour chromolithograph by the Parisian firm Imprimerie Lemercier. It was released in 1862 in St. Petersburg as part of Gustave Theodor Pauly's ethnographic album, published to mark the millennium of the Russian state.",
-      "checks": [
-        "Question: The dates in the sheet say 1950 - 1961, but the period is 19th and the notes say it was drawn in the 1850s and published in 1862. Should they be 1850 - 1861? [Suggested: Yes, 1850 - 1861]",
-        "The caption reads \"ОССЕТИНЪ. КАБАРДИНЕЦЪ.\" (Ossetian. Kabardian)."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1017,
-      "title": "Nalmes Ensemble",
-      "period": "20th",
-      "dateTaken": "1937 - 1936",
-      "location": "Homeland",
-      "country": "Adygea",
-      "originalNames": "Нальмэс",
-      "notes": "The group was officially organized and consolidated in 1936. The masterminds behind the collection and transcription of the troupe's early repertoire are known historical figures—namely the artistic director Shaban Kubov and the composer Abdul Bedzhashev",
-      "context": {
-        "fashion": "Traditional male and female costumes",
-        "instrument": "Accordion (pshine)"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1017_ADG_20th_Nalmes+Ensemble.jpg",
-      "draft": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev, with an accordion (pshine) player among the men.",
-      "checks": [
-        "Question: The four Nalmes photos 1015 to 1018 are dated 1935 - 1936, 1936 - 1936, 1937 - 1936 and 1938 - 1936. The first year goes up by one each time, which looks like a copying slip in the sheet. What is the right date for the four? [Suggested: 1935 - 1936 for all four]",
-        "Draft says \"1930s\", which fits any of these dates."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1018,
-      "title": "Nalmes Ensemble",
-      "period": "20th",
-      "dateTaken": "1938 - 1936",
-      "location": "Homeland",
-      "country": "Adygea",
-      "originalNames": "Нальмэс",
-      "notes": "The group was officially organized and consolidated in 1936. The masterminds behind the collection and transcription of the troupe's early repertoire are known historical figures—namely the artistic director Shaban Kubov and the composer Abdul Bedzhashev",
-      "context": {
-        "fashion": "Traditional male and female costumes"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1018_ADG_20th_Nalmes+Ensemble.jpg",
-      "draft": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev.",
-      "checks": [
-        "Your answer on the date at ID 1017 covers this photo too. Draft says \"1930s\"."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1069,
-      "title": "Bzhedug young girl",
-      "period": "20th",
-      "dateTaken": "1911 - 1913",
-      "location": "Homeland",
-      "country": "Adygea",
-      "locality": "Takhtamukaysky District",
-      "sublocality": "Starobzhegokay",
-      "photographer": "Alexander Alexandrovich Miller",
-      "tribe": "Bzhedug/Bjedugh",
-      "museum": "The Russian Museum of Ethnography in St. Petersburg.",
-      "keywords": "(Э.О.Р.М. И. АЛ. III. 1913)",
-      "notes": "The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The photograph was taken in 1910 by the prominent Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The mirror text doesn't appear at the top of the photo because it is cropped and original should have one.",
-      "context": {
-        "fashion": "Traditional female costume",
-        "other": "Expedition"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1069_ADG_20th_Bzhedug+young+girl.jpg",
-      "draft": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in Circassian traditional costume, standing in a field. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
-      "checks": [
-        "Question: The notes of photos 1065 to 1072 say they were taken in 1910. In the sheet, 1065 to 1068 are dated 1910 - 1913, but then the first year goes up by one each time (1911, 1912, 1913, 1914), which looks like a copying slip. Should 1069 to 1072 also be 1910 - 1913 in the sheet, with 1910 in the descriptions? [Suggested: Yes, for all four]"
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1070,
-      "title": "Bzhedug young girl",
-      "period": "20th",
-      "dateTaken": "1912 - 1913",
-      "location": "Homeland",
-      "country": "Adygea",
-      "locality": "Takhtamukaysky District",
-      "sublocality": "Starobzhegokay",
-      "photographer": "Alexander Alexandrovich Miller",
-      "tribe": "Bzhedug/Bjedugh",
-      "museum": "The Russian Museum of Ethnography in St. Petersburg.",
-      "keywords": "(Э.О.Р.М. И. АЛ. III. 1913)",
-      "notes": "The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The photograph was taken in 1910 by the prominent Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The mirror text doesn't appear at the top of the photo because it is cropped and original should have one.",
-      "context": {
-        "ornaments": "Traditional female hat",
-        "fashion": "Traditional female hat",
-        "other": "Expedition"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1070_ADG_20th_Bzhedug+young+girl.jpg",
-      "draft": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in profile, wearing a traditional embroidered hat. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
-      "checks": [
-        "Year follows your answer on ID 1069: 1910, as in the notes and in the approved IDs 1065-1068.",
-        "The hat looks the same as in ID 1065, so she may be the same girl."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1071,
-      "title": "Bzhedug",
-      "period": "20th",
-      "dateTaken": "1913 - 1913",
-      "location": "Homeland",
-      "country": "Adygea",
-      "locality": "Takhtamukaysky District",
-      "sublocality": "Starobzhegokay",
-      "photographer": "Alexander Alexandrovich Miller",
-      "tribe": "Bzhedug/Bjedugh",
-      "museum": "The Russian Museum of Ethnography in St. Petersburg. РЭМ 2400-16",
-      "inscription": "Watermark",
-      "inscriptionLanguage": "Russian",
-      "keywords": "(Э.О.Р.М. И. АЛ. III. 1913)",
-      "notes": "The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The photograph was taken in 1910 by the prominent Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection",
-      "context": {
-        "fashion": "Traditional male and female costumes",
-        "other": "Expedition"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1071_ADG_20th_Bzhedug.jpg",
-      "draft": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman seated between two men under a tree, in Circassian traditional costumes. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
-      "checks": [
-        "Year follows your answer on ID 1069: 1910, as in the notes and in the approved IDs 1065-1068."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1072,
-      "title": "Bzhedug woman",
-      "period": "20th",
-      "dateTaken": "1914 - 1913",
-      "location": "Homeland",
-      "country": "Adygea",
-      "locality": "Takhtamukaysky District",
-      "sublocality": "Starobzhegokay",
-      "photographer": "Alexander Alexandrovich Miller",
-      "tribe": "Bzhedug/Bjedugh",
-      "inscription": "Watermark",
-      "inscriptionLanguage": "Russian",
-      "notes": "The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The photograph was taken in 1910 by the prominent Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection",
-      "context": {
-        "other": "Expedition"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1072_ADG_20th_Bzhedug+woman.jpg",
-      "draft": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman in a black lace headscarf. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
-      "checks": [
-        "Year follows your answer on ID 1069: 1910, as in the notes and in the approved IDs 1065-1068.",
-        "The notes mention mirror text at the top, but it is too faint to read here, so the draft leaves it out."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 527,
-      "title": "Circassian Squadron in Syria",
-      "period": "20th",
-      "dateTaken": "1941",
-      "location": "Diaspora",
-      "country": "Syria",
-      "names": "Aref Samiz, Shafeeq Qanschawa, Nordeen Kaghdou",
-      "collection": "Darial Nordeen Kaghdou",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "Circassian",
-      "context": {
-        "fashion": "Hat",
-        "other": "Circassian Squadron"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/527_SYR_20th_Circassian+Squadron+in+Syria.jpg",
-      "draft": "A 1945 photograph from Syria, in the Circassian diaspora, featuring three members of the Circassian Cavalry Corps of the Free French Army, all from the Golan Heights: (left to right) Aref Samiz, Shafeeq Qanschawa and Nordeen Kaghdou. Courtesy of Darial Nordeen Kaghdou. The Corps was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
-      "checks": [
-        "Question: The printed caption says 1945, but the sheet says 1941. Which year is right? [Suggested: 1945]",
-        "Caption lists the names from right to left; the draft gives them left to right."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 528,
-      "title": "The second Circassian charity evening in Ekaterinodar",
-      "period": "20th",
-      "dateTaken": "1914",
-      "location": "Homeland",
-      "country": "Russia",
-      "region": "Krasnodar",
-      "names": "2nd row, 4th Sultan Dovlet-Girey",
-      "notes": "This is the second evening was conducted in Ekatrinodar on the 2nd of January 1914",
-      "context": {
-        "fashion": "Traditional male and female costumes"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/528_RUS_20th_The+second+Circassian+charity+evening+in+Ekaterinodar.jpg",
-      "draft": "A photograph from the second Circassian charity evening, held in Ekaterinodar (Krasnodar city), Russia, on 2 January 1914, featuring a large group of participants in Circassian traditional costume, with Sultan Dovlet-Girey fourth from the left in the middle row.",
-      "checks": [
-        "Question: The sheet places Sultan Dovlet-Girey \"2nd row, 4th\". Is he the bearded man in the fur hat, fourth from the left in the middle row? [Suggested: Yes]",
-        "Question: The Stories tab lists this photo under the first charity evening (1908), but its title and notes say the second evening (1914). Which story does it belong to? [Suggested: The second evening (1914)]",
-        "This is another print of ID 319, so your answers cover both."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 561,
-      "title": "Sultan Aslambekovich Sosnaliyev",
-      "period": "20th",
-      "dateTaken": "1992",
-      "location": "Homeland",
-      "country": "Abkhazia",
-      "names": "Stanislav Lakoba, a priest Vissarion (Aplia), Sultan Sosnaliev, Vladislav Ardzinba, Said Tarkil",
-      "dignitaries": "Sultan Aslambekovich Sosnaliyev",
-      "dignitaryBorn": "1942",
-      "dignitaryDied": "2008",
-      "tribe": "Abzakh/Abadzekh, Kabardian/Kabartai/Kabardey",
-      "notes": "was a Soviet Army officer. served in the Soviet air force for 29 years. He retired in 1990 in the rank of a colonel. He became the head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the beginning of the War in Abkhazia he went there with the group of Kabardin volunteers on 15 August 1992. He was appointed the head of the staff of the Gudauta-based State Committee of the Defence and was one of the planners of the victorious Battle of Gagra. He was appointed the minister of defence in April 1993 and later awarded the rank of Major General. Sosnaliyev and Sergei Dbar planned the July and September Sukhumi offensives. On 24–25 March 1994 Sosnaliyev was in charge of the last operation of the war – capture of the village of Lata in the Kodori Valley. He was twice the mister of Defence of Abkhazia (1993-1996) and (2005-2007)",
-      "context": {
-        "other": "Georgian-Abkhazian war"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/561_ABK_20th_Sultan+Aslambekovich+Sosnaliyev.jpg",
-      "draft": "A 1992 photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev with two other men in camouflage uniform at a table with maps. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
-      "checks": [
-        "Question: The sheet lists five people here (Stanislav Lakoba, the priest Vissarion (Aplia), Sultan Sosnaliev, Vladislav Ardzinba, Said Tarkil), but the photo shows three men. The five names seem to fit ID 564, which shows five men, one of them a priest. Should the names move to 564? If you know the three men here, please name them from left to right."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1149,
-      "title": "Circassian Cavalry Squadron in Syria",
-      "period": "20th",
-      "dateTaken": "1931",
-      "location": "Diaspora",
-      "country": "Syria",
-      "artType": "Painting",
-      "creator": "Pierre Albert Leroux (1874–1959)",
-      "artDate": "1931",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "French",
-      "notes": "This illustration depicts the Circassian cavalry squadrons (Escadrons Tcherkesses) with the French officer Philibert Collet, serving under the French Army of the Levant during the French Mandate for Syria and the Lebanon (1922–1946)",
-      "context": {
-        "art": "A modern uniformology plate",
-        "fashion": "Traditional male costume",
-        "other": "Groupement Cherkess, Circassian Squadron, Banner"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1149_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg",
-      "draft": "An illustration by Bucquoy, dating to 1931, showing the parade uniforms of the Circassian cavalry squadrons (Groupement d'Escadrons Tcherkesses) of the French Army of the Levant in Syria, with their commander, Captain Philibert Collet, Lieutenant Rejjab-bey carrying a squadron pennant and Captain Taoufik-bey carrying the group's standard. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
-      "checks": [
-        "Question: The sheet says the artist of plates 1149 and 1150 is Pierre Albert Leroux, but both are signed \"Bucquoy 1931\". Who is the artist? [Suggested: Bucquoy, as signed]",
-        "Names and ranks come from the caption printed under the plate. \"Philibert\" comes from the notes."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1150,
-      "title": "Circassian Cavalry Squadron in Syria",
-      "period": "20th",
-      "dateTaken": "1931",
-      "location": "Diaspora",
-      "country": "Syria",
-      "artType": "Painting",
-      "creator": "Pierre Albert Leroux (1874–1959)",
-      "artDate": "1931",
-      "inscription": "Sidenote",
-      "inscriptionLanguage": "French",
-      "notes": "This illustration depicts the Circassian cavalry squadrons (Escadrons Tcherkesses) with The French officer Osman Bey, serving under the French Army of the Levant during the French Mandate for Syria and the Lebanon (1922–1946)",
-      "context": {
-        "art": "A modern uniformology plate",
-        "other": "Groupement Cherkess, Circassian Squadron, Banner"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1150_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg",
-      "draft": "An illustration by Bucquoy, dating to 1931, showing the field uniforms of the Circassian cavalry squadrons (Groupement d'Escadrons Tcherkesses) of the French Army of the Levant in Syria, with Captain Osman Bey, deputy to the group's commander, Adjutant Hadj-bey carrying the group's standard, and Lieutenant Dejoux. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
-      "checks": [
-        "Question: Which figure is Captain Osman Bey? The printed caption names him first but does not say where he stands.",
-        "Your answer on the artist at ID 1149 covers this plate too."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1144,
-      "title": "Circassian Cavalry Squadron in Syria",
-      "period": "20th",
-      "dateTaken": "1922 - 1946",
-      "location": "Diaspora",
-      "country": "Syria",
-      "context": {
-        "fashion": "Traditional male costume",
-        "other": "Groupement Cherkess, Circassian Squadron"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1144_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg",
-      "draft": "An illustration showing officers and riders of the Circassian cavalry squadrons in Syria, in uniform and Circassian traditional male costume, with two green banners. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
-      "checks": [
-        "Question: This image is cut from the illustration in ID 1149, but the sheet describes it as a photograph from 1922 - 1946. Should it have the same date, artist and art type as 1149? [Suggested: Yes, the same as 1149]"
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1145,
-      "title": "Circassian Cavalry Squadron in Syria",
-      "period": "20th",
-      "dateTaken": "1931",
-      "location": "Diaspora",
-      "country": "Syria",
-      "artType": "Painting",
-      "creator": "Pierre Albert Leroux (1874–1959)",
-      "artDate": "1931",
-      "notes": "This illustration depicts the Circassian cavalry squadrons (Escadrons Tcherkesses) with the French officer Philibert Collet, serving under the French Army of the Levant during the French Mandate for Syria and the Lebanon (1922–1946)",
-      "context": {
-        "art": "A modern uniformology plate",
-        "fashion": "Traditional male costume",
-        "other": "Groupement Cherkess, Circassian Squadron, Banner"
-      },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1145_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg",
-      "draft": "The banner of the Groupement d'Escadrons Tcherkesses (Circassian cavalry squadrons) in a glass display case, embroidered with ten place names, among them Djebel Druze, Ghouta and Anti-Liban. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
-      "checks": [
-        "Question: The sheet describes the illustration in ID 1149, but this image is the banner, the same one as in ID 1146. Which is right for this record: the illustration or the banner?",
-        "Draft describes the banner, as in the image."
-      ],
-      "questions": [],
-      "held": false,
-      "batch": "mvp-questions",
-      "promptVersion": "v5"
-    },
-    {
-      "id": 1006,
+      "id": 1004,
       "title": "Kabardian girl",
       "period": "19th",
       "location": "Homeland",
@@ -571,69 +40,318 @@
         "fashion": "Traditional female costume",
         "other": "ethnographic studio portraiture"
       },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1006_KBR_19th_Kabardian+girl.jpg",
-      "draft": "A 19th-century studio photograph by Dmitry Ermakov featuring a young Kabardian girl in Circassian traditional female costume.",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1004_KBR_19th_Kabardian+girl.jpg",
+      "draft": "A 19th-century studio photograph by Dmitry Ivanovich Yermakov, featuring a young Kabardian girl in Circassian traditional costume, in profile. The photograph may have been taken in Yermakov's own studio in Tbilisi.",
       "checks": [
-        "Question: The country is Kabardino-Balkaria, but the notes say the photo could have been taken in Ermakov's own studio in Tbilisi. Where was it taken? The draft leaves the place out.",
-        "Your answer covers the other copies of this photo too (IDs 1004, 1005 and 1007)."
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 1004 (this card) has the photographer's caption and no stamp, but is small. 1005 is the same print, larger, with a library stamp. 1006 has another caption, and 1007 has none. [Suggested: 1004]",
+        "Copy 1005: https://cdn.txyde.com/03_Root_Final/1005_KBR_19th_Kabardian+girl.jpg",
+        "Copy 1006: https://cdn.txyde.com/03_Root_Final/1006_KBR_19th_Kabardian+girl.jpg",
+        "Copy 1007: https://cdn.txyde.com/03_Root_Final/1007_KBR_19th_Kabardian+girl.jpg",
+        "Caption reads \"14683. Кабардинка дѣвушка 1291.\" (14683. Kabardian girl 1291).",
+        "Your answer on ID 1006 about where the photo was taken covers this card too. If you settle on a place there, please add it here."
       ],
       "questions": [],
       "held": false,
-      "batch": "mvp-questions",
+      "batch": "mvp-copies",
       "promptVersion": "v5"
     },
     {
-      "id": 928,
-      "title": "Circassian Cavalry Squadron in Syria",
+      "id": 1016,
+      "title": "Nalmes Ensemble",
       "period": "20th",
-      "dateTaken": "1922 - 1946",
-      "location": "Diaspora",
-      "country": "Syria",
-      "originalNames": "Escadron Tcherkess or Groupement Tcherkess",
-      "inscription": "Script",
-      "inscriptionLanguage": "Arabic",
-      "notes": "The flag belonged to the 19th Circassian Cavalry Squadron (Escadron Tcherkess). 8 Squadrons from 12 to 19 were created in 1925–1927",
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/928_SYR_20th_Circassian+Cavalry+Squadron+in+Syria.jpg",
-      "draft": "The reverse of the flag of the 19th Circassian Cavalry Squadron (Escadron Tcherkess) in Syria, embroidered in Arabic \"Bölük 19, Cherkess\" around a star, with the motto Victory or Death. The Circassian Cavalry Corps in Syria was established in the 1920s while eight squadrons, numbered 12 to 19, were created in 1925–1926. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "dateTaken": "1936 - 1936",
+      "location": "Homeland",
+      "country": "Adygea",
+      "originalNames": "Нальмэс",
+      "notes": "The group was officially organized and consolidated in 1936. The masterminds behind the collection and transcription of the troupe's early repertoire are known historical figures—namely the artistic director Shaban Kubov and the composer Abdul Bedzhashev",
+      "context": {
+        "ornaments": "Traditional female costume,",
+        "fashion": "Traditional male and female costumes",
+        "dance": "dance circle (Dzhegu)",
+        "instrument": "Accordion (pshine)"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1016_ADG_20th_Nalmes+Ensemble.jpg",
+      "draft": "A photograph dating to 1935 - 1936 from Adygea, featuring a man and a woman of the Nalmes Ensemble dancing in a dance circle (Dzhegu) to an accordion (pshine). The ensemble was officially organized in 1936. Its early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev.",
       "checks": [
-        "The notes say 1925–1927. Draft uses 1925–1926, as in your edit of ID 927, the other side of this flag.",
-        "Flag reads \"بلوك ١٩ شركس\" (Bölük 19, Cherkess; bölük is the Turkish word for squadron) and \"الانتصار او الموت\" (Victory or death)."
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 1016 (this card) is the full print, with a torn top edge. 1015 is retouched and cropped tighter. [Suggested: 1016]",
+        "Copy 1015: https://cdn.txyde.com/03_Root_Final/1015_ADG_20th_Nalmes+Ensemble.jpg",
+        "Date follows your answer on ID 1017: 1935 - 1936."
       ],
       "questions": [],
       "held": false,
-      "batch": "mvp-questions",
+      "batch": "mvp-copies",
       "promptVersion": "v5"
     },
     {
-      "id": 905,
-      "title": "Zuli Dzhambotovna Yerizheva",
-      "period": "20th",
-      "dateTaken": "1950",
+      "id": 1094,
+      "title": "A card of a Circassian imperial body guard",
+      "period": "19th",
+      "dateTaken": "1888",
       "dateType": "Accurate",
       "location": "Diaspora",
-      "country": "Russia",
-      "region": "Moscow",
-      "names": "Zuli Yerizheva",
-      "dignitaries": "Zuli Dzhambotovna Yerizheva",
-      "dignitaryBorn": "1912",
-      "dignitaryDied": "1989",
-      "tribe": "Abazin",
-      "notes": "Zuli Yerizheva was a celebrated Abazin accordionist",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1888",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/725500",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A 1888 commercial color lithograph trade card, depicting a uniformed subject from 1886, issued by the Kinney Brothers Tobacco Company as part of their \"Military Series\" (N224) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: Burdick 218, N224.531",
       "context": {
-        "place": "The red square"
+        "art": "chromolithograph",
+        "fashion": "military costumes from the late middle ages.",
+        "other": "Trade card, ephemera"
       },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/905_RUS_20th_Zuli+Dzhambotovna+Yerizheva.jpg",
-      "draft": "A 1950 photograph from Red Square, Moscow, Russia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with a group of men and women. She was an Abazin accordionist.",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1094_USA_19th_A+card+of+a+Circassian+imperial+body+guard.jpg",
+      "draft": "An 1888 trade card by the Kinney Brothers Tobacco Company for Sweet Caporal cigarettes, from the Military Series (N224), showing a Circassian imperial body guard of Russia in 1886, held in the Jefferson R. Burdick Collection at the Metropolitan Museum of Art. Object Number: Burdick 218, N224.530",
       "checks": [
-        "Location stays Diaspora, as you decided for Moscow in the data checks."
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 1094 (this card) is clean but smaller. 1093 is larger, but stained and with damaged lettering. [Suggested: 1094]",
+        "Copy 1093: https://cdn.txyde.com/03_Root_Final/1093_USA_19th_A+card+of+a+Circassian+imperial+body+guard.jpg",
+        "The description is the one you approved for ID 1093. The sheet gives this card N224.531, which belongs to the Circassian Cavalry card (1091 and 1092); it should be N224.530."
       ],
       "questions": [],
       "held": false,
-      "batch": "mvp-questions",
+      "batch": "mvp-copies",
       "promptVersion": "v5"
     },
     {
-      "id": 1091,
+      "id": 1112,
+      "title": "Khimsad Loov",
+      "period": "19th",
+      "dateTaken": "1870 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Khimsad Loov",
+      "tribe": "Abazin",
+      "book": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Ermakov_katalog_I_-_1896.pdf",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "keywords": "(Э.О.Р.М. И. АЛ. III. 1913), saddle",
+      "notes": "\"Khimsad Loov, an Abazin girl from the Loov family. It was captured between 1870 and 1890 by the photographer Dmitry Ivanovich Yermakov in Kumsko-Loovsky Aul (present-day Krasny Vostok, Karachay-Cherkessia) and is officially registered under master negative plate № 3502. Decades later, the glass negative was acquired by archaeologist and ethnographer Alexander Alexandrovich Miller during his regional field expeditions, leading to its formal indexing and top-stamping into the Ethnographic Department of the Russian Museum of Emperor Alexander III in 1913. Today, this foundational visual record is preserved within the permanent national collections of the Russian Museum of Ethnography in St. Petersburg [ROSPHOTO Works by Tiflis Photographer on the Verge of the ..., ROSPHOTO Writing with Light. Dmitry Yermakov].",
+      "context": {
+        "fashion": "Traditional female costume,"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1112_KChR_19th_Khimsad+Loov.jpg",
+      "draft": "A photograph dating to 1870 - 1890, showing Khimsad Loov, an Abazin girl from the Loov family, standing beside a saddle. It was taken by the photographer Dmitry Ivanovich Yermakov in Kumsko-Loovsky Aul (present-day Krasny Vostok, Karachay-Cherkessia) and is officially registered under master negative plate № 3502. Decades later, the glass negative was acquired by archaeologist and ethnographer Alexander Alexandrovich Miller during his regional field expeditions, leading to its formal indexing and top-stamping into the Ethnographic Department of the Russian Museum of Emperor Alexander III in 1913. Today, this foundational visual record is preserved within the permanent national collections of the Russian Museum of Ethnography in St. Petersburg.",
+      "checks": [
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 1112 (this card) is the photograph itself, with Yermakov's caption. 1111 is a postcard made from it. [Suggested: 1112]",
+        "Copy 1111: https://cdn.txyde.com/03_Root_Final/1111_KChR_19th_Khimsad+Loov.jpg",
+        "The description follows the one you wrote for ID 1111, without the postcard series.",
+        "Caption reads \"№ 3502. Куб. область. Лоовскій аулъ. Абазинка изъ фамиліи Лоова, дѣвушка Х[...]\" (No. 3502. Kuban Oblast, Loovsky aul. An Abazin woman from the Loov family, the girl Kh...). The end is cut off."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 421,
+      "title": "Loovsko-Zelenchuksky",
+      "period": "19th",
+      "dateTaken": "1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "sublocality": "Inzhich-Chukun",
+      "photographer": "Dmitri Ivanovich Yermakov",
+      "collection": "Denis Beletsky",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "The village is Abazin, now is known as Inzhich-Chukun founded by the aristocratic Loov family. Characteristic smokers over wall-mounted fireplaces, made of wattle and clay.",
+      "context": {
+        "place": "Inzhich-Chukun (Loovsko-Zelenchuksky)",
+        "other": "Landscape, stove"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/421_KCHR_19th_Loovsko-Zelenchuksky.jpg",
+      "draft": "An 1890 photograph by Dmitri Ivanovich Yermakov from Loovsko-Zelenchuksky (Inzhich-Chukun), Karachay-Cherkessia, showing the Abazin village founded by the aristocratic Loov family. Its houses have the characteristic chimneys over wall-mounted fireplaces, made of wattle and clay. From the collection of Denis Beletsky.",
+      "checks": [
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 421 (this card) is slightly larger and has the collection's name written on it. 422 is clean. [Suggested: 421]",
+        "Copy 422: https://cdn.txyde.com/03_Root_Final/422_KCHR_19th_Loovsko-Zelenchuksky.jpg",
+        "The description is the one you approved."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 1088,
+      "title": "A card of Circassians",
+      "period": "20th",
+      "dateTaken": "1908",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "France",
+      "artType": "Lithograph",
+      "artDate": "1908",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "French",
+      "notes": "A collectible advertising trade card titled \"Au Caucase, pays et habitants\" (In the Caucasus, Countries and Inhabitants), issued around 1908 (Series S919) by the Liebig Company to promote their meat extract product",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Traditional male and female costumes",
+        "other": "Trade card, ephemera"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1088_FRA_20th_A+card+of+Circassians.jpg",
+      "draft": "A Liebig trade card from the series Au Caucase, pays et habitants (In the Caucasus, Countries and Inhabitants), issued around 1908, showing (left to right) a Circassian woman, a Kabardian woman and a Circassian man in front of an imagined Circassian village in the mountains.",
+      "checks": [
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 1088 (this card) is larger but a little soft. 1089 is crisper but smaller. [Suggested: 1088]",
+        "Copy 1089: https://cdn.txyde.com/03_Root_Final/1089_FRA_20th_A+card+of+Circassians.jpg",
+        "The description is the one you approved."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 1181,
+      "title": "Frontier Guards",
+      "period": "19th",
+      "dateTaken": "1814",
+      "location": "Diaspora",
+      "country": "United Kingdom",
+      "artType": "Painting",
+      "creator": "William Allan (1782–1850)",
+      "artDate": "1814",
+      "artOwner": "Hermitage Museum",
+      "museum": "Hermitage, The Winter Palace, Room 301, ГЭ-6881",
+      "notes": "Circassian Prince on Horseback Selling Two Boys",
+      "context": {
+        "art": "Oil on canvas",
+        "fashion": "Traditional male costume",
+        "other": "watchtower"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1181_UK_19th_Frontier+Guards.jpeg",
+      "draft": "A painting by William Allan (1782–1850), dating to 1814, titled Frontier Guards, showing a Circassian prince on horseback selling two boys, with a watchman on a raised wooden watchtower behind. It is displayed at the Hermitage, The Winter Palace, Room 301. Object Number: ГЭ-6881.",
+      "checks": [
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 1181 (this card) is larger, with more neutral colours. 93 is warmer and more saturated. [Suggested: 1181]",
+        "Copy 93: https://cdn.txyde.com/large/03_Root_Final/93_nAn_19th_Frontier+Guards.webp",
+        "The description is the one you approved."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 898,
+      "title": "Chapshe",
+      "period": "20th",
+      "dateTaken": "1927",
+      "location": "Homeland",
+      "country": "Adygea",
+      "locality": "Shovgenovsky District",
+      "sublocality": "Hakurynehebl",
+      "photographer": "V. Kanatov",
+      "names": "Lying down is Talib Khataovich Kubov, Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\" Khadjikhan Shalikhovna",
+      "originalNames": "КӀапщэ",
+      "keywords": "Azze the healer, \"Dae\" a young woman who cares for the patient until recovery, plowshare and a hammer, neckless",
+      "notes": "One of the rituals when a person gets sick is that people visit and play music, sing, and play games in merrying atmosphere, believing hat helps the ill to recover quickly and show the respect and hostality to the mighty (lord) of sickness and health (Sozeresh). Residents of the Circassian village of Khakurinokhabl perform a traditional healing ritual, \"Klapshch,\" in connection with a broken leg sustained by 15-year-old rider Talib Kubov during a race. Seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov; standing on the right is the \"Dae\"—a young woman who cares for the patient until recovery—Khadjikhan Shalikhovna Meretukova. On the ground in front of the patient's bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "context": {
+        "house": "outside",
+        "ritual": "Chapshe",
+        "fashion": "Traditional male costume",
+        "instrument": "Accordion (pshine)"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/898_ADG_20th_Chapshe.jpg",
+      "draft": "A 1927 photograph from Hakurynehebl, Adygea, showing residents of the village performing the Chapshe, a Circassian healing ritual, for 15-year-old rider Talib Kubov, who broke his leg during a race. Talib Khataovich Kubov lies in the bed; seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov, and standing on the right is the \"Dae\", a young woman who cares for the patient until recovery, Khadjikhan Shalikhovna Meretukova. When a person fell sick, people would visit, play music, sing and play games in a merry atmosphere, believing it helps the sick recover quickly and shows respect and hospitality to Sozeresh, the lord of sickness and health. On the ground in front of the bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "checks": [
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 898 (this card) is larger and shows the whole print. 102 has the photographer's name, V. Kanatov, written on it. [Suggested: 898]",
+        "Copy 102: https://cdn.txyde.com/03_Root_Final/102_ADG_20th_Chapshe.png",
+        "The description is the one you approved."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 964,
+      "title": "A Circassian in front of Jerash colonnade",
+      "period": "19th",
+      "dateTaken": "1867 - 1899",
+      "location": "Diaspora",
+      "country": "Jordan",
+      "region": "Jerash",
+      "photographer": "Félix Bonfils (Maison Bonfils)",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "French",
+      "notes": "Titled Extrémité nord de la grande colonnade.--Djerach The north-end of the grand colonnade / / Bonfils. It shows the northern end of the colonnaded street in the ancient city of Jerash",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/964_JRD_19th_A+Circassian+in+front+of+Jerash+colonnade.jpeg",
+      "draft": "A photograph dating to 1867 - 1899 from Jerash, Jordan, in the Circassian diaspora, featuring a Circassian man standing at the northern end of the colonnaded street in the ancient city of Jerash. It was taken by Félix Bonfils (Maison Bonfils) and titled Extrémité nord de la grande colonnade.--Djerach (The north-end of the grand colonnade).",
+      "checks": [
+        "Question: Which copy should the MVP show? The others stay in the archive for later. 964 (this card) has the printed caption and the mount. 963 is larger, with a handwritten caption. [Suggested: 964]",
+        "Copy 963: https://cdn.txyde.com/03_Root_Final/963_JRD_19th_A+Circassian+in+front+of+Jerash+colonnade.jpg",
+        "The description is the one you approved."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 231,
+      "title": "Cherkess Squadron",
+      "period": "20th",
+      "dateTaken": "1922 -",
+      "location": "Diaspora",
+      "country": "Syria",
+      "tribe": "All",
+      "notes": "An original photograph from Damascus of the Circassian troops during the French mandate with Philibert Collet, Commander of the Circassian Cavalry.",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "Army, Circassian Cavalry"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/231_SYR_20th_Cherkess+Squadron.jpg",
+      "draft": "A photograph dating to 1922 - 1946 from Damascus, Syria, in the Circassian diaspora, showing mounted Circassian troops during the French mandate with Philibert Collet, commander of the Circassian Cavalry. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        "Question: The archive has this same picture twice. 231 is titled \"Cherkess Squadron\" and dated \"1922 -\". 1142 is titled \"Circassian Cavalry Squadron in Syria\" and dated 1922 - 1946. We keep 231, because it has your notes. Which title and date should it have? [Suggested: Circassian Cavalry Squadron in Syria, 1922 - 1946]",
+        "Question: Which rider is Philibert Collet? The draft names him without saying where he is.",
+        "The background on the Corps comes from your notes on IDs 522-526."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 1096,
+      "title": "A card of a Circassian",
+      "period": "19th",
+      "dateTaken": "1889",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "United States",
+      "artType": "Lithograph",
+      "artDate": "1889",
+      "artOwner": "The Metropolitan Museum of Art, The Jefferson R. Burdick Collection,",
+      "museum": "https://www.metmuseum.org/art/collection/search/712832",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "English",
+      "notes": "A 1889 commercial color lithograph trade card, depicting a Unfamiliar dancing costume, issued by William S. Kimball & Company as part of their \"Dancing Women\" series (N186) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: 63.350.216.186.20",
+      "context": {
+        "art": "chromolithograph",
+        "fashion": "Unfamiliar dancing costume",
+        "instrument": "Oriantal riqq",
+        "other": "Trade card, ephemera"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1096_USA_19th_A+card+of+a+Circassian.jpg",
+      "draft": "An 1889 trade card by William S. Kimball & Company, from the Dancing Women series (N186), showing a woman labelled Circassian in an unfamiliar dancing costume, holding an Oriental riqq (tambourine) above her head. It is part of the Jefferson R. Burdick Collection at the Metropolitan Museum of Art. Object Number: 63.350.216.186.19.",
+      "checks": [
+        "Question: The notes say this card promoted Sweet Caporal cigarettes, but Sweet Caporal is the brand on the Kinney Brothers cards (1092 and 1094), and the museum's title for this one names only Wm. S. Kimball & Co. Should Sweet Caporal be left out? [Suggested: Yes, leave it out]",
+        "The sheet gives this card object number …186.20. On the museum's website that is another card, \"Gypsy Dancer\"; the link in the sheet opens …186.19, \"Circassian Dancer\". The draft uses .19.",
+        "Kept instead of ID 1095, which is faded and less sharp."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 1092,
       "title": "A card of Circassian Cavalry",
       "period": "19th",
       "dateTaken": "1888",
@@ -646,20 +364,166 @@
       "museum": "https://www.metmuseum.org/art/collection/search/725526",
       "inscription": "Sidenote",
       "inscriptionLanguage": "English",
-      "notes": "A 1888 commercial color lithograph trade card, depicting a uniformed subject from 1886, issued by the Kinney Brothers Tobacco Company as part of their \"Military Series\" (N224) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: Burdick 218, N224.531",
+      "notes": "A 1888 commercial color lithograph trade card, depicting a uniformed subject from 1886, issued by the Kinney Brothers Tobacco Company as part of their \"Military Series\" (N224) to promote Sweet Caporal Cigarettes. It is a part of The Jefferson R. Burdick Collection, and it reserved in the The Metropolitan Museum of Art. Object Number: Burdick 218, N224.532",
       "context": {
         "art": "chromolithograph",
         "fashion": "Traditional male costume",
         "other": "Trade card, ephemera"
       },
-      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1091_USA_19th_A+card+of+Circassian+Cavalry.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1092_USA_19th_A+card+of+Circassian+Cavalry.jpg",
       "draft": "An 1888 trade card by the Kinney Brothers Tobacco Company for Sweet Caporal cigarettes, from the Military Series (N224), showing a Circassian cavalryman of Russia in 1886, held in the Jefferson R. Burdick Collection at the Metropolitan Museum of Art. Object Number: Burdick 218, N224.531",
       "checks": [
-        "Object number N224.531 checked on the museum's website. It belongs to this card; ID 1094, which has the same number in the sheet, should be N224.530."
+        "The sheet gives this card N224.532. The number on the museum's website for this card is N224.531, so the draft uses that.",
+        "Kept instead of ID 1091, which is smaller and cropped."
       ],
       "questions": [],
       "held": false,
-      "batch": "mvp-questions",
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 121,
+      "title": "Circassia on the map of the Blacksea basin",
+      "period": "18th",
+      "dateTaken": "1720",
+      "dateType": "Estimate",
+      "location": "Diaspora",
+      "country": "Germany",
+      "region": "Nuremberg",
+      "photographer": "Homann, Johann Baptist",
+      "inscription": "Both",
+      "inscriptionLanguage": "Latin",
+      "notes": "An 18th-century hand-colored copperplate engraved map titled Tabula geographica qua pars Rusiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, created by German cartographer Johann Baptist Homann around 1720 in Nuremberg",
+      "context": {
+        "map": "hand-colored copperplate engraved map",
+        "other": "Circassia"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/121_DEU_18th_Circassia+on+the+map+of+the+Blacksea+basin.jpg",
+      "draft": "A hand-coloured copperplate engraved map by the German cartographer Johann Baptist Homann, created in Nuremberg around 1720, titled Tabula geographica qua pars Russiae Magnae, Pontus Euxinus seu Mare Nigrum et Tartaria Minor, marking CIRCASSIA seu REGIO CIRCASSIORUM, PETIGORIA and CABARDINIA.",
+      "checks": [
+        "Kept instead of ID 1109, which is the same file.",
+        "The map prints \"RUSSIÆ\"; the notes spell it \"Rusiae\". The draft uses Russiae, as on the map."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 756,
+      "title": "Caucasian Horseman",
+      "period": "19th",
+      "dateTaken": "1814",
+      "dateType": "Accurate",
+      "location": "Homeland",
+      "artType": "Painting",
+      "creator": "Alexander Orlowski",
+      "artDate": "1814",
+      "artOwner": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+      "museum": "Daghestan Museum of Fine Arts named after P.S. Gamzatova",
+      "context": {
+        "art": "Paper pasted on cardboard, watercolour, ceruse",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/756_nAn_19th_Caucasian+Horseman.jpg",
+      "draft": "A painting by Alexander Orlowski, dating to 1814, titled Caucasian Horseman, showing a rider in a white hood and a fur cloak on a grey horse, in a mountain landscape. Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "checks": [
+        "Kept instead of ID 757, which is the same picture with a website watermark.",
+        "The sheet has no notes for this painting. If you have any background on it, please add it."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 1179,
+      "title": "The Circassian Guards",
+      "period": "19th",
+      "dateTaken": "1880",
+      "dateType": "Accurate",
+      "location": "Diaspora",
+      "country": "France",
+      "region": "Paris",
+      "artType": "Painting",
+      "creator": "Stanisław Chlebowski (1835–1884)",
+      "artDate": "1880",
+      "notes": "A 1880 artwork Painted in Paris, France (depicting a scene in Constantinople / Istanbul), by Stanisław Chlebowski. The Circassian Guards exemplifies 19th-century Orientalist art. Drawing on sketches and studies from his twelve-year tenure as court painter to Sultan Abdülaziz, Chlebowski reconstructed this sunlit stone courtyard in his Parisian studio, showcasing meticulous architectural detail.",
+      "context": {
+        "ornaments": "Oriental",
+        "place": "Constantinople",
+        "art": "Oil on canvas, visual analysis",
+        "fashion": "Traditional male costume",
+        "other": "Weapons"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1179_FRA_19th_The+Circassian+Guards.jpg",
+      "draft": "A painting by Stanisław Chlebowski (1835–1884), dating to 1880, titled The Circassian Guards, showing an armed Circassian guard holding a rifle in front of a carved stone gateway, with a second man seated in the doorway behind. Painted in Paris, France, it depicts a scene in Constantinople (Istanbul) and is an example of 19th-century Orientalist art. Chlebowski drew on sketches and studies from his twelve-year tenure as court painter to Sultan Abdülaziz to reconstruct the stone courtyard in his Parisian studio.",
+      "checks": [
+        "Kept instead of ID 1180, which is much smaller.",
+        "Signed lower right \"St. Chlebowski 1880\", which matches the date."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 1114,
+      "title": "Hadji-Khan Dzhandarov",
+      "period": "19th",
+      "dateTaken": "1871 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Hadji-Khan Dzhandarov",
+      "tribe": "Abazin",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "This historical photograph, cataloged as number 3504, was taken by the photographer Dmitry Ivanovich Ermakov between the 1870s and 1890s. The image captures Hadji-Khan Dzhandarov and a female companion, in Loovsky aul, an Abaza settlement located in the Kuban Oblast of the Russian Empire, which is known today as the village of Krasny Vostok in the Karachay-Cherkess Republic. Original prints and negatives from this ethnographic series are preserved today within the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg.",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "other": "Wooden fence,"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1114_KChR_19th_Hadji-Khan+Dzhandarov.jpg",
+      "draft": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse in front of a thatched house. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg.",
+      "checks": [
+        "This and ID 1161 are two different shots from the same moment, not copies: the horse has moved, and the children by the house in 1161 are not here. Both stay.",
+        "Caption reads \"3504 Кубанская область. Лоовскій аулъ. […] Джандарова, Хаджи-ханъ верхомъ и Ло[…]\" (3504 Kuban Oblast. Loovsky aul. […] Dzhandarova, Hadji-Khan on horseback and Lo[…]). The end, which may name the girl, is cut off."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
+      "promptVersion": "v5"
+    },
+    {
+      "id": 1161,
+      "title": "Hadji-Khan Dzhandarov",
+      "period": "19th",
+      "dateTaken": "1871 - 1890",
+      "location": "Homeland",
+      "country": "Karachay-Cherkessia",
+      "locality": "Malokarachayevsky District",
+      "sublocality": "Krasny Vostok",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "names": "Hadji-Khan Dzhandarov",
+      "tribe": "Abazin",
+      "notes": "This historical photograph, cataloged as number 3504, was taken by the photographer Dmitry Ivanovich Ermakov between the 1870s and 1890s. The image captures Hadji-Khan Dzhandarov and a female companion, in Loovsky aul, an Abaza settlement located in the Kuban Oblast of the Russian Empire, which is known today as the village of Krasny Vostok in the Karachay-Cherkess Republic. Original prints and negatives from this ethnographic series are preserved today within the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. and some sources inform that this edition was a part of J. Guthrie Watson's album. J. Guthrie Watson (c. 1850–1913) was an English traveller. A member of the Conservative Club in London, Watson appears to have been a former military officer and was, in his words, “well acquainted with the Caucasus (particularly that portion known as Circassia).” In 1889 he embarked on a journey across the Russian Empire, which included Circassia in the North Caucasus. He published the photo-album “A Journey Across Russia” upon his return to England in 1889. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London.",
+      "context": {
+        "fashion": "Traditional male and female costumes",
+        "other": "Wooden fence,"
+      },
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1161_KChR_19th_Hadji-Khan+Dzhandarov.jpg",
+      "draft": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse, with children standing by the house on the left. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. Some sources say this print was part of the album of J. Guthrie Watson (c. 1850–1913), an English traveller and member of the Conservative Club in London, who appears to have been a former military officer. In 1889 he journeyed across the Russian Empire, including Circassia in the North Caucasus, and on his return to England published the photo-album A Journey Across Russia. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London.",
+      "checks": [
+        "This and ID 1114 are two different shots from the same moment, not copies. Both stay.",
+        "Both photos have catalogue number 3504 in the notes, but only 1114 shows it on the print."
+      ],
+      "questions": [],
+      "held": false,
+      "batch": "mvp-copies",
       "promptVersion": "v5"
     }
   ]

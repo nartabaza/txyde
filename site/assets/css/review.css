@@ -237,6 +237,27 @@ kbd {
 }
 
 /* Questions the draft depends on (batches such as mvp-questions) */
+.review-card__copies {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 8px 0 14px;
+}
+.review-card__copies[hidden] {
+  display: none;
+}
+.review-card__copies a {
+  color: #8d949d;
+  font: 12px / 1.4 var(--font-sans);
+}
+.review-card__copies img {
+  display: block;
+  height: 150px;
+  max-width: 100%;
+  margin-bottom: 4px;
+  border-radius: var(--radius-sm);
+  object-fit: contain;
+}
 .review-card__questions ol {
   display: grid;
   gap: 18px;
