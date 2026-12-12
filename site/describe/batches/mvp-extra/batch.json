@@ -1,0 +1,187 @@
+{
+  "batch": "mvp-extra",
+  "sheet": "PhotoArchive_Master_Sheet_live.xlsx",
+  "items": [
+    {
+      "id": 628,
+      "title": "Circassian girl",
+      "period": "20th",
+      "dateTaken": "1925",
+      "photographer": "Е.М. Шиллинг - Yevgeniy Shilling",
+      "context": {
+        "ornaments": "Female costume sleeve",
+        "fashion": "Traditional female costume",
+        "other": "full length side"
+      },
+      "image": "images/628.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/628_nAn_20th_Circassian+girl.jpg"
+    },
+    {
+      "id": 347,
+      "title": "A kabardian female",
+      "period": "20th",
+      "country": "Russia",
+      "photographer": "Scherer and Nabgolz (Шерер, Набгольц и Ко)",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Script",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "ornaments": "Traditional female costume",
+        "fashion": "Traditional female costume",
+        "other": "Post card"
+      },
+      "image": "images/347.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/347_RUS_20th_A+kabardian+female.jpg"
+    },
+    {
+      "id": 747,
+      "title": "Military costumes and weapons",
+      "period": "19th",
+      "dateTaken": "1818",
+      "artType": "Lithograph",
+      "creator": "Painting by Pelagio Palagi, Engraving by Angelo Biasioli.",
+      "artDate": "1818",
+      "book": "Costume Antico e Moderno / Ancient and Modern Costumes,",
+      "notes": "This original antique print shows Circassian (North Caucasus) military costumes and weapons from the late middle ages. Based on drawings by E. Korneev. From the book (Ancient and Modern Costumes or the History of States, Militias, Religions, Arts, Sciences, and Customs of All Ancient and Modern Peoples, with Ancient Monuments and Illustrations. Asia), Volume 4, Published by Dr. Giulio Ferrario, Milan, 1818.",
+      "context": {
+        "art": "Published by Dr. Ferrario Guilio, Milan, 1818. Line etching and aquatint tone etching with delicate hand colouring and gold-heightening on vellin paper.",
+        "fashion": "military costumes from the late middle ages.",
+        "other": "Military, Weapons,"
+      },
+      "image": "images/747.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/747_nAn_19th_Military+costumes+and+weapons.jpg"
+    },
+    {
+      "id": 835,
+      "title": "Ali Asker",
+      "period": "19th",
+      "country": "Russia",
+      "photographer": "Dmitry Ivanovich Yermakov",
+      "names": "Ali-Asker",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "profile view"
+      },
+      "image": "images/835.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/835_RUS_19th_Ali+Asker.jpg"
+    },
+    {
+      "id": 1202,
+      "title": "Abkhazian noblewoman",
+      "period": "19th",
+      "photographer": "Dmitry Ivanovich Yermakov (Ermakov)",
+      "tribe": "Abkhaz",
+      "notes": "This late 19th-century portrait by Dmitri Yermakov (catalog No. 6993) depicts an Abkhazian noblewoman in traditional aristocratic dress, preserved in the National Parliamentary Library of Georgia. While the exact date and location are officially unknown, it was likely taken either in Yermakov’s Tiflis (Tbilisi) portrait studio or during one of his ethnographic expeditions across Abkhazia.",
+      "context": {
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/1202.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1202_Non_19th_Abkhazian+noblewoman.jpg"
+    },
+    {
+      "id": 988,
+      "title": "A kabardian female",
+      "period": "19th",
+      "dateTaken": "1880",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "late 19th-century ethnographic studio portraiture",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/988.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/988_nAn_19th_A+kabardian+female.jpg"
+    },
+    {
+      "id": 990,
+      "title": "A kabardian female",
+      "period": "19th",
+      "dateTaken": "1880",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "late 19th-century ethnographic studio portraiture",
+      "context": {
+        "fashion": "Traditional female costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/990.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/990_nAn_19th_A+kabardian+femalejpg"
+    },
+    {
+      "id": 991,
+      "title": "Kabardian senior",
+      "period": "19th",
+      "dateTaken": "1880",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "late 19th-century ethnographic studio portraiture",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/991.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/991_nAn_19th_Kabardian+senior.jpg"
+    },
+    {
+      "id": 992,
+      "title": "Kabardian man",
+      "period": "19th",
+      "dateTaken": "1880",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "late 19th-century ethnographic studio portraiture",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/992.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/992_nAn_19th_Kabardian+man.jpg"
+    },
+    {
+      "id": 993,
+      "title": "Kabardian man",
+      "period": "19th",
+      "dateTaken": "1880",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "notes": "late 19th-century ethnographic studio portraiture",
+      "context": {
+        "fashion": "Traditional male costume",
+        "other": "ethnographic studio portraiture"
+      },
+      "image": "images/993.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/993_nAn_19th_Kabardian+man.jpg"
+    },
+    {
+      "id": 1028,
+      "title": "Kabardian horse",
+      "period": "20th",
+      "dateTaken": "1937 - 1939",
+      "dateType": "Estimate",
+      "notes": "The racehorse Gastroler ( foaled in 1935, by Istorik out of Geparda) is registered as an elite representative of the Kabardian breed (Кабардинская порода). He was bred at the Malka Stud Farm (Malocherkesky No. 34), located in Kabardino-Balkaria. Gastroler belonged to the foundational Istorik line, which remains one of the active and most important sire lines in the history of the Kabardian breed.",
+      "context": {
+        "horses": "Gastroler"
+      },
+      "image": "images/1028.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1028_nAn_20th_Kabardian+horse.jpg"
+    },
+    {
+      "id": 1032,
+      "title": "Types and Views of the Caucasus and Asia Minor",
+      "period": "19th",
+      "dateTaken": "1876",
+      "originalNames": "Типы и виды Кавказа и Малой Азии",
+      "tribe": "Kabardian/Kabartai/Kabardey",
+      "artType": "Lithograph",
+      "creator": "Mikhail Mikeshin",
+      "artDate": "1876",
+      "inscription": "Sidenote",
+      "inscriptionLanguage": "Russian",
+      "notes": "From the travel album of M. O. Mikeshin, and photo-electro-relief print by A. I. Kovalev. Detailed sketches of different ethnic groups from the Caucasus region and Asia Minor, labeled at the bottom (including a Kurdish Yazidis, a Kabardian, a Chechen, and a Muslim Kurd )",
+      "context": {
+        "fashion": "Traditional male costume"
+      },
+      "image": "images/1032.jpg",
+      "imageUrl": "https://cdn.txyde.com/03_Root_Final/1032_nAn_19th_Types+and+Views+of+the+Caucasus+and+Asia+Minor.jpg"
+    }
+  ]
+}

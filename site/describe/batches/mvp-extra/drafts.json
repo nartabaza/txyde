@@ -1,0 +1,332 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 628,
+      "description": "A 1925 photograph from Kabarda (Kabardino-Balkaria), featuring a Circassian girl in profile, wearing an old-style Circassian dress with long attached sleeves. It was taken during the expedition of Yevgeniy Shilling.",
+      "checks": [
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet has no location for this photo. Its source page on adygi.ru says \"Kabarda, 1925\", from Shilling's expedition. Should the location be Homeland, Kabardino-Balkaria?",
+          "suggestion": "Yes"
+        },
+        {
+          "type": "other",
+          "blocking": true,
+          "ask": true,
+          "text": "The \"100% Circassian\" box is empty. Should it be ticked?",
+          "suggestion": "Yes"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "These are photos we could add to the MVP in place of the duplicates. If one should not be on the MVP, reject it and say why."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The dress and the expedition come from the source page linked in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 347,
+      "description": "An early 20th-century postcard by Scherer, Nabholz & Co. from the series Types of the Caucasus, showing a Kabardian woman in Circassian traditional female costume with long embroidered sleeves.",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? 347 (this card) is larger, in colour and shows the whole postcard. 346 is small and black and white.",
+          "suggestion": "347"
+        },
+        {
+          "type": "other",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet says 346 is from the National Museum of the Republic of Adygea, but gives no museum for 347. Does the museum have 347 too? This would raise its credibility score."
+        },
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The location is empty. Should it be Homeland, like the other Scherer cards of Kabardians?",
+          "suggestion": "Yes"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 346: https://cdn.txyde.com/03_Root_Final/346_RUS_20th_A+kabardian+female.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "These are photos we could add to the MVP in place of the duplicates. If one should not be on the MVP, reject it and say why."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The card reads \"Типы Кавказа\" (Types of the Caucasus) and \"Кабардинка\" (Kabardian woman)."
+        }
+      ]
+    },
+    {
+      "id": 747,
+      "description": "An 1818 hand-coloured print showing Circassian military costumes and weapons from the late Middle Ages, engraved by Angelo Biasioli after a painting by Pelagio Palagi, and based on drawings by E. Korneev. It was published in Milan by Giulio Ferrario.",
+      "checks": [
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The location is empty. The sheet lists other prints by the place they were published. Should this one be Diaspora, Italy, Milan?",
+          "suggestion": "Yes"
+        },
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet says 1818, but the seller's page for this print says 1827. Which year is right?",
+          "suggestion": "1818"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "These are photos we could add to the MVP in place of the duplicates. If one should not be on the MVP, reject it and say why."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Chosen over IDs 748 and 749, which score lower."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The seller's page says the artist is anonymous. The draft keeps Palagi and Korneev, as in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 835,
+      "description": "A 19th-century portrait by Dmitry Ivanovich Yermakov, featuring Ali-Asker, a young Kabardian, in profile, wearing the Circassian traditional male costume. The photograph, catalogued as number 13145, is kept at the National Parliamentary Library of Georgia.",
+      "checks": [
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The location is empty, and the library does not say where the photo was taken. Should it be Homeland, like Yermakov's other photos of Kabardians?",
+          "suggestion": "Yes"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "These are photos we could add to the MVP in place of the duplicates. If one should not be on the MVP, reject it and say why."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"13145. Али-аскеръ (кабардинецъ). 1222.\" (13145. Ali-Asker, Kabardian. 1222)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The sheet has no notes for this photo. The number and the library come from its library record."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Chosen over ID 834, which has no library stamp but is half the size."
+        }
+      ]
+    },
+    {
+      "id": 1202,
+      "description": "A late 19th-century portrait of an Abkhazian noblewoman in traditional aristocratic dress, seated beside a table. The photograph is number 6993 in Yermakov's catalogue and is kept at the National Parliamentary Library of Georgia.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "Who took this photo? The library has two records for number 6993: one names Dmitry Yermakov, the other Alexander Roinashvili (Roinov). The draft names neither as the photographer."
+        },
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The location is empty. The library says the place is unknown, but one of its records has Abkhazia as a subject. Should it be Homeland?",
+          "suggestion": "Yes"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "These are photos we could add to the MVP in place of the duplicates. If one should not be on the MVP, reject it and say why."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Library records: dspace.nplg.gov.ge/handle/1234/134355 (Yermakov) and dspace.nplg.gov.ge/handle/1234/6617 (Roinashvili)."
+        }
+      ]
+    },
+    {
+      "id": 988,
+      "description": "A portrait photograph from the early 1880s, featuring a young Kabardian girl in Circassian traditional female costume, with a tall hat under a white veil.",
+      "checks": [
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The location is empty for this photo and for 989 to 993. Their source page on adygi.ru only says \"Kabardians. Early 1880s\". Should all of them be Homeland?",
+          "suggestion": "Yes, all of them"
+        },
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet gives the year 1880. Should it be \"early 1880s\" for all of them, as on the source page?",
+          "suggestion": "Yes, all of them"
+        },
+        {
+          "type": "other",
+          "blocking": true,
+          "ask": true,
+          "text": "The \"100% Circassian\" box is empty for all of them. Should it be ticked?",
+          "suggestion": "Yes, all of them"
+        },
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? 988 (this card) is larger. 989 is smaller, in sepia.",
+          "suggestion": "988"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 989: https://cdn.txyde.com/03_Root_Final/989_nAn_19th_A+kabardian+female.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "These are photos we could add to the MVP in place of the duplicates. If one should not be on the MVP, reject it and say why."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The photographer, and the album or museum these portraits come from, are unknown. If you know them, please add them."
+        }
+      ]
+    },
+    {
+      "id": 990,
+      "description": "A portrait photograph from the early 1880s, featuring a young Kabardian woman in a tall hat and a white shawl.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answers on ID 988 about the location, the date and the Circassian box cover this photo too."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This scan is small. If you know of a larger one, please add the link."
+        }
+      ]
+    },
+    {
+      "id": 991,
+      "description": "A portrait photograph from the early 1880s, featuring an elderly Kabardian man in Circassian traditional male costume, seated with a sword.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answers on ID 988 about the location, the date and the Circassian box cover this photo too."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This scan is small. If you know of a larger one, please add the link."
+        }
+      ]
+    },
+    {
+      "id": 992,
+      "description": "A portrait photograph from the early 1880s, featuring a Kabardian man in Circassian traditional male costume, seated beside a table with his hand on his dagger.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answers on ID 988 about the location, the date and the Circassian box cover this photo too."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This scan is small. If you know of a larger one, please add the link."
+        }
+      ]
+    },
+    {
+      "id": 993,
+      "description": "A portrait photograph from the early 1880s, featuring a young Kabardian man in Circassian traditional male costume, seated with a sword and a dagger.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answers on ID 988 about the location, the date and the Circassian box cover this photo too."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This scan is small. If you know of a larger one, please add the link."
+        }
+      ]
+    },
+    {
+      "id": 1028,
+      "description": "A photograph dating approximately to 1937 - 1939, showing the Kabardian racehorse Gastroler with a handler. Foaled in 1935, by Istorik out of Geparda, he is registered as an elite representative of the Kabardian breed and was bred at the Malka Stud Farm (Malocherkesky No. 34) in Kabardino-Balkaria. Gastroler belonged to the foundational Istorik line, one of the most important sire lines in the history of the breed.",
+      "checks": [
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "Where was this photo taken? The location is empty, and the source only says \"1930s\" and names a Moscow collection (МАММ / МДФ). The draft leaves the place out."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "These are photos we could add to the MVP in place of the duplicates. If one should not be on the MVP, reject it and say why."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 1026 is another photo of the same horse, taken in Moscow in 1939."
+        }
+      ]
+    },
+    {
+      "id": 1032,
+      "description": "A page from an 1876 publication showing sketches from the travel album of Mikhail Mikeshin, titled Types and Views of the Caucasus and Asia Minor, of Kurdish Yazidis, a Kabardian (third from left), a Chechen and a Muslim Kurd.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": true,
+          "ask": true,
+          "text": "Only one of the five men is Circassian. Is this a good picture for the MVP?"
+        },
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The location is empty. What should it be?",
+          "suggestion": "Homeland"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The description is the one you approved, with your correction added: the Kabardian is third from left."
+        }
+      ]
+    }
+  ]
+}
