@@ -36,6 +36,12 @@ Claude Code session on the subscription.
    `python scripts/push_drafts.py issues round-1` writes every question to `issues/`, for the
    researcher to answer in bulk (column `waiting`: the photo is held back until answered).
    `ready NAME ROUND...` gathers the ready drafts of several rounds into one review batch.
+   **Questions on the cards:** to ask on the review page instead, give a check `"ask": true` in
+   `drafts.json`, and a `"suggestion"` when the evidence points to an answer. The card shows the
+   question with an answer box, and cannot be approved until it is filled. Write the draft as if the
+   suggestion is right, so accepting it needs no edit. `pull` brings the answers back in the `comment`
+   column, numbered like the questions. Batch `mvp-questions` works this way. Try a batch on
+   `/review/?demo` first (`push_drafts.py sample NAME`).
 4. **Review:** the researcher opens `/review/` on the preview site and works through the batch.
 5. **Learn:** `python scripts/push_drafts.py pull round-1`, then ask Claude to compare the drafts
    with the researcher's versions and update `style-guide.md`, `prompt.md` and `examples.json`

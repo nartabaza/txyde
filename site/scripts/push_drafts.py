@@ -17,6 +17,10 @@ ready drafts go to the Review tab, and their cards show the notes alone, so the 
 approve quickly. Every question goes to the issues file instead, grouped by type, to be answered
 in bulk; photos held back for an answer are drafted again afterwards.
 
+A few questions can go on the cards instead: give the check "ask": true, and "suggestion" when the
+evidence points to an answer. The card shows the question with an answer box, and the draft cannot be
+approved until it is filled. The answers come back in the comment column, numbered like the questions.
+
 The Apps Script address is "review.endpoint" in src/site.json. The review key is read from the
 REVIEW_KEY environment variable (keep it in the DevSecrets vault, never in a file in the repo).
 Drafts already in the Review tab for that batch are skipped, so pushing twice is safe.
@@ -44,12 +48,29 @@ def check_text(check):
     return check if isinstance(check, str) else check["text"]
 
 
+def is_asked(check):
+    """A question put to the researcher on the card itself ("ask": true), with its own answer box."""
+    return not isinstance(check, str) and bool(check.get("ask"))
+
+
+def card_text(check):
+    """A check as it travels to the card: one line per check in the Review tab. review.js reads the
+    "Question:" and "[Suggested: ...]" marks back."""
+    if not is_asked(check):
+        return check_text(check)
+    suggestion = check.get("suggestion")
+    return f"Question: {check['text']}" + (f" [Suggested: {suggestion}]" if suggestion else "")
+
+
 def is_blocking(check):
     return not isinstance(check, str) and bool(check.get("blocking"))
 
 
 def is_question(check):
-    """A check that asks the researcher something, rather than noting what the draft did."""
+    """A check that asks the researcher something, rather than noting what the draft did. One asked on
+    the card does not count: it goes to the Review tab, not to the issues file, and holds nothing back."""
+    if is_asked(check):
+        return False
     if is_blocking(check):
         return True
     text = check_text(check).rstrip()
@@ -58,6 +79,8 @@ def is_question(check):
 
 def holds(check):
     """A question that keeps the draft off the review page until it is answered."""
+    if is_asked(check):
+        return False
     if is_blocking(check):
         return True
     return is_question(check) and (isinstance(check, str) or check.get("type") != "missing-info")
@@ -100,7 +123,7 @@ def merged(name):
         checks = draft.get("checks", [])
         items.append({**{k: v for k, v in item.items() if k != "image"},
                       "draft": draft["description"],
-                      "checks": [check_text(c) for c in checks if not is_question(c)],
+                      "checks": [card_text(c) for c in checks if not is_question(c)],
                       "questions": [c if isinstance(c, dict) else {"type": "other", "text": c}
                                     for c in checks if is_question(c)],
                       "held": any(holds(c) for c in checks)})

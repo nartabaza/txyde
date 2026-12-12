@@ -57,6 +57,12 @@ scripts: review, review-nav
       <dl class="viewer__meta review-card__meta"></dl>
       <ul class="viewer__tags review-card__tags" aria-label="Keywords"></ul>
 
+      <div class="review-card__questions" hidden>
+        <div class="review-card__label"></div>
+        <ol></ol>
+        <p class="review-card__hint">If an answer changes the description, please correct the description below too.</p>
+      </div>
+
       <label class="review-card__label">Description <span class="review-card__changed" hidden>edited</span></label>
       <textarea class="review-card__text" rows="5" spellcheck="true"></textarea>
       <div class="review-card__count"></div>
@@ -77,9 +83,9 @@ scripts: review, review-nav
       </details>
 
       <div class="review-card__actions">
-        <button class="filter-button filter-button--primary review-card__approve" type="button">Approve</button>
-        <button class="filter-button filter-button--tag review-card__reject" type="button">Reject draft</button>
-        <button class="filter-button filter-button--tag review-card__reset" type="button">Back to draft</button>
+        <button class="filter-button filter-button--primary review-card__approve" type="button" title="Save the description as it is in the box, with your corrections if you made any, and go to the next photo (A)">Approve</button>
+        <button class="filter-button filter-button--tag review-card__reject" type="button" title="Mark this draft as not usable, and go to the next photo (R)">Reject draft</button>
+        <button class="filter-button filter-button--tag review-card__reset" type="button" title="Undo your decision: restore the original draft, clear your edits and notes, and mark the photo as not reviewed yet">Back to draft</button>
         <span class="review-card__save" aria-live="polite"></span>
       </div>
     </div>

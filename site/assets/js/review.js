@@ -8,16 +8,21 @@
 
    data-show-batches (review.batches in src/site.json) limits the page to batches whose names start
    with one of these comma-separated prefixes, e.g. "mvp-". Older batches stay in the sheet, hidden.
-   Add ?all to the address to see every batch.
+   Add ?all to the address to see every batch, or ?demo to try the page on the sample batch.
+
+   A check that starts "Question:" is asked on the card, with its own answer box and, when there is one,
+   a suggested answer to accept. The draft can only be approved once every question has an answer. The
+   answers are saved in the comment column, one numbered line per question.
    ========================================================================== */
 (() => {
   const root = document.querySelector('.review');
   if (!root) return;
 
-  const endpoint = root.dataset.endpoint || '';
+  const params = new URLSearchParams(location.search);
+  const endpoint = params.has('demo') ? '' : root.dataset.endpoint || '';
   const base = root.dataset.base || '';
   const demo = !endpoint;
-  const prefixes = new URLSearchParams(location.search).has('all') ? []
+  const prefixes = params.has('all') ? []
     : (root.dataset.showBatches || '').split(',').map((p) => p.trim()).filter(Boolean);
   const shown = (item) => !prefixes.length || prefixes.some((p) => String(item.batch).startsWith(p));
   const byName = (a, b) => a.localeCompare(b, undefined, { numeric: true });
@@ -60,10 +65,63 @@
   };
   const itemKey = (item) => `${item.batch}|${item.id}`;
   const unsaved = () => store.get(UNSAVED_STORE, {});
-  function keepUnsaved(item, text) {
+  function keepUnsaved(key, text) {
     const all = unsaved();
-    if (text == null) delete all[itemKey(item)]; else all[itemKey(item)] = text;
+    if (text == null) delete all[key]; else all[key] = text;
     store.set(UNSAVED_STORE, all);
+  }
+
+  // ---- Questions on the card --------------------------------------------------
+
+  const QUESTION = /^Question: (.*?)(?: \[Suggested: (.*)\])?$/;
+  const questionsOf = (item) => item.checks.map((c) => c.match(QUESTION)).filter(Boolean)
+    .map(([, text, suggestion]) => ({ text, suggestion }));
+  // "1. 1939\n2. Anzor on the left" -> ['1939', 'Anzor on the left']
+  function readAnswers(comment) {
+    const answers = [];
+    for (const line of String(comment || '').split('\n')) {
+      const m = line.match(/^(\d+)\. (.*)$/);
+      if (m) answers[m[1] - 1] = m[2];
+    }
+    return answers;
+  }
+  const answerBoxes = (el) => [...el.querySelectorAll('.review-card__answer')];
+  const writeAnswers = (el) => answerBoxes(el).map((box, i) => [i + 1, box.value.trim().replace(/\s+/g, ' ')])
+    .filter(([, answer]) => answer).map(([n, answer]) => `${n}. ${answer}`).join('\n');
+  const answersKey = (item) => `${itemKey(item)}|answers`;
+
+  function renderQuestions(el, item) {
+    const questions = questionsOf(item);
+    const box = $('.review-card__questions', el);
+    box.hidden = !questions.length;
+    if (!questions.length) return;
+    $('.review-card__label', box).textContent = questions.length > 1 ? 'Questions for you' : 'Question for you';
+    const answers = readAnswers(unsaved()[answersKey(item)] ?? item.comment);
+    $('ol', box).replaceChildren(...questions.map(({ text, suggestion }, i) => {
+      const li = document.createElement('li');
+      const label = document.createElement('label');
+      label.htmlFor = `answer-${item.batch}-${item.id}-${i}`;
+      label.append(...isolateRtl(text));
+      const answer = document.createElement('textarea');
+      answer.id = label.htmlFor;
+      answer.className = 'review-card__answer';
+      answer.rows = 1;
+      answer.placeholder = 'Your answer, or "don\'t know"';
+      answer.value = answers[i] || '';
+      const keep = () => keepUnsaved(answersKey(item), writeAnswers(el));
+      answer.addEventListener('input', keep);
+      li.append(label);
+      if (suggestion) {
+        const row = document.createElement('p');
+        row.className = 'review-card__suggestion';
+        const use = pill('tag', 'Use this answer', false, () => { answer.value = suggestion; keep(); });
+        use.setAttribute('aria-label', `Use this answer: ${suggestion}`);
+        row.append('Suggested: ', Object.assign(document.createElement('strong'), { textContent: suggestion }), use);
+        li.append(row);
+      }
+      li.append(answer);
+      return li;
+    }));
   }
 
   // ---- Loading -----------------------------------------------------------------
@@ -224,11 +282,14 @@
 
     const pending = unsaved()[itemKey(item)];
     text.value = pending ?? (item.status && item.status !== 'rejected' ? item.final : item.draft);
-    text.addEventListener('input', () => { keepUnsaved(item, text.value); update(el); });
+    text.addEventListener('input', () => { keepUnsaved(itemKey(item), text.value); update(el); });
 
+    renderQuestions(el, item);
+    const asks = !$('.review-card__questions', el).hidden;
+    const notes = item.checks.filter((c) => !QUESTION.test(c));
     const checks = $('.review-card__checks', el);
-    checks.hidden = !item.checks.length;
-    $('ul', checks).replaceChildren(...item.checks.map((c) => {
+    checks.hidden = !notes.length;
+    $('ul', checks).replaceChildren(...notes.map((c) => {
       const li = document.createElement('li');
       li.append(...isolateRtl(c));
       return li;
@@ -241,8 +302,8 @@
       b.addEventListener('click', () => b.setAttribute('aria-pressed', String(b.classList.contains('is-active'))));
       return b;
     }));
-    $('.review-card__comment', el).value = item.comment || '';
-    if (item.reasons.length || item.comment) $('.review-card__more', el).open = true;
+    $('.review-card__comment', el).value = asks ? '' : item.comment || '';
+    if (item.reasons.length || (item.comment && !asks)) $('.review-card__more', el).open = true;
 
     $('.review-card__approve', el).addEventListener('click', () => decide(el, 'approve'));
     $('.review-card__reject', el).addEventListener('click', () => decide(el, 'reject'));
@@ -292,12 +353,18 @@
       $('.review-card__save', el).textContent = 'The description is empty. Write one, or reject the draft.';
       return;
     }
+    const unanswered = answerBoxes(el).find((box) => !box.value.trim());
+    if (action === 'approve' && unanswered) {
+      $('.review-card__save', el).textContent = 'Please answer the question first. "Don\'t know" is fine.';
+      unanswered.focus();
+      return;
+    }
     const status = action === 'reset' ? '' : action === 'reject' ? 'rejected' : text === item.draft.trim() ? 'approved' : 'edited';
     const change = {
       status,
       final: status === 'rejected' || !status ? '' : text,
       reasons: status ? [...el.querySelectorAll('.review-card__reasons .is-active')].map((b) => b.textContent) : [],
-      comment: status ? $('.review-card__comment', el).value.trim() : '',
+      comment: !status ? '' : answerBoxes(el).length ? writeAnswers(el) : $('.review-card__comment', el).value.trim(),
       corrections: status ? $('.review-card__corrections', el).value.trim() : '',
     };
     const note = $('.review-card__save', el);
@@ -309,11 +376,13 @@
       return;
     }
     Object.assign(item, change);
-    keepUnsaved(item, null);
+    keepUnsaved(itemKey(item), null);
+    keepUnsaved(answersKey(item), null);
     if (!status) {
       el.querySelectorAll('.review-card__reasons .is-active').forEach((b) => b.click());
       $('.review-card__comment', el).value = '';
       $('.review-card__corrections', el).value = '';
+      answerBoxes(el).forEach((box) => { box.value = ''; });
     }
     note.textContent = status ? 'Saved' : 'Back to the draft';
     update(el);

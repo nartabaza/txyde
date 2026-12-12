@@ -1,0 +1,431 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 210,
+      "description": "A 1939 photograph from Quneitra, Syria, in the Circassian diaspora, featuring the teachers Ismael Anzor (seated, left) and Akef Sharif Khonagua (seated, right) with students of the Adyghe School at a graduation. The school was established in 1932 and continued operating until 1942. It was the first Circassian elementary school in the diaspora where the official curriculum, approved by the Syrian Ministry of Education, was taught in the Circassian language, while French was the supplementary language.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The year in the handwritten caption can be read as 1929 or 1939. The sheet says 1939, and the school opened in 1932. Which year is right?",
+          "suggestion": "1939"
+        },
+        {
+          "type": "who-is-who",
+          "blocking": true,
+          "ask": true,
+          "text": "Who is who among the two seated teachers? The names field gives Ismael Anzor first, and the Arabic caption gives Akef Sharif Khonagua first.",
+          "suggestion": "Ismael Anzor on the left, Akef Sharif Khonagua on the right"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"المدرسة الأديغية بمناسبة تخرج بعض الطلاب\" (the Adyghe School, on the graduation of some students)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption spells the name \"خوناكو\" (Khonako). Draft keeps Khonagua, as you decided in the data checks."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "School background follows your edit on IDs 369 and 374."
+        }
+      ]
+    },
+    {
+      "id": 212,
+      "description": "A 1935 photograph from Quneitra, Syria, in the Circassian diaspora, showing the fourth class of the Adyghe School with their teacher Charlotte, standing at the back by the window. The school was established in 1932 and continued operating until 1942. It was the first Circassian elementary school in the diaspora where the official curriculum, approved by the Syrian Ministry of Education, was taught in the Circassian language, while French was the supplementary language.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The year in the handwritten caption can be read as 1925 or 1935. The sheet says 1935, and the school opened in 1932. Which year is right?",
+          "suggestion": "1935"
+        },
+        {
+          "type": "spelling",
+          "blocking": true,
+          "ask": true,
+          "text": "The caption names the teacher \"شارلوت\", and the sheet has \"Sharlot\". Should it be Charlotte, and is she the woman standing at the back by the window?",
+          "suggestion": "Charlotte, and yes, she is the woman by the window"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"الصف الرابع - المدرسة الأديغية مع المعلمة شارلوت\" (fourth class, the Adyghe School, with the teacher Charlotte)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "School background follows your edit on IDs 369 and 374."
+        }
+      ]
+    },
+    {
+      "id": 1170,
+      "description": "A 20th-century photograph from Quneitra, Syria, in the Circassian diaspora, showing students of the Adyghe School performing physical exercises outdoors in a stone-walled field. The school was established in 1932 under the leadership of Amin Samgugh. As the first Circassian school in the Golan Heights, it taught primary education, sports and traditional heritage while preserving the native Adyghebze language.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The notes here say the school was established in 1934, but the approved descriptions of the other school photos say 1932. Which year is right?",
+          "suggestion": "1932"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The notes spell the name Amin Samkough. Draft uses Samgugh, as in the approved ID 369."
+        }
+      ]
+    },
+    {
+      "id": 409,
+      "description": "A photograph from Shendzhy, Adygea, featuring the brothers Medjid (left) and Guecheshau (right) Kyrymetovitch Bekukh as young boys in Circassian traditional male costume. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The printed caption says 1835, which is too early for a photograph. Which year or period is right? The draft leaves the date out."
+        },
+        {
+          "type": "who-is-who",
+          "blocking": true,
+          "ask": true,
+          "text": "Which boy is which? The caption and the names field both give Medjid first.",
+          "suggestion": "Medjid on the left, Guecheshau on the right"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Меджид Кырыметович Бекух и Гучешао Бекух, а. Шенджий, 1835 г.\" (Medzhid Kyrymetovich Bekukh and Gucheshao Bekukh, aul Shendzhy, 1835)."
+        }
+      ]
+    },
+    {
+      "id": 846,
+      "description": "A painting by Ivan Maksimov, Dmitry Lvov and Kremlin Armoury gold-painters, dating to 1672, showing the coat of arms of the Kabardian lands: two crossed arrows, three stars and a shield with a crescent. It was created by court artists of the Posolsky Prikaz (Russian Foreign Ministry) for the Tsar's Book of Titles (Tsarsky Titulyarnik), produced in Moscow in 1672, and is kept at the Russian State Archive of Ancient Acts (RGADA).",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "Date taken says 1872, but the art date, the notes and the period (17th) all say 1672. Is 1872 a typing mistake?",
+          "suggestion": "Yes, it should be 1672"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Inscription reads \"Кабардинскiе земли\" (Kabardian lands)."
+        }
+      ]
+    },
+    {
+      "id": 874,
+      "description": "A sheet of sketches by E. Lanceray, dating to 1918, showing members of the Government of the Mountainous Republic at the opening of the Council of the Republic of the Union of Mountain Peoples, among them Najmuddin Gotsinsky, Mufti of the North Caucasus, and Prince Rashid-Khan Kaplanov, Minister of Internal Affairs. The people named also include Pshemakho Tamashevich Kotsev. The sketches are kept at the Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The artist signed and dated the sheet 20-25 May 1918, but the sheet says 1919. Which year is right?",
+          "suggestion": "1918"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Signature reads \"Наброски Е. Лансерэ 20-25.5.1918\" (Sketches by E. Lanceray, 20-25 May 1918)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Writing at the top right reads \"Къ открытію Совѣта Республики Союза Горскихъ Народовъ\" (For the opening of the Council of the Republic of the Union of Mountain Peoples)."
+        }
+      ]
+    },
+    {
+      "id": 1177,
+      "description": "An 1862 chromolithograph after a drawing by Franz Teichel, showing two men from the North Caucasus, an Ossetian (left) and a Kabardian (Circassian) (right), both armed with daggers and swords. Drawn from life by the German painter Franz Teichel (b. 1816) in the 1850s while he worked in the Russian Empire, the artwork was transferred onto lithographic stones by the French artist Jules Laurens and printed as a multi-colour chromolithograph by the Parisian firm Imprimerie Lemercier. It was released in 1862 in St. Petersburg as part of Gustave Theodor Pauly's ethnographic album, published to mark the millennium of the Russian state.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The dates in the sheet say 1950 - 1961, but the period is 19th and the notes say it was drawn in the 1850s and published in 1862. Should they be 1850 - 1861?",
+          "suggestion": "Yes, 1850 - 1861"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The caption reads \"ОССЕТИНЪ. КАБАРДИНЕЦЪ.\" (Ossetian. Kabardian)."
+        }
+      ]
+    },
+    {
+      "id": 1017,
+      "description": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev, with an accordion (pshine) player among the men.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The four Nalmes photos 1015 to 1018 are dated 1935 - 1936, 1936 - 1936, 1937 - 1936 and 1938 - 1936. The first year goes up by one each time, which looks like a copying slip in the sheet. What is the right date for the four?",
+          "suggestion": "1935 - 1936 for all four"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Draft says \"1930s\", which fits any of these dates."
+        }
+      ]
+    },
+    {
+      "id": 1018,
+      "description": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answer on the date at ID 1017 covers this photo too. Draft says \"1930s\"."
+        }
+      ]
+    },
+    {
+      "id": 1069,
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in Circassian traditional costume, standing in a field. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The notes of photos 1065 to 1072 say they were taken in 1910. In the sheet, 1065 to 1068 are dated 1910 - 1913, but then the first year goes up by one each time (1911, 1912, 1913, 1914), which looks like a copying slip. Should 1069 to 1072 also be 1910 - 1913 in the sheet, with 1910 in the descriptions?",
+          "suggestion": "Yes, for all four"
+        }
+      ]
+    },
+    {
+      "id": 1070,
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in profile, wearing a traditional embroidered hat. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Year follows your answer on ID 1069: 1910, as in the notes and in the approved IDs 1065-1068."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The hat looks the same as in ID 1065, so she may be the same girl."
+        }
+      ]
+    },
+    {
+      "id": 1071,
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman seated between two men under a tree, in Circassian traditional costumes. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Year follows your answer on ID 1069: 1910, as in the notes and in the approved IDs 1065-1068."
+        }
+      ]
+    },
+    {
+      "id": 1072,
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman in a black lace headscarf. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Year follows your answer on ID 1069: 1910, as in the notes and in the approved IDs 1065-1068."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The notes mention mirror text at the top, but it is too faint to read here, so the draft leaves it out."
+        }
+      ]
+    },
+    {
+      "id": 527,
+      "description": "A 1945 photograph from Syria, in the Circassian diaspora, featuring three members of the Circassian Cavalry Corps of the Free French Army, all from the Golan Heights: (left to right) Aref Samiz, Shafeeq Qanschawa and Nordeen Kaghdou. Courtesy of Darial Nordeen Kaghdou. The Corps was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The printed caption says 1945, but the sheet says 1941. Which year is right?",
+          "suggestion": "1945"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption lists the names from right to left; the draft gives them left to right."
+        }
+      ]
+    },
+    {
+      "id": 528,
+      "description": "A photograph from the second Circassian charity evening, held in Ekaterinodar (Krasnodar city), Russia, on 2 January 1914, featuring a large group of participants in Circassian traditional costume, with Sultan Dovlet-Girey fourth from the left in the middle row.",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet places Sultan Dovlet-Girey \"2nd row, 4th\". Is he the bearded man in the fur hat, fourth from the left in the middle row?",
+          "suggestion": "Yes"
+        },
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "The Stories tab lists this photo under the first charity evening (1908), but its title and notes say the second evening (1914). Which story does it belong to?",
+          "suggestion": "The second evening (1914)"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This is another print of ID 319, so your answers cover both."
+        }
+      ]
+    },
+    {
+      "id": 561,
+      "description": "A 1992 photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev with two other men in camouflage uniform at a table with maps. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet lists five people here (Stanislav Lakoba, the priest Vissarion (Aplia), Sultan Sosnaliev, Vladislav Ardzinba, Said Tarkil), but the photo shows three men. The five names seem to fit ID 564, which shows five men, one of them a priest. Should the names move to 564? If you know the three men here, please name them from left to right."
+        }
+      ]
+    },
+    {
+      "id": 1149,
+      "description": "An illustration by Bucquoy, dating to 1931, showing the parade uniforms of the Circassian cavalry squadrons (Groupement d'Escadrons Tcherkesses) of the French Army of the Levant in Syria, with their commander, Captain Philibert Collet, Lieutenant Rejjab-bey carrying a squadron pennant and Captain Taoufik-bey carrying the group's standard. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet says the artist of plates 1149 and 1150 is Pierre Albert Leroux, but both are signed \"Bucquoy 1931\". Who is the artist?",
+          "suggestion": "Bucquoy, as signed"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Names and ranks come from the caption printed under the plate. \"Philibert\" comes from the notes."
+        }
+      ]
+    },
+    {
+      "id": 1150,
+      "description": "An illustration by Bucquoy, dating to 1931, showing the field uniforms of the Circassian cavalry squadrons (Groupement d'Escadrons Tcherkesses) of the French Army of the Levant in Syria, with Captain Osman Bey, deputy to the group's commander, Adjutant Hadj-bey carrying the group's standard, and Lieutenant Dejoux. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "who-is-who",
+          "blocking": true,
+          "ask": true,
+          "text": "Which figure is Captain Osman Bey? The printed caption names him first but does not say where he stands."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answer on the artist at ID 1149 covers this plate too."
+        }
+      ]
+    },
+    {
+      "id": 1144,
+      "description": "An illustration showing officers and riders of the Circassian cavalry squadrons in Syria, in uniform and Circassian traditional male costume, with two green banners. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "This image is cut from the illustration in ID 1149, but the sheet describes it as a photograph from 1922 - 1946. Should it have the same date, artist and art type as 1149?",
+          "suggestion": "Yes, the same as 1149"
+        }
+      ]
+    },
+    {
+      "id": 1145,
+      "description": "The banner of the Groupement d'Escadrons Tcherkesses (Circassian cavalry squadrons) in a glass display case, embroidered with ten place names, among them Djebel Druze, Ghouta and Anti-Liban. The Circassian Cavalry Corps in Syria was established in the 1920s. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "The sheet describes the illustration in ID 1149, but this image is the banner, the same one as in ID 1146. Which is right for this record: the illustration or the banner?"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Draft describes the banner, as in the image."
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "description": "A 19th-century studio photograph by Dmitry Ermakov featuring a young Kabardian girl in Circassian traditional female costume.",
+      "checks": [
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The country is Kabardino-Balkaria, but the notes say the photo could have been taken in Ermakov's own studio in Tbilisi. Where was it taken? The draft leaves the place out."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answer covers the other copies of this photo too (IDs 1004, 1005 and 1007)."
+        }
+      ]
+    },
+    {
+      "id": 928,
+      "description": "The reverse of the flag of the 19th Circassian Cavalry Squadron (Escadron Tcherkess) in Syria, embroidered in Arabic \"Bölük 19, Cherkess\" around a star, with the motto Victory or Death. The Circassian Cavalry Corps in Syria was established in the 1920s while eight squadrons, numbered 12 to 19, were created in 1925–1926. There were 15 squadrons of Circassian cavalry, of which three were motorized, each with about a hundred cavaliers. They were led by Circassian officers and non-commissioned officers with a small cadre of French officers. The overall leader of the Corps was the French colonel Philibert Collet. The Corps was disbanded in 1946, upon the independence of Syria.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The notes say 1925–1927. Draft uses 1925–1926, as in your edit of ID 927, the other side of this flag."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Flag reads \"بلوك ١٩ شركس\" (Bölük 19, Cherkess; bölük is the Turkish word for squadron) and \"الانتصار او الموت\" (Victory or death)."
+        }
+      ]
+    },
+    {
+      "id": 905,
+      "description": "A 1950 photograph from Red Square, Moscow, Russia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with a group of men and women. She was an Abazin accordionist.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Location stays Diaspora, as you decided for Moscow in the data checks."
+        }
+      ]
+    },
+    {
+      "id": 1091,
+      "description": "An 1888 trade card by the Kinney Brothers Tobacco Company for Sweet Caporal cigarettes, from the Military Series (N224), showing a Circassian cavalryman of Russia in 1886, held in the Jefferson R. Burdick Collection at the Metropolitan Museum of Art. Object Number: Burdick 218, N224.531",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Object number N224.531 checked on the museum's website. It belongs to this card; ID 1094, which has the same number in the sheet, should be N224.530."
+        }
+      ]
+    }
+  ]
+}
