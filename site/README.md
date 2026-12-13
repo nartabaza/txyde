@@ -37,7 +37,7 @@ FTP is blocked from outside on this host, and the account has no shell (so no rs
 - Nothing is deleted on the server: a file removed from the site stays there until it is deleted by hand in File Manager (the old WordPress files are still in `_wp_old/`).
 - Every file newer than the server's copy is sent again; the whole site is only a few hundred KB.
 - The key can log in as the whole cPanel account, so it can reach the other sites too. Keep the `SSH_PRIVATE_KEY` secret private. It is not limited to txyde's folder, because the account has no shell to apply restrictions with.
-- To undo a bad deploy, revert the commit on `main`; the next run puts the old files back.
+- To undo a bad deploy, revert the commit on `main` and run the deploy again. That covers code and design only: photos and their texts come from the sheet, so undo those in the sheet (File → Version history), then deploy again.
 
 **What we found when setting this up (2026-10-31)**
 
@@ -56,6 +56,7 @@ FTP is blocked from outside on this host, and the account has no shell (so no rs
 | `SSH_KNOWN_HOSTS` | variable | the pinned server fingerprint |
 | `GATE_PASSWORD_HASH` | variable | password hash for the preview build (the live one is the `gate.json` on the server) |
 | `AWS_ACCESS_KEY_ID`, `AWS_SECRET_ACCESS_KEY` | secrets | uploads of the smaller photo copies |
+| `REVIEW_KEY` | secret | reads the archive sheet through the Apps Script web app (the same key as the review page) |
 
 **Troubleshooting**
 
@@ -134,15 +135,25 @@ Each photo's `id` is used in shareable links: `/homeland/#photo-13` opens that p
 
 ### Importing from the photo archive spreadsheet
 
-`homeland.json` and `diaspora.json` are generated from the team's Google Sheet, so edit the sheet rather than these files. Download the sheet as .xlsx into `data/`, then run:
+**The sheet decides what is on the site:** a photo is published when its **Status** in the archive sheet's Main tab is **MVP**. Every other status, including Accepted, stays off the site.
+
+**This is automatic.** Both deploys (the preview and Deploy to GoDaddy) read the sheet again before building, so a change in the sheet reaches a site the next time that site is deployed, not before. If the sheet cannot be read, the deploy stops and the published site stays as it was.
+
+`homeland.json` and `diaspora.json` are generated, so edit the sheet rather than these files. The committed versions are only a snapshot for building on your own computer. To refresh them:
 
 ```bash
-pip install openpyxl               # once
-python scripts/import_sheet.py     # rewrites the photos in homeland.json and diaspora.json
+pip install openpyxl                    # once
+python scripts/import_sheet.py --pull   # reads the live sheet, rewrites both files
 npm run build
 ```
 
-The script splits the photos by the Location column and checks that every image loads. It lists any rows it skipped or found suspicious. The spreadsheet stays in `data/`, which is neither published nor committed, because it contains contact details. Open questions about the data are tracked in `data/REVIEW-NOTES.md`.
+`--pull` needs the `REVIEW_KEY` environment variable (the deploys use the GitHub secret of the same name). Without `--pull`, the script uses the newest copy of the sheet in `data/`.
+
+The script splits the photos by the Location column, checks that every image loads, and lists what it left out. In a deploy, that list is in the log of the step "Read the MVP photos from the archive sheet". An MVP photo is left out when it has no Location, no image link, or an image that doesn't load. Its description is shown only when "Description ready" is ticked.
+
+The welcome slideshow (`gate.slides` in `src/site.json`) and the photos on the home page are chosen by hand, so they do not follow the Status column.
+
+The copies of the sheet in `data/` are neither published nor committed. Open questions about the data are tracked in `data/REVIEW-NOTES.md`.
 
 ### Smaller copies for the grid and the viewer
 

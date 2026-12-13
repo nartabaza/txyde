@@ -52,8 +52,8 @@ Claude Code session on the subscription.
    field, in plain words (the `corrections` column of the Review tab). Ask Claude to turn the
    pulled corrections into a list of exact changes (ID, column, old value, new value). Check the
    list, then apply it to the Main tab. Claude never writes to the master sheet itself.
-7. **Publish:** copy approved descriptions into the Description column of the Main tab, then run
-   the usual `import_sheet.py`.
+7. **Publish:** copy approved descriptions into the Description column of the Main tab, tick
+   "Description ready". Photos with Status MVP then reach the site at the next deploy.
 
 ## Data checks (separate from the descriptions)
 

@@ -22,6 +22,11 @@ DATA = ROOT / "data"
 
 HEADER_ROW, FIRST_DATA_ROW = 3, 5
 
+# Status values of photos that are in the archive. "MVP" is an accepted photo chosen for the first release.
+ACCEPTED = ("Accepted", "MVP")
+# The status that puts a photo on the website (import_sheet.py).
+PUBLISHED = "MVP"
+
 # key -> column name in row 3 (first line of the cell, compared without case or extra spaces).
 # A name ending in "*" matches any column that starts with it.
 FIELDS = {

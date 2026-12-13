@@ -23,6 +23,7 @@
 const MAIN_TAB = 'Main';
 const MAIN_HEADER_ROW = 3;
 const MAIN_FIRST_ROW = 5;
+const ACCEPTED = ['Accepted', 'MVP']; // MVP: an accepted photo chosen for the first release
 const MAIN_COLUMNS = {
   id: 'File ID',
   status: 'Status',
@@ -169,7 +170,7 @@ function pendingPhotos() {
   const photos = [];
   values.forEach((row, i) => {
     const id = String(row[c.id]).trim();
-    if (!id || String(row[c.status]).trim() !== 'Accepted' || String(row[c.s3]).trim() || failed.has(id)) return;
+    if (!id || !ACCEPTED.includes(String(row[c.status]).trim()) || String(row[c.s3]).trim() || failed.has(id)) return;
     const driveId = driveFileId(row[c.finalLink]) || driveFileId(row[c.fileLink]);
     if (driveId) photos.push({ id, driveId, row: MAIN_FIRST_ROW + i });
   });
@@ -266,7 +267,7 @@ function restorePlan() {
   const plan = { copy: [], otherFile: [], notInSource: [] };
   mainRows(target).forEach((row, i) => {
     const id = String(row[tc.id]).trim();
-    if (!id || String(row[tc.status]).trim() !== 'Accepted' || String(row[tc.s3]).trim()) return;
+    if (!id || !ACCEPTED.includes(String(row[tc.status]).trim()) || String(row[tc.s3]).trim()) return;
     const old = known[id];
     if (!old) { plan.notInSource.push(id); return; }
     const driveId = driveFileId(row[tc.finalLink]) || driveFileId(row[tc.fileLink]);

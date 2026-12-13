@@ -32,7 +32,7 @@ from pathlib import Path
 import openpyxl
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from master_sheet import DATA, FIRST_DATA_ROW, HEADER_ROW, latest_master  # noqa: E402
+from master_sheet import ACCEPTED, DATA, FIRST_DATA_ROW, HEADER_ROW, latest_master  # noqa: E402
 from push_drafts import endpoint, key  # noqa: E402
 
 MASTER_OUT = DATA / "PhotoArchive_Master_Sheet_live.xlsx"
@@ -184,11 +184,11 @@ def pull_scores(master):
     if previous:
         print(f"  Compared with {previous.name}:")
         compare_scores(table(previous, "Photo scores", 1, "Photo ID"), table(previous, "MVP IDs", 1, "ID"), scores, mvp)
-    unscored = [pid for pid, r in master.items() if r.get("Status") == "Accepted"
+    unscored = [pid for pid, r in master.items() if r.get("Status") in ACCEPTED
                 and not (scores.get(pid) or {}).get("Credibility label")]
     if unscored:
         print(f"  Accepted in the archive but not scored yet: {short(unscored)}")
-    not_accepted = [pid for pid in mvp if (master.get(pid) or {}).get("Status") != "Accepted"]
+    not_accepted = [pid for pid in mvp if (master.get(pid) or {}).get("Status") not in ACCEPTED]
     if not_accepted:
         print(f"  On the MVP list but not Accepted in the archive: {short(not_accepted)}")
     save(wb, SCORES_OUT)

@@ -45,7 +45,7 @@ from pathlib import Path
 from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from master_sheet import DATA, latest_master, read_master  # noqa: E402
+from master_sheet import ACCEPTED, DATA, latest_master, read_master  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DESCRIBE = ROOT / "describe"
@@ -208,7 +208,7 @@ def main():
     else:
         done = already_batched()
         chosen = [p for p in photos.values()
-                  if p["status"] == "Accepted" and not p["ready"] and p["id"] not in done]
+                  if p["status"] in ACCEPTED and not p["ready"] and p["id"] not in done]
         chosen.sort(key=lambda p: p["id"], reverse=args.from_end)
         if args.mvp:
             rank = {photo_id: n for n, photo_id in enumerate(mvp_order())}

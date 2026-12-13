@@ -31,12 +31,24 @@ jobs:
         with:
           node-version: 24
 
-      # Smaller copies of the photos (see site/README.md). They are uploaded only when AWS
-      # access is set up, and an upload problem never blocks the deploy: the build then
-      # uses whichever copies are already live, and the originals for the rest.
       - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
+
+      # The photos come from the archive sheet itself: every row with Status "MVP", as it is now.
+      # If the sheet cannot be read, the deploy stops and the published site stays as it was.
+      - name: Read the MVP photos from the archive sheet
+        working-directory: site
+        env:
+          REVIEW_KEY: ${{ secrets.REVIEW_KEY }}
+          PYTHONIOENCODING: utf-8
+        run: |
+          pip install -q openpyxl
+          python scripts/import_sheet.py --pull
+
+      # Smaller copies of the photos (see site/README.md). They are uploaded only when AWS
+      # access is set up, and an upload problem never blocks the deploy: the build then
+      # uses whichever copies are already live, and the originals for the rest.
       - name: Restore downloaded originals and copies
         uses: actions/cache@v6
         with:

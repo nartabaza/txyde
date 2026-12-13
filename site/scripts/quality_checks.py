@@ -46,7 +46,7 @@ import openpyxl
 from openpyxl.utils import get_column_letter
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from master_sheet import FIRST_DATA_ROW, HEADER_ROW, latest_master  # noqa: E402
+from master_sheet import ACCEPTED, FIRST_DATA_ROW, HEADER_ROW, latest_master  # noqa: E402
 from push_drafts import call, endpoint, key  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -157,7 +157,7 @@ class Sheet:
         self.path = path
         self.names, self.letters, rows = read_sheet(path)
         self.col = {k: column_for(self.names, v) for k, v in COLS.items()}
-        self.photos = [p for p in rows if p["cells"].get(self.col["status"]) == "Accepted"]
+        self.photos = [p for p in rows if p["cells"].get(self.col["status"]) in ACCEPTED]
         self.by_id = {p["id"]: p for p in self.photos}
         self.thumbs = json.loads(IMAGES.read_text(encoding="utf-8")) if IMAGES.exists() else {}
 

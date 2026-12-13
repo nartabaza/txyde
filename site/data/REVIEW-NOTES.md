@@ -1,5 +1,7 @@
 # Photo import: review notes
 
+> **Out of date since 2026-12-13.** The site now shows the photos with Status MVP in the archive sheet, read at every deploy (see "Importing from the photo archive spreadsheet" in the README). The notes below are about the first import of 102 photos.
+
 Initial build from `Photo_Archive_Final_Output_Website.xlsx`, imported on 2026-10-12. It's meant for exploring the data and showing the team, so nothing here is final. Fill in the **Team feedback** lines during the review.
 
 To re-import after the sheet changes, download it again as .xlsx into `site/data/`, then run:
