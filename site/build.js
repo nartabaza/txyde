@@ -6,7 +6,7 @@
 //
 // Environment (used for the GitHub Pages preview):
 //   BASE_PATH=/txyde        prefix every site link, for hosting under a sub-path
-//   PREVIEW=1               no analytics, and ask search engines not to index
+//   PREVIEW=1               no analytics, ask search engines not to index, and include the team's review pages
 //
 // Sources:
 //   src/site.json           site name, URL, navigation, analytics id, password gate
@@ -27,6 +27,11 @@ const SRC = path.join(ROOT, 'src');
 const OUT = path.join(ROOT, 'dist');
 const BASE = (process.env.BASE_PATH || '').replace(/\/+$/, '');
 const PREVIEW = Boolean(process.env.PREVIEW);
+
+// The team's review and data-check pages ("audience: team" in the page's front matter) and their
+// files in assets/ are built for the preview and the local dev server only, never for the live site.
+const TEAM_PAGES = PREVIEW || process.argv.includes('--serve');
+const TEAM_ASSET = /^(review|quality)\b/;
 
 // Icons extracted from the original theme's icon font (1000-unit em, baseline at 850).
 const glyph = (d, x = 0) =>
@@ -74,12 +79,13 @@ function parseFrontMatter(text) {
   return { data, body: text.slice(match[0].length) };
 }
 
-function copyDir(from, to) {
+function copyDir(from, to, skip) {
   fs.mkdirSync(to, { recursive: true });
   for (const entry of fs.readdirSync(from, { withFileTypes: true })) {
+    if (skip?.test(entry.name)) continue;
     const src = path.join(from, entry.name);
     const dest = path.join(to, entry.name);
-    entry.isDirectory() ? copyDir(src, dest) : fs.copyFileSync(src, dest);
+    entry.isDirectory() ? copyDir(src, dest, skip) : fs.copyFileSync(src, dest);
   }
 }
 
@@ -262,7 +268,7 @@ ${[
 function build() {
   const started = Date.now();
   fs.rmSync(OUT, { recursive: true, force: true });
-  copyDir(path.join(ROOT, 'assets'), path.join(OUT, 'assets'));
+  copyDir(path.join(ROOT, 'assets'), path.join(OUT, 'assets'), TEAM_PAGES ? null : TEAM_ASSET);
 
   const site = readJSON(path.join(SRC, 'site.json'));
   const layout = read(path.join(SRC, 'layouts', 'base.html'));
@@ -278,6 +284,7 @@ function build() {
     const name = path.basename(file, '.html');
     const url = name === 'index' ? '/' : `/${name}/`;
     const { data, body } = parseFrontMatter(read(path.join(SRC, 'pages', file)));
+    if (data.audience === 'team' && !TEAM_PAGES) continue;
     const list = (value) => (value ? value.split(',').map((s) => s.trim()) : []);
     // Page bodies may use {{ site.* }}, {{ base }} and {{{ icons.* }}} (the review page reads its settings this way).
     const content = render(body, { site, base: BASE, icons: ICONS }, partials);

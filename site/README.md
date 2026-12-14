@@ -34,6 +34,7 @@ FTP is blocked from outside on this host, and the account has no shell (so no rs
 
 **Notes**
 
+- The team's review and data-check pages (`/review/`, `/quality/` and the pages under it) are left out of the live build; they exist only on the preview and with `npm run dev`. A page marked `audience: team` in its front matter is treated this way, and so is any file or folder in `assets/` whose name starts with `review` or `quality`.
 - Nothing is deleted on the server: a file removed from the site stays there until it is deleted by hand in File Manager (the old WordPress files are still in `_wp_old/`).
 - Every file newer than the server's copy is sent again; the whole site is only a few hundred KB.
 - The key can log in as the whole cPanel account, so it can reach the other sites too. Keep the `SSH_PRIVATE_KEY` secret private. It is not limited to txyde's folder, because the account has no shell to apply restrictions with.
