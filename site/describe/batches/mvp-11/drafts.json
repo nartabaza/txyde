@@ -1,0 +1,556 @@
+{
+  "promptVersion": "v5",
+  "drafts": [
+    {
+      "id": 834,
+      "description": "A 19th-century portrait by Dmitry Ivanovich Yermakov, featuring Ali-Asker, a young Kabardian, in profile, wearing the Circassian traditional male costume. The photograph is catalogued as number 13145.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "This is the copy you chose over 835, because it has no library stamp. The text is the one you saw on 835, without the library."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"13145. Али-аскеръ (кабардинецъ). 1222.\" (13145. Ali-Asker, Kabardian. 1222)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The location stays empty, as you decided on 835."
+        }
+      ]
+    },
+    {
+      "id": 1207,
+      "description": "A 1910 postcard by the photographer Grigory Raev from Kislovodsk, Russia, featuring Djezu Dzhereshtieva, a Kabardian girl, in profile, wearing the Circassian traditional costume with long embroidered sleeves. Her surname belongs to a Karachay and Balkar family, a branch of which joined the noble class of Kabarda.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The card reads \"Кабардинка Джерештіева. Кавказъ\" (Kabardian woman Dzhereshtieva. Caucasus), \"Изданіе фот. Раева. Кисловодскъ\" (published by the photographer Raev, Kislovodsk) and \"Granbergs K. A., Stockholm\"."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 339, already on the MVP, is another photo from the same sitting, not a copy. The background sentence is the one you approved there."
+        }
+      ]
+    },
+    {
+      "id": 1221,
+      "description": "A 1935 photograph from Nizhny Arkhyz, Karachay-Cherkessia, showing the overgrown stone ruins of the medieval North Zelenchuksky Church in the Bolshoy Zelenchuk River valley, before its modern restoration. The glass-plate negative is attributed to the ethnographer Erna Vladimirovna Zibert and is kept at the Museum of Anthropology and Ethnography, Saint Petersburg (MAE No. И 1345-33).",
+      "checks": [
+        {
+          "type": "date",
+          "blocking": true,
+          "ask": true,
+          "text": "The period says 11th, the century of the church, but the photo is from 1935. The site shows the period as the year of the photo. Should it be 20th for this photo and for ID 1222 (1989)?",
+          "suggestion": "20th for both"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The number on the plate is И-1345-33, as in the sheet's Book column. The notes say N-1323-33, so the draft does not use that one."
+        }
+      ]
+    },
+    {
+      "id": 1222,
+      "description": "A 1989 photograph by I. Kozhevnikov from Nizhny Arkhyz, Karachay-Cherkessia, showing members of a Silk Road expedition visiting the medieval North Zelenchuksky Church, with scaffolding along its walls. It was taken on 29 May 1989 and is catalogued as СГМЗ ОФ 26639/12.",
+      "checks": [
+        {
+          "type": "spelling",
+          "blocking": true,
+          "ask": true,
+          "text": "The notes say I. Kozhevnikov, but the photographer column says I. Kozhevnikova. Which is right? The draft follows the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Your answer on ID 1221 about the period covers this photo too."
+        }
+      ]
+    },
+    {
+      "id": 1235,
+      "description": "A watercolour by Pavel Petrovich Svinin (1787–1839), dating to the 1820s, titled Pursuit of the Circassians, showing a Circassian rider in a burka (felt cloak) leaping on horseback from a cliff toward the water, with armed Cossacks in pursuit on the ridge above. It is a generalized frontier scene of the early Russo-Caucasian War, from Svinin's visual album Travels Across Russia, kept at the State Historical Museum, Moscow.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Label reads \"Преслѣдованіе Черкесовъ\" (Pursuit of the Circassians). Matches the title."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The sheet says 1820. The notes and the source page say 1820s, so the draft does too."
+        }
+      ]
+    },
+    {
+      "id": 1236,
+      "description": "A watercolour by Pavel Petrovich Svinin (1787–1839), dating to the 1820s, titled Circassian Musician, showing a seated musician in blue playing a traditional Circassian arched harp (pshinadykuakua) among armed companions, with a saddled horse nearby. It comes from Svinin's visual album Travels Across Russia, kept at the State Historical Museum, Moscow.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Label reads \"Черкескій музыкантъ\" (Circassian musician). Matches the title."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The name of the instrument comes from your notes. In the picture only its frame and strings are clear."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The sheet says 1820. The notes and the source page say 1820s, so the draft does too."
+        }
+      ]
+    },
+    {
+      "id": 1248,
+      "description": "A photograph dating to 1877 - 1878, featuring Magomet Derev, a 33-year-old Kabardian man from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), seated in the Circassian traditional male costume with a sword and a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9584).",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? 1248 (this card) is the whole mount with the caption, like the other Kuban portraits in this batch. 1247 is the same photo without the mount, larger and sharper.",
+          "suggestion": "1248"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Кабардинскаго племени. Аула Блечепсинскаго, Деревъ (Магометъ), 33 лѣтъ\" (Kabardian tribe, Blechepsinsky aul, Derev (Magomet), aged 33). Matches the sheet."
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1247: https://cdn.txyde.com/03_Root_Final/1247_ADG_19th_Magomet+Derev.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "For all the Kuban portraits (1248 to 1261): the number in the corner of the mount is the museum's catalogue number, and the names, ages and villages match the museum's article linked in the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The heights written on the mounts are left out of all of them. If you want them in, say so here once."
+        }
+      ]
+    },
+    {
+      "id": 1249,
+      "description": "A photograph dating to 1877 - 1878, featuring Misost Derev, an eight-year-old Kabardian boy from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), standing beside a chair in the Circassian traditional male costume with a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9582).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Блечепсинскаго, Деревъ (Мисостъ), 8 лѣтъ\" (Blechepsinsky aul, Derev (Misost), aged 8). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1250,
+      "description": "A photograph dating to 1877 - 1878, featuring Magomet Kunyzhev, an 18-year-old Kabardian from Khodzsky aul in the Kuban Oblast (Khodz, Adygea), seated in the Circassian traditional male costume with a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9583).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Ходзскаго, Куныжевъ, 18 лѣтъ\" (Khodzsky aul, Kunyzhev, aged 18). Matches the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The first name, Magomet, is written on the back of the mount, according to the museum's article."
+        }
+      ]
+    },
+    {
+      "id": 1251,
+      "description": "A photograph dating to 1877 - 1878, featuring Prince Kasaev, a 32-year-old Kabardian from Kasaevsky aul in the Kuban Oblast (Khabez, Karachay-Cherkessia), standing in the Circassian traditional male costume with a burka (felt cloak), a sword and a dagger. The photographer is unknown. It was collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9591).",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "Who took this photo? The photographer column says A. S. Starzhevsky, but the notes and the museum's article say the photographer is unknown. The draft follows the notes. Should the column say Unknown?",
+          "suggestion": "Yes, Unknown"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Касаевскаго, Князь Касаевъ, 32 лѣтъ\" (Kasaevsky aul, Prince Kasaev, aged 32). Matches the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "IDs 573 and 574, already on the MVP, show a Kabardian prince Kasaev photographed by Engel in 1890. If he is the same man, please say so."
+        }
+      ]
+    },
+    {
+      "id": 1252,
+      "description": "A photograph dating to 1877 - 1878, featuring Salekh Kashiev, a 58-year-old Kabardian man from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), in the Circassian traditional male costume with a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9585).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Блечепсинскаго, Кашіевъ (Салехъ), 58 лѣтъ\" (Blechepsinsky aul, Kashiev (Salekh), aged 58). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1253,
+      "description": "A photograph dating to 1877 - 1878, featuring Guasha Khatsukova, a 32-year-old Kabardian woman from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), seated in Circassian traditional costume with a tall festive headdress. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9588).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Блечепсинскаго, Хацукова (Гуаша), 32 лѣтъ\" (Blechepsinsky aul, Khatsukova (Guasha), aged 32). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1254,
+      "description": "A photograph dating to 1877 - 1878, featuring Arkuyad Shorova, a 60-year-old Kabardian woman from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), seated in a quilted kaftan and the traditional headscarf of a married woman. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9589).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Блечепсинскаго, Шорова (Аркуядъ), 60 лѣтъ\" (Blechepsinsky aul, Shorova (Arkuyad), aged 60). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1255,
+      "description": "A photograph dating to 1877 - 1878, featuring Mazsshao Shizh, an eight-year-old Shapsug boy from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), standing beside a chair in the Circassian traditional male costume. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9630).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Шапсугскаго племени. Аула Блечепсинскаго, Шижъ (Мазсшао), 8 лѣтъ\" (Shapsug tribe, Blechepsinsky aul, Shizh (Mazsshao), aged 8). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1256,
+      "description": "A photograph dating to 1877 - 1878, featuring Tkhaykhach Didov, an 18-year-old Shapsug from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in the Circassian traditional male costume. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9631).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Куджирскаго, Дидовъ (Тхайхачъ), 18 лѣтъ\" (Kudzhirsky aul, Didov (Tkhaykhach), aged 18). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1257,
+      "description": "A photograph dating to 1877 - 1878, featuring Yakub Nepsov, a 35-year-old Shapsug man from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in the Circassian traditional male costume with a sword and a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9632).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Куджирскаго, Непсовъ (Якубъ), 35 лѣтъ\" (Kudzhirsky aul, Nepsov (Yakub), aged 35). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1258,
+      "description": "A photograph dating to 1877 - 1878, featuring Zekoshu Tletsorukov, a 55-year-old Shapsug man from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, in the Circassian traditional male costume. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9633).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Куджирскаго, Тлецоруковъ (Зекошу), 55 лѣтъ\" (Kudzhirsky aul, Tletsorukov (Zekoshu), aged 55). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1259,
+      "description": "A photograph dating to 1877 - 1878, featuring Fatmet Khakhova, an eight-year-old Shapsug girl from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, standing beside a chair in Circassian traditional costume with a tall cylindrical cap. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9634).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Куджирскаго, Хахова (Фатметъ), 8 лѣтъ\" (Kudzhirsky aul, Khakhova (Fatmet), aged 8). Matches the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1260,
+      "description": "A photograph dating to 1877 - 1878, featuring Dzukheret Gugezh, an 18-year-old Shapsug woman from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in festive Circassian traditional costume with a tall conical headdress. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9635).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Куджирскаго, Гугежъ (Дзухретъ), 18 лѣтъ\" (Kudzhirsky aul, Gugezh (Dzukhret), aged 18)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The mount and the museum's article write the first name Dzukhret. The draft keeps the sheet's spelling, Dzukheret. If you prefer Dzukhret, please correct it here and in the corrections field."
+        }
+      ]
+    },
+    {
+      "id": 1261,
+      "description": "A photograph dating to 1877 - 1878, featuring Tsekoash Girbova, a Shapsug woman from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in traditional garments with a layered headscarf covering the lower part of her face. Her age is given as 35 on the front of the mount and 55 on the back. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9636).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Mount reads \"Аула Куджирскаго, Гирбова (Цекоашъ), 35 лѣтъ\" (Kudzhirsky aul, Girbova (Tsekoash), aged 35). The museum's article confirms 55 on the back."
+        }
+      ]
+    },
+    {
+      "id": 1262,
+      "description": "A silver vessel engraved with the peaks of the Caucasus, rivers and wild animals, from the Oshad burial mound (the Great Maykop Kurgan) in Maykop, Adygea, dating to the 4th millennium BCE. It was excavated in 1897 by the archaeologist Nikolay Veselovsky from a royal tomb of the Early Bronze Age, together with sixteen other gold, silver and stone vessels, thousands of gold and semi-precious stone beads, gold lion and bull figurines, bronze weapons, and long silver tubes once used as ceremonial canopy poles or communal drinking straws. The vessel is kept at the State Hermitage Museum, Saint Petersburg.",
+      "checks": []
+    },
+    {
+      "id": 1263,
+      "description": "A gold bull figurine from the Oshad burial mound (the Great Maykop Kurgan) in Maykop, Adygea, dating to the 4th millennium BCE, in the Early Bronze Age. It was excavated in 1897 by the archaeologist Nikolay Veselovsky, together with a second gold bull, two silver bulls, engraved silver vessels, gold lion plaques and thousands of beads. The vertical hole through its body held it on a metre-long hollow gold or silver tube, long thought to be the pole of a funerary canopy, though recent research suggests it was a communal drinking straw. The figurine is kept at the State Hermitage Museum, Saint Petersburg.",
+      "checks": []
+    },
+    {
+      "id": 1264,
+      "description": "A late 19th-century hand-coloured German lithograph titled Türkische Cavallerie. Tscherkessen (Turkish Cavalry. Circassians), showing an Ottoman Circassian cavalryman in a green cherkeska (Circassian coat) on a light-coloured horse. The illustrator is unknown. The trimmed print belongs to the Hendrik Jacobus Vinkhuijzen Collection at the New York Public Library.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "The photographer column says Yermakov, but this is a lithograph. The notes and its Wikimedia Commons page, linked in the sheet, say the author is unknown. Should Yermakov be removed?",
+          "suggestion": "Yes, remove"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Print reads \"Türkische Cavallerie. Tscherkessen\" (Turkish Cavalry. Circassians)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The years 1896 - 1909 in the sheet are the library's dates for its volume on Turkey, so the draft uses your notes: late 19th century."
+        }
+      ]
+    },
+    {
+      "id": 1265,
+      "description": "A studio portrait from the 1880s, featuring a bearded Kabardian man in Circassian traditional male costume, seated with a curved sword across his lap and one foot on a small stool. It was preserved in the archive of the sculptor Vladimir Sherwood (around 1885 - 1887) as a reference study for the monument to Alexander II in Samara. The portrait closely resembles a Tiflis (Tbilisi) studio photograph of a Kabardian by Dmitry Yermakov, also from the 1880s, so it may be an uncatalogued print by him.",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The photographer column names Yermakov as certain. The notes say it may be his, and the draft follows the notes."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The source page (paleog.livejournal.com) says the man modelled for the figure of a Circassian on the monument, and that his name is not recorded. It calls him a Circassian, not a Kabardian."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The location is empty, as for the other studio portraits of unknown place. If you know where it was taken, please add it."
+        }
+      ]
+    },
+    {
+      "id": 1268,
+      "description": "A painting by Prince Grigory Grigoryevich Gagarin (1810–1893), dating to 1841 - 1842, titled Battle of Akhatli Between Russian Troops and the Circassians on 8 May 1841, showing a clash of the Chirkey expedition in Dagestan. Gagarin marched with the Russian army before finishing the canvas in St. Petersburg. The title uses Circassians broadly for North Caucasian fighters: the painting depicts Imam Shamil's Dagestani forces repelling a Russian crossing of the Sulak River and forcing a detour. It is kept at the State Russian Museum, Saint Petersburg (Ж-3508).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": true,
+          "ask": true,
+          "text": "The notes say the fighters are Dagestani, not Circassian. Is this a good picture for the MVP?"
+        },
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? 1268 (this card) comes from the museum's own site, with natural colours. 1266 and 1267 have stronger, altered colours.",
+          "suggestion": "1268"
+        },
+        {
+          "type": "place",
+          "blocking": true,
+          "ask": true,
+          "text": "The location says Diaspora, but ID 434, also from Dagestan, says Homeland. Which one is right for Dagestan?"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1266: https://cdn.txyde.com/03_Root_Final/1266_DAG_19th_Battle+of+Akhatli.jpg"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1267: https://cdn.txyde.com/03_Root_Final/1267_DAG_19th_Battle+of+Akhatli.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum number Ж-3508 comes from the museum's page linked in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1272,
+      "description": "A tinted lithograph dating to 1847, titled Adighés descendus des montagnes pour voir un nouveau chef (Adighes Come Down from the Mountains to Meet a New Chief), showing Circassians gathered at a fortified post on the Black Sea coast during the Caucasian War. Local Circassians came down under a safe-conduct to parley, trade and observe the new Russian commander of the garrison. It was lithographed by Eug. Leroux from drawings by Prince Grigory Gagarin and printed by Imprimerie Lemercier in Paris for the album Le Caucase pittoresque. The title uses Adighes, the Circassians' own name for themselves.",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "Who is the lithographer? The sheet and the notes say Pierre Leroy, but the small print under the picture, on the right, seems to read \"Eug. Leroux lith.\" The draft uses Leroux.",
+          "suggestion": "Eug. Leroux"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Print reads \"Côtes de la Mer Noire\" (Coasts of the Black Sea), \"Adighés descendus des montagnes. Pour voir un nouveau Chef\" and \"Pce de Gagarine del.\" (drawn by Prince Gagarin)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 1273 is another copy, cropped to the picture, without the title. It is not on Khaled's list."
+        }
+      ]
+    },
+    {
+      "id": 1276,
+      "description": "A lithograph by Christian Gottfried Heinrich Geißler, dating to around 1810, titled Vornehme Tscherkessen, am Fusse des Kaukasus (Noble Circassians at the Foot of the Caucasus), showing an armoured warrior on horseback bidding farewell to armed men standing in front of a house. It was published in Leipzig by Breitkopf & Härtel and is based on Geißler's observations in 1793 - 1794 as the official artist of the expedition of the naturalist Peter Simon Pallas. The print is kept in the Geißler Collection at the Stadtgeschichtliches Museum Leipzig (Inv. No. Gei VIII/39).",
+      "checks": [
+        {
+          "type": "duplicate",
+          "blocking": true,
+          "ask": true,
+          "text": "Which copy should the MVP show? 1276 (this card) is the Leipzig museum's own print, number Gei VIII/39, whole but pale. 1274 is another print with the title, darker, with a fold and a different number in the corner. 1275 is large but cropped, without the title.",
+          "suggestion": "1276"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1274: https://cdn.txyde.com/03_Root_Final/1274_nAn_19th_Noble+Circassians+at+the+Foot+of+the+Caucasus.jpg"
+        },
+        {
+          "type": "copy",
+          "blocking": false,
+          "text": "Copy 1275: https://cdn.txyde.com/03_Root_Final/1275_nAn_19th_Noble+Circassians+at+the+Foot+of+the+Caucasus.jpg"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Print reads \"Vornehme Tscherkessen, am Fusse des Kaukasus. Bey Breitkopf & Härtel in Leipzig.\""
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "ID 184, already on the MVP, spells the artist Geissler. The draft follows this photo's record, Geißler."
+        }
+      ]
+    },
+    {
+      "id": 1278,
+      "description": "A photograph from the second half of the 19th century by Dmitry Ivanovich Yermakov (1845–1916), from Abkhazia, featuring four Abkhazians in traditional dress, three seated and one standing, one of them in a pointed felt hood (bashlyk). It was made to document the peoples of the Transcaucasus and came to the museum through the collection of Grand Duke Mikhail Nikolayevich Romanov. It is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-83).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Абхазцы – Abchasen\" (Abkhazians, in Russian and German). Matches the title."
+        }
+      ]
+    },
+    {
+      "id": 1279,
+      "description": "A photograph from the second half of the 19th century by Dmitry Ivanovich Yermakov (1845–1916), from Pitsunda, Abkhazia, featuring a group of Abkhazian men in traditional dress, some with felt hoods (bashlyk), seated in front of a stone wall. It was made to document the peoples of the Transcaucasus and is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-82).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Абхазцы въ Пицундѣ – Abchasen zu Pitzunda\" (Abkhazians in Pitsunda). Matches the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum number comes from the museum's page linked in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1280,
+      "description": "A photograph from the second half of the 19th century by Dmitry Alekseevich Nikitin, featuring an Abkhazian man from Sukhum, Abkhazia, in a sheepskin coat, a belted tunic and a felt hood (bashlyk), leaning against a wooden lattice. It was made to document the peoples of the Transcaucasus and is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-86).",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "Who took this photo? The sheet and the notes say Yermakov, but the museum's page linked in the sheet names Dmitry Alekseevich Nikitin. The draft uses Nikitin.",
+          "suggestion": "Nikitin"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Абхазецъ изъ Сухума – Abchase aus Suchum\" (Abkhazian from Sukhum). Matches the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum number comes from the museum's page linked in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1281,
+      "description": "A photograph from the second half of the 19th century by Dmitry Alekseevich Nikitin, from Abkhazia, showing a raised wattle maize granary (akvatsa), a solid-wheeled wooden cart (arba) and a plough, with three Abkhazians beside them. It is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-89).",
+      "checks": [
+        {
+          "type": "contradiction",
+          "blocking": true,
+          "ask": true,
+          "text": "Who took this photo? As with ID 1280, the sheet and the notes say Yermakov, but the museum's page linked in the sheet names Dmitry Alekseevich Nikitin. The draft uses Nikitin.",
+          "suggestion": "Nikitin"
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Кукурузный амбаръ, арба и соха въ Абхазіи – Vorraths-Kammer für Mais, Karren & Pflug in Abchasien\" (maize store, cart and plough in Abkhazia)."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The notes say wattle-and-daub. The walls look like woven branches without clay, so the draft says wattle."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum number comes from the museum's page linked in the sheet."
+        }
+      ]
+    },
+    {
+      "id": 1282,
+      "description": "A photograph from the second half of the 19th century by Dmitry Ivanovich Yermakov (1845–1916), from Sukhum, Abkhazia, featuring two Abkhazian women, one standing in a tailored traditional dress and headscarf, the other, an elder, seated and wrapped in a patterned shawl. It was made to document the peoples of the Transcaucasus and is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-81).",
+      "checks": [
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "Caption reads \"Абхазки въ Сухумѣ – Abchasen-Frauen zu Suchum\" (Abkhazian women in Sukhum). Matches the sheet."
+        },
+        {
+          "type": "other",
+          "blocking": false,
+          "text": "The museum number comes from the museum's page linked in the sheet."
+        }
+      ]
+    }
+  ]
+}
