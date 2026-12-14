@@ -98,6 +98,7 @@ site/
 │   ├── partials/            header, footer, mobile drawer, photo viewer
 │   ├── pages/               one .html file per page → /<name>/
 │   ├── categories/          one .json file per photo category → /<slug>/
+│   ├── credibility.json     the five credibility labels: where each starts and what it means
 │   └── templates/           the category page template
 ├── assets/                  copied as-is into dist/assets/
 │   ├── css/                 tokens → base → layout → page CSS
@@ -151,6 +152,12 @@ npm run build
 `--pull` needs the `REVIEW_KEY` environment variable (the deploys use the GitHub secret of the same name). Without `--pull`, the script uses the newest copy of the sheet in `data/`.
 
 The script splits the photos by the Location column, checks that every image loads, and lists what it left out. In a deploy, that list is in the log of the step "Read the MVP photos from the archive sheet". An MVP photo is left out when it has no Location, no image link, or an image that doesn't load. Its description is shown only when "Description ready" is ticked.
+
+**Credibility scores** come from the Photo scores tab of Khaled's credibility workbook, read at the same time (`--pull` refreshes `data/Txyde_Credibility_live.xlsx`; if it cannot be read, the deploy stops too). Each published photo gets its label, its score and the points for source, provenance, metadata (called "Details" on the site) and integrity. The viewer shows them above the title, with a link to `/credibility/`, the page that explains the scoring. A photo without a score shows nothing there, and the import lists it under "To check".
+
+Photos the workbook does not score yet take their total and label from `data/credibility-totals.csv` (Khaled's batch 2 list of 13 December 2026), and their panel leaves out the points. Once a photo has a score in the workbook, that one is used instead.
+
+The labels, the scores they start at and their one-line explanations are in `src/credibility.json`. The labels must match the workbook's. Scores that no longer fit a decision by the researcher are listed in `describe/issues/credibility-conflicts.csv`.
 
 The welcome slideshow (`gate.slides` in `src/site.json`) and the photos on the home page are chosen by hand, so they do not follow the Status column.
 

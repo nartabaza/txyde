@@ -1,0 +1,18 @@
+﻿id,status,score now,label now,the score counts,Beabars's decision,effect on the score,label changes?
+347,decided,61.6,Reliable with gaps,Location: full points for Russian Federation,mvp-extra: we don't know for sure if it is Homeland or Diaspora (St. Petersburg or Moscow),"60.3 if an uncertain place earns half the location points, 58.9 if it earns none","yes, to Partially Verified, if it earns none"
+1251,decided,100,Highly Reliable,Creator: full points for A. S. Starzhevsky,mvp-11: the photographer is unknown,85.7 without the 10 creator points,no
+1264,decided,97.3,Highly Reliable,Creator: full points for Yermakov,"mvp-11: remove Yermakov, it is a lithograph by an unknown illustrator",83.0 without the 10 creator points,no
+561,decided,85.7,Highly Reliable,People (the main field): full points for three names,mvp-questions: only Sultan Sosnaliyev is named (first on the left); he took the other names off,80.4 if naming one man of the group earns half the people points,no
+409,decided,80.4,Highly Reliable,People: full points for the two brothers' names,mvp-questions: we do not know which brother is which,79.0 if that earns half the people points,no
+628,decided,92.0,Highly Reliable,"Location: no points, the place was unknown when it was scored","mvp-extra: the sheet now says Homeland, Kabardino-Balkaria",94.6 with the location points,no
+988,decided,80.4,Highly Reliable,Date: full points for 1880,"mvp-extra: the date is ""early 1880s"", an estimate",79.0 if an estimate earns half the date points,no
+990,decided,80.4,Highly Reliable,Date: full points for 1880,"mvp-extra: the date is ""early 1880s"", an estimate",79.0 if an estimate earns half the date points,no
+991,decided,80.4,Highly Reliable,Date: full points for 1880,"mvp-extra: the date is ""early 1880s"", an estimate",79.0 if an estimate earns half the date points,no
+992,decided,80.4,Highly Reliable,Date: full points for 1880,"mvp-extra: the date is ""early 1880s"", an estimate",79.0 if an estimate earns half the date points,no
+993,decided,80.4,Highly Reliable,Date: full points for 1880,"mvp-extra: the date is ""early 1880s"", an estimate",79.0 if an estimate earns half the date points,no
+1149,decided,61.6,Reliable with gaps,Creator: full points for Pierre Albert Leroux,mvp-questions: the artist is Eugène Louis Bucquoy,"None, a creator is known either way. The scoring notes still name Leroux",no
+1150,decided,61.6,Reliable with gaps,Creator: full points for Pierre Albert Leroux,"mvp-questions: same artist as 1149, Eugène Louis Bucquoy","None, a creator is known either way. The scoring notes still name Leroux",no
+1265,open,94.6,Highly Reliable,Creator: full points for Yermakov,Not asked yet: the notes and the approved description say it may be his,"87.5 if ""possibly"" earns half the creator points, 80.4 if his name is removed",no
+1272,open,97.3,Highly Reliable,"Creator: full points, with Pierre Leroy as lithographer",mvp-11: don't know. The print seems to read Eug. Leroux,"None, a creator is known either way",no
+1280,open,100,Highly Reliable,Creator: full points for Yermakov,mvp-11: don't know. The museum's page names Nikitin,"None, a creator is known either way",no
+1281,open,100,Highly Reliable,Creator: full points for Yermakov,mvp-11: don't know. The museum's page names Nikitin,"None, a creator is known either way",no

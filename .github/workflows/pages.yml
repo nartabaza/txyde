@@ -36,7 +36,8 @@ jobs:
           python-version: '3.12'
 
       # The photos come from the archive sheet itself: every row with Status "MVP", as it is now.
-      # If the sheet cannot be read, the deploy stops and the published site stays as it was.
+      # Their credibility scores come from Khaled's workbook, read in the same step.
+      # If either cannot be read, the deploy stops and the published site stays as it was.
       - name: Read the MVP photos from the archive sheet
         working-directory: site
         env:

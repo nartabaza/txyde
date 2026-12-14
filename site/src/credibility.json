@@ -1,0 +1,29 @@
+{
+  "levels": [
+    {
+      "label": "Unverified",
+      "min": 0,
+      "text": "We have almost no record of where this photo came from."
+    },
+    {
+      "label": "Weak",
+      "min": 20,
+      "text": "The photo's source is unknown, so its story rests on details we can't yet confirm."
+    },
+    {
+      "label": "Partially Verified",
+      "min": 40,
+      "text": "Some of its details are supported, but its source or creator isn't verified."
+    },
+    {
+      "label": "Reliable with gaps",
+      "min": 60,
+      "text": "Well supported, with one or two parts of its story still unconfirmed."
+    },
+    {
+      "label": "Highly Reliable",
+      "min": 75,
+      "text": "Its source, provenance and details are backed by trusted records."
+    }
+  ]
+}

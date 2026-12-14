@@ -15,6 +15,7 @@
 //   src/partials/*.html     header, footer, drawer, viewer
 //   src/pages/*.html        one file per page (front matter + HTML)
 //   src/categories/*.json   one file per photo category -> /<slug>/
+//   src/credibility.json    the credibility labels, from which score each starts, and what they mean
 //   src/templates/*.html    page templates filled from data
 //   assets/                 copied as-is to dist/assets/
 
@@ -202,7 +203,28 @@ function readImageCopies() {
   return fs.existsSync(file) ? readJSON(file) : {};
 }
 
-function renderCategory(category, template, partials, copies) {
+// A photo's credibility for the viewer: its level (0 to 4), the score as shown, and the points.
+function credibilityData(photo, levels) {
+  if (!photo.credibility) return '';
+  const { label, score, points } = photo.credibility;
+  const level = levels.findIndex((l) => l.label === label);
+  if (level < 0) throw new Error(`Photo ${photo.id}: "${label}" is not a label in src/credibility.json`);
+  // 74.6 is below the 75 that the next label starts at, so it shows as 74 and not 75.
+  const highest = (levels[level + 1]?.min ?? 101) - 1;
+  return JSON.stringify({ level, score: Math.min(Math.round(score), highest), points });
+}
+
+// The bands on the "How we score" page, each as wide as its range of scores.
+const renderCredibilityBands = (levels) =>
+  levels
+    .map(({ label, min }, i) => {
+      const max = i + 1 < levels.length ? levels[i + 1].min - 1 : 100;
+      const width = i + 1 < levels.length ? levels[i + 1].min - min : 100 - min;
+      return `      <li class="score-band" style="flex-grow: ${width}">${escape(label)} <span class="score-band__range">${min}&ndash;${max}</span></li>`;
+    })
+    .join('\n');
+
+function renderCategory(category, template, partials, copies, levels) {
   const photos = category.photos.map((photo) => ({
     ...photo,
     tagList: (photo.tags || []).map((label) => ({ label, slug: slugify(label) })),
@@ -248,6 +270,7 @@ ${[
         sublocality: p.sublocality,
         'tags-display': p.tagList.map((t) => t.label).join(', '),
         description: p.description,
+        credibility: credibilityData(p, levels),
       };
       const attrs = Object.entries(data).map(([k, v]) => `data-${k}="${escape(v)}"`).join(' ');
       const size = copy ? ` width="${copy.width}" height="${copy.height}"` : '';
@@ -277,6 +300,8 @@ function build() {
     partials[path.basename(file, '.html')] = read(path.join(SRC, 'partials', file));
   }
   const env = { site, partials, layout };
+  const { levels } = readJSON(path.join(SRC, 'credibility.json'));
+  const credibilityBands = renderCredibilityBands(levels);
   const built = [];
 
   // Plain pages
@@ -286,8 +311,9 @@ function build() {
     const { data, body } = parseFrontMatter(read(path.join(SRC, 'pages', file)));
     if (data.audience === 'team' && !TEAM_PAGES) continue;
     const list = (value) => (value ? value.split(',').map((s) => s.trim()) : []);
-    // Page bodies may use {{ site.* }}, {{ base }} and {{{ icons.* }}} (the review page reads its settings this way).
-    const content = render(body, { site, base: BASE, icons: ICONS }, partials);
+    // Page bodies may use {{ site.* }}, {{ base }} and {{{ icons.* }}} (the review page reads its settings this way),
+    // and {{{ credibilityBands }}}.
+    const content = render(body, { site, base: BASE, icons: ICONS, credibilityBands }, partials);
     writePage(url, renderDocument(env, { ...data, url, styles: list(data.styles), scripts: list(data.scripts), content }));
     built.push(url);
   }
@@ -304,8 +330,8 @@ function build() {
       description: category.description,
       styles: ['gallery'],
       scripts: ['gallery'],
-      content: renderCategory(category, template, partials, copies),
-      afterPage: partials.viewer,
+      content: renderCategory(category, template, partials, copies, levels),
+      afterPage: render(partials.viewer, { credibilityLevels: JSON.stringify(levels) }, partials),
     }));
     built.push(url);
   }

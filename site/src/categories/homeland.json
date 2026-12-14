@@ -18,7 +18,17 @@
         "Fasha",
         "The expedition of Jenő Gróf Zichy"
       ],
-      "description": "An 1895 photograph from Bakhsan valley, Kabardino-Balkaria, featuring a Kabardian woman of Atazhukin, in her fasha (Circassian traditional costume), taken during the expedition of Jenő Gróf Zichy."
+      "description": "An 1895 photograph from Bakhsan valley, Kabardino-Balkaria, featuring a Kabardian woman of Atazhukin, in her fasha (Circassian traditional costume), taken during the expedition of Jenő Gróf Zichy.",
+      "credibility": {
+        "label": "Partially Verified",
+        "score": 47.32,
+        "points": {
+          "source": 10,
+          "provenance": 0,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 13,
@@ -34,7 +44,17 @@
         "tree veneration",
         "under tree gathering"
       ],
-      "description": "A painting showing a meeting under a tree. It was a tradition among Circassian people to hold their gatherings, meetings, and rituals under trees."
+      "description": "A painting showing a meeting under a tree. It was a tradition among Circassian people to hold their gatherings, meetings, and rituals under trees.",
+      "credibility": {
+        "label": "Partially Verified",
+        "score": 41.96,
+        "points": {
+          "source": 10,
+          "provenance": 0,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 14,
@@ -46,7 +66,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A full-length photo depicting the traditional costume of Circassian women."
+      "description": "A full-length photo depicting the traditional costume of Circassian women.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 75,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 7.5,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 18,
@@ -58,7 +88,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Hasan Khavpatchev playing on the traditional shychepshyne instrument, Zaramuk Qerdengushev, and standing, Qanshobi Batsezhev holding the traditional pkhechech instrument."
+      "description": "Hasan Khavpatchev playing on the traditional shychepshyne instrument, Zaramuk Qerdengushev, and standing, Qanshobi Batsezhev holding the traditional pkhechech instrument.",
+      "credibility": {
+        "label": "Partially Verified",
+        "score": 50,
+        "points": {
+          "source": 10,
+          "provenance": 0,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 19,
@@ -75,7 +115,17 @@
         "Goat mask",
         "Ajeghafe"
       ],
-      "description": "Ajeghafe is a traditional role played in festive occasions and rituals representing death, resurrection and fertility. The mask is displayed at the National Museum of the Republic of Adygea"
+      "description": "Ajeghafe is a traditional role played in festive occasions and rituals representing death, resurrection and fertility. The mask is displayed at the National Museum of the Republic of Adygea",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 42,
@@ -91,7 +141,17 @@
         "Students",
         "Young girls"
       ],
-      "description": "A photograph dating to 1913 - 1915 from Kabekhabl, Adygea, featuring Galim Shaov with students in Circassian traditional costume, the girls wearing necklaces. Some sources say the photograph is from Panazhikuay."
+      "description": "A photograph dating to 1913 - 1915 from Kabekhabl, Adygea, featuring Galim Shaov with students in Circassian traditional costume, the girls wearing necklaces. Some sources say the photograph is from Panazhikuay.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 45,
@@ -109,7 +169,17 @@
         "Ajeghafe",
         "Pumpkin mask"
       ],
-      "description": "Three Azheghafe masks, of which one (left) is made of pumpkin."
+      "description": "Three Azheghafe masks, of which one (left) is made of pumpkin.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 88,
@@ -121,7 +191,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Circassian traditional male costume (Tsai - Цей)"
+      "description": "Circassian traditional male costume (Tsai - Цей)",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 93,
@@ -133,7 +213,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "This painting dating to 1814, titled Frontier Guards shows Circassian prince on horseback selling two boys."
+      "description": "This painting dating to 1814, titled Frontier Guards shows Circassian prince on horseback selling two boys.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 135,
@@ -145,7 +235,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph featuring a Kabardian girl from the Northwest Caucasus in Circassian traditional costume, seated with her chin resting on her hand. The photograph is kept at the Museum of Ethnology, Vienna."
+      "description": "A photograph featuring a Kabardian girl from the Northwest Caucasus in Circassian traditional costume, seated with her chin resting on her hand. The photograph is kept at the Museum of Ethnology, Vienna.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 157,
@@ -157,7 +257,17 @@
       "locality": "Maykop",
       "sublocality": "",
       "tags": [],
-      "description": "Accessories displayed at the National Museum in Maykop, Adygea Republic."
+      "description": "Accessories displayed at the National Museum in Maykop, Adygea Republic.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 77.68,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 158,
@@ -169,7 +279,17 @@
       "locality": "Sochi",
       "sublocality": "Lazarevskoye",
       "tags": [],
-      "description": "From top to bottom, three boxwood knives from the collection of the Lazarevskoye Ethnographic Museum. The top two have solid pommels, and the third has a bone handle— the knives are used as tools for weaving on boards."
+      "description": "From top to bottom, three boxwood knives from the collection of the Lazarevskoye Ethnographic Museum. The top two have solid pommels, and the third has a bone handle— the knives are used as tools for weaving on boards.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 77.68,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 180,
@@ -181,7 +301,17 @@
       "locality": "Krasnogvardeysky District",
       "sublocality": "Ulap",
       "tags": [],
-      "description": "Rhyton with the Pegasus protome from burial mound 4 near the village of Ulyap displayed at the State Museum of Oriental Art, Moscow."
+      "description": "Rhyton with the Pegasus protome from burial mound 4 near the village of Ulyap displayed at the State Museum of Oriental Art, Moscow.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 181,
@@ -193,7 +323,17 @@
       "locality": "Krasnogvardeysky District",
       "sublocality": "Ulap",
       "tags": [],
-      "description": "Rhyton with the Pegasus protome from burial mound 4 near the village of Ulyap displayed at the State Museum of Oriental Art, Moscow."
+      "description": "Rhyton with the Pegasus protome from burial mound 4 near the village of Ulyap displayed at the State Museum of Oriental Art, Moscow.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 184,
@@ -205,7 +345,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A painting dating to 1793, taken during the Peter Simon Pallas's expedition to the Caucasus with Geissler who drew nature, people, animals, and plants."
+      "description": "A painting dating to 1793, taken during the Peter Simon Pallas's expedition to the Caucasus with Geissler who drew nature, people, animals, and plants.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 75.89,
+        "points": {
+          "source": 10,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 232,
@@ -217,7 +367,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph dating to 1870 - 1889 from Kabardino-Balkaria, featuring an elderly Kabardian man in the Circassian traditional male costume with a dagger at his belt, held at the Museum of Anthropology and Ethnography, St. Petersburg (Kunstkamera)."
+      "description": "A photograph dating to 1870 - 1889 from Kabardino-Balkaria, featuring an elderly Kabardian man in the Circassian traditional male costume with a dagger at his belt, held at the Museum of Anthropology and Ethnography, St. Petersburg (Kunstkamera).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 247,
@@ -229,7 +389,17 @@
       "locality": "Sochi",
       "sublocality": "Lazarevskoye",
       "tags": [],
-      "description": "A traditional female hat from Lazarevskoye, Sochi, Russia, with gold embroidery and a net of cords hung with coins, displayed at the Lazarevskoye Ethnographic Museum."
+      "description": "A traditional female hat from Lazarevskoye, Sochi, Russia, with gold embroidery and a net of cords hung with coins, displayed at the Lazarevskoye Ethnographic Museum.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 77.68,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 265,
@@ -243,7 +413,17 @@
       "tags": [
         "Album cover"
       ],
-      "description": "This is the cover of the album of photos that were taken during the first Circassian charity evening in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "This is the cover of the album of photos that were taken during the first Circassian charity evening in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 266,
@@ -257,7 +437,17 @@
       "tags": [
         "event program"
       ],
-      "description": "The program of the Circassian charity evening in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "The program of the Circassian charity evening in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 267,
@@ -269,7 +459,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 268,
@@ -281,7 +481,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 270,
@@ -293,7 +503,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 271,
@@ -305,7 +525,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 272,
@@ -317,7 +547,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 273,
@@ -329,7 +569,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 274,
@@ -341,7 +591,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 275,
@@ -353,7 +613,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 276,
@@ -365,7 +635,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 277,
@@ -377,7 +657,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "Sultan Dovlet-Girey, author of the theatrical production \"Kunchuk's Attack\". Dovlet-Girey was one of the participants in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 278,
@@ -389,7 +679,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 279,
@@ -401,7 +701,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 280,
@@ -413,7 +723,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 281,
@@ -425,7 +745,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River."
+      "description": "A participant in the first Circassian charity evening held in Ekaterinodar. The event was organized in response to the devastating floods that struck the Kuban region in January 1908, causing extensive damage to numerous Adyghe villages beyond the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 282,
@@ -437,7 +767,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified is Fatima Sheretlukova (standing, first from left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River."
+      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified is Fatima Sheretlukova (standing, first from left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 283,
@@ -449,7 +789,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified are Sultan Sovlet-Girey (standing, sixth from left) and Fatima Sheretlukova (standing, fifth from left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River."
+      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified are Sultan Sovlet-Girey (standing, sixth from left) and Fatima Sheretlukova (standing, fifth from left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 284,
@@ -461,7 +811,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified are Sultan Sovlet-Girey (standing, third from left) and Fatima Sheretlukova (standing, fifth from left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River."
+      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified are Sultan Sovlet-Girey (standing, third from left) and Fatima Sheretlukova (standing, fifth from left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 285,
@@ -473,7 +833,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified are Sultan Sovlet-Girey (standing, far right) and Fatima Sheretlukova (seated, far left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River."
+      "description": "Participants in the first Circassian charity evening held in Ekaterinodar. Among those identified are Sultan Sovlet-Girey (standing, far right) and Fatima Sheretlukova (seated, far left). The event was organized to provide relief following the devastating floods of January 1908, which caused extensive damage to numerous Adyghe villages across the Kuban River.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 293,
@@ -485,7 +855,17 @@
       "locality": "Tuapse",
       "sublocality": "",
       "tags": [],
-      "description": "A traditional Circassian female hat of the low form, with gold thread embroidery and a net of cords hung with coins, displayed at the Tuapse Museum of History and Local Lore."
+      "description": "A traditional Circassian female hat of the low form, with gold thread embroidery and a net of cords hung with coins, displayed at the Tuapse Museum of History and Local Lore.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 77.68,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 308,
@@ -497,7 +877,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1908 photograph from Krasnodar, Russia, featuring Fatima Natyrbova (Sheretlukova) (1890-1983) in Circassian traditional costume. She took part in the Circassian charity evening in Ekaterinodar (Krasnodar city) in 1908, where she was introduced to her future husband Kutchuk Natyrbov, and they married in 1909. In 1919 they moved to the Ottoman Empire, where she established the Circassian Woman Committee and helped refugees. In 1923 she moved to the USA with her husband, four children and two sisters, and continued her activism for the Circassians until she passed away."
+      "description": "A 1908 photograph from Krasnodar, Russia, featuring Fatima Natyrbova (Sheretlukova) (1890-1983) in Circassian traditional costume. She took part in the Circassian charity evening in Ekaterinodar (Krasnodar city) in 1908, where she was introduced to her future husband Kutchuk Natyrbov, and they married in 1909. In 1919 they moved to the Ottoman Empire, where she established the Circassian Woman Committee and helped refugees. In 1923 she moved to the USA with her husband, four children and two sisters, and continued her activism for the Circassians until she passed away.",
+      "credibility": {
+        "label": "Partially Verified",
+        "score": 47.32,
+        "points": {
+          "source": 10,
+          "provenance": 0,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 309,
@@ -509,7 +899,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "The Circassian traditional costume that Fatima Natyrbova (Sheretlukova) wore at the Circassian charity evening in Ekaterinodar (Krasnodar city), shown with a veil on a dress form."
+      "description": "The Circassian traditional costume that Fatima Natyrbova (Sheretlukova) wore at the Circassian charity evening in Ekaterinodar (Krasnodar city), shown with a veil on a dress form.",
+      "credibility": {
+        "label": "Partially Verified",
+        "score": 44.64,
+        "points": {
+          "source": 10,
+          "provenance": 0,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 339,
@@ -521,7 +921,17 @@
       "locality": "",
       "sublocality": "Kislovodsk",
       "tags": [],
-      "description": "A 1910 photograph by Grigory Raev from Kislovodsk, Russia, featuring Djezu Dzhereshtieva, a Kabardian girl in Circassian traditional costume. Her surname belongs to a Karachay and Balkar family, a branch of which joined the noble class of Kabarda."
+      "description": "A 1910 photograph by Grigory Raev from Kislovodsk, Russia, featuring Djezu Dzhereshtieva, a Kabardian girl in Circassian traditional costume. Her surname belongs to a Karachay and Balkar family, a branch of which joined the noble class of Kabarda.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 393,
@@ -535,7 +945,17 @@
       "tags": [
         "Dagger"
       ],
-      "description": "A 1908 photograph by Semyon Afanasyevich Shavlovsky from the first Circassian charity evening in Ekaterinodar (Krasnodar city), Russia, featuring four actors in Circassian warrior costumes, one of them Sultan Dovlet-Girey (1875-1918). Sultan Dovlet-Girey was the author of the theatrical production Kunchuk's Attack, staged at the evening. The evening was held on 18 January 1908; a second evening followed in 1914, after the Xasa (the Circassian association) was established there, and an album was made for each evening. The photograph is held at the National Museum of Adygea."
+      "description": "A 1908 photograph by Semyon Afanasyevich Shavlovsky from the first Circassian charity evening in Ekaterinodar (Krasnodar city), Russia, featuring four actors in Circassian warrior costumes, one of them Sultan Dovlet-Girey (1875-1918). Sultan Dovlet-Girey was the author of the theatrical production Kunchuk's Attack, staged at the evening. The evening was held on 18 January 1908; a second evening followed in 1914, after the Xasa (the Circassian association) was established there, and an album was made for each evening. The photograph is held at the National Museum of Adygea.",
+      "credibility": {
+        "label": "Reliable with gaps",
+        "score": 64.29,
+        "points": {
+          "source": 10,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 409,
@@ -547,7 +967,17 @@
       "locality": "Takhtamukaysky District",
       "sublocality": "Shendzhy",
       "tags": [],
-      "description": "A photograph from Shendzhy, Adygea, featuring the brothers Medjid and Guecheshau Kyrymetovitch Bekukh as young boys in Circassian traditional male costume. The photograph is kept at the National Museum of the Republic of Adygea."
+      "description": "A photograph from Shendzhy, Adygea, featuring the brothers Medjid and Guecheshau Kyrymetovitch Bekukh as young boys in Circassian traditional male costume. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 410,
@@ -559,7 +989,17 @@
       "locality": "Maykop",
       "sublocality": "",
       "tags": [],
-      "description": "An early 20th-century photograph from Maykop, Adygea, featuring two young women, thought to be the daughters of Tembot Shovgenov, with their cousin (seated, right), taken at the studio of M.M. Ambrazhevich. The photograph is kept at the National Museum of the Republic of Adygea."
+      "description": "An early 20th-century photograph from Maykop, Adygea, featuring two young women, thought to be the daughters of Tembot Shovgenov, with their cousin (seated, right), taken at the studio of M.M. Ambrazhevich. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 412,
@@ -571,7 +1011,17 @@
       "locality": "Maykop",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from Maykop, Adygea, featuring Nashkhue and Fatimat Kadhukov, one seated with a fan and the other standing beside a stand. The photograph is kept at the National Museum of the Republic of Adygea."
+      "description": "A photograph from Maykop, Adygea, featuring Nashkhue and Fatimat Kadhukov, one seated with a fan and the other standing beside a stand. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 422,
@@ -583,7 +1033,17 @@
       "locality": "",
       "sublocality": "Inzhich-Chukun",
       "tags": [],
-      "description": "An 1890 photograph by Dmitri Ivanovich Yermakov from Loovsko-Zelenchuksky (Inzhich-Chukun), Karachay-Cherkessia, showing the Abazin village founded by the aristocratic Loov family. Its houses have the characteristic chimneys over wall-mounted fireplaces, made of wattle and clay. From the collection of Denis Beletsky."
+      "description": "An 1890 photograph by Dmitri Ivanovich Yermakov from Loovsko-Zelenchuksky (Inzhich-Chukun), Karachay-Cherkessia, showing the Abazin village founded by the aristocratic Loov family. Its houses have the characteristic chimneys over wall-mounted fireplaces, made of wattle and clay. From the collection of Denis Beletsky.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 432,
@@ -597,7 +1057,17 @@
       "tags": [
         "Mustache"
       ],
-      "description": "Pshemakho Tamashevich Kotsev (1884-1962) was Prime Minister of the Mountainous Republic of the Northern Caucasus between 1918 and 1919."
+      "description": "Pshemakho Tamashevich Kotsev (1884-1962) was Prime Minister of the Mountainous Republic of the Northern Caucasus between 1918 and 1919.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 434,
@@ -611,7 +1081,17 @@
       "tags": [
         "Mustache"
       ],
-      "description": "Sketches by Eugene Lanceray, dating to 1919, titled For the Opening of the Council of the Republic of the Union of Mountain Peoples, showing participants in the congress of the parliament of the Mountain Republic on 20-25 January 1919, among them Pshemakho Tamashevich Kotsev (1884-1962, left), Najmuddin Gotsinsky and Rashid-Khan Kaplanov. The drawing is displayed at the Dagestan Museum of Fine Arts named after P.S. Gamzatova."
+      "description": "Sketches by Eugene Lanceray, dating to 1919, titled For the Opening of the Council of the Republic of the Union of Mountain Peoples, showing participants in the congress of the parliament of the Mountain Republic on 20-25 January 1919, among them Pshemakho Tamashevich Kotsev (1884-1962, left), Najmuddin Gotsinsky and Rashid-Khan Kaplanov. The drawing is displayed at the Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 461,
@@ -623,7 +1103,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1905 postcard showing Circassian fighters from the village of Bzhegakay, Adygea, preparing to be mobilised to the east to join the Russo-Japanese War. The photograph, by L. Goldenberg, is thought to have been taken in Ekaterinodar (Krasnodar city)."
+      "description": "A 1905 postcard showing Circassian fighters from the village of Bzhegakay, Adygea, preparing to be mobilised to the east to join the Russo-Japanese War. The photograph, by L. Goldenberg, is thought to have been taken in Ekaterinodar (Krasnodar city).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 464,
@@ -635,7 +1125,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph featuring Nazir Adilgeriovich Katkhanov (1891-1928) in Circassian traditional male costume."
+      "description": "A 20th-century photograph featuring Nazir Adilgeriovich Katkhanov (1891-1928) in Circassian traditional male costume.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 466,
@@ -647,7 +1147,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1920 photograph from Kabardino-Balkaria featuring Nazir Adilgeriovich Katkhanov (1891-1928, third from the left), Sergei Kirov and Bital Edikovich Kalmikov (fifth from the left), seated with four other men at a table with papers."
+      "description": "A 1920 photograph from Kabardino-Balkaria featuring Nazir Adilgeriovich Katkhanov (1891-1928, third from the left), Sergei Kirov and Bital Edikovich Kalmikov (fifth from the left), seated with four other men at a table with papers.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 467,
@@ -659,7 +1169,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1920 personal card of the People's Commissariat of Internal Affairs of the RSFSR for Nazir Adilgeriovich Katkhanov, filled in by hand in Nalchik, recording him as a member of the Executive Committee of the Kabardian region, elected in 1920."
+      "description": "A 1920 personal card of the People's Commissariat of Internal Affairs of the RSFSR for Nazir Adilgeriovich Katkhanov, filled in by hand in Nalchik, recording him as a member of the Executive Committee of the Kabardian region, elected in 1920.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 468,
@@ -671,7 +1191,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century mandate of the Kabarda Regional Executive Committee confirming that Nazir Adilgeriovich Katkhanov, a member of its Presidium, was a member of the Land Commission preparing material to establish the borders of the Kabardian region, with a deciding vote."
+      "description": "A 20th-century mandate of the Kabarda Regional Executive Committee confirming that Nazir Adilgeriovich Katkhanov, a member of its Presidium, was a member of the Land Commission preparing material to establish the borders of the Kabardian region, with a deciding vote.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 469,
@@ -683,7 +1213,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1991 decision of the Executive Committee of the Nalchik City Council of People's Deputies to place a memorial plaque, for the 100th anniversary of Nazir Adilgeriovich Katkhanov's birth, on house No. 6 on Kabardinskaya Street in Nalchik, where he lived. The plaque was to read: \"Katkhanov Nazir Adilgerievich (1891-1928), an active participant in the revolution, the civil war and socialist construction in Kabardino-Balkaria, lived in this house.\""
+      "description": "A 1991 decision of the Executive Committee of the Nalchik City Council of People's Deputies to place a memorial plaque, for the 100th anniversary of Nazir Adilgeriovich Katkhanov's birth, on house No. 6 on Kabardinskaya Street in Nalchik, where he lived. The plaque was to read: \"Katkhanov Nazir Adilgerievich (1891-1928), an active participant in the revolution, the civil war and socialist construction in Kabardino-Balkaria, lived in this house.\"",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 528,
@@ -695,7 +1235,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from the second Circassian charity evening, held in Ekaterinodar (Krasnodar city), Russia, on 2 January 1914, featuring a large group of participants in Circassian traditional costume, with Batyrbek Bekmurazovich Shardanov fifth from left in the first row (He was among the founding members of the Circassian Mutual Aid Association), and Sultan Dovlet-Girey fourth from the left in the middle row."
+      "description": "A photograph from the second Circassian charity evening, held in Ekaterinodar (Krasnodar city), Russia, on 2 January 1914, featuring a large group of participants in Circassian traditional costume, with Batyrbek Bekmurazovich Shardanov fifth from left in the first row (He was among the founding members of the Circassian Mutual Aid Association), and Sultan Dovlet-Girey fourth from the left in the middle row.",
+      "credibility": {
+        "label": "Weak",
+        "score": 33.04,
+        "points": {
+          "source": 0,
+          "provenance": 0,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 553,
@@ -707,7 +1257,17 @@
       "locality": "Nalchik",
       "sublocality": "",
       "tags": [],
-      "description": "A Circassian costume of the Kabardian Cavalry Regiment, with a belt and a riding whip, displayed at the National Museum of Nalchik, Kabardino-Balkaria."
+      "description": "A Circassian costume of the Kabardian Cavalry Regiment, with a belt and a riding whip, displayed at the National Museum of Nalchik, Kabardino-Balkaria.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 554,
@@ -719,7 +1279,17 @@
       "locality": "Nalchik",
       "sublocality": "",
       "tags": [],
-      "description": "A poster of the February Revolution of 1917, showing a soldier raising a rifle with a bayonet against a red background, displayed at the National Museum of Nalchik, Kabardino-Balkaria."
+      "description": "A poster of the February Revolution of 1917, showing a soldier raising a rifle with a bayonet against a red background, displayed at the National Museum of Nalchik, Kabardino-Balkaria.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 555,
@@ -731,7 +1301,17 @@
       "locality": "Nalchik",
       "sublocality": "",
       "tags": [],
-      "description": "A display at the National Museum of Nalchik, Kabardino-Balkaria, on the February Revolution of 1917, with the manifesto of the Russian Social Democratic Labour Party, newspapers and photographs. A label notes that in March 1917 the Kabardian peasantry rose against the princes and the Provisional Government, taking back the pastures and lands seized from them after the Zolskoye uprising."
+      "description": "A display at the National Museum of Nalchik, Kabardino-Balkaria, on the February Revolution of 1917, with the manifesto of the Russian Social Democratic Labour Party, newspapers and photographs. A label notes that in March 1917 the Kabardian peasantry rose against the princes and the Provisional Government, taking back the pastures and lands seized from them after the Zolskoye uprising.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 556,
@@ -743,7 +1323,17 @@
       "locality": "Nalchik",
       "sublocality": "",
       "tags": [],
-      "description": "A display case at the National Museum of Nalchik, Kabardino-Balkaria, with Russian orders of 1914-1917, among them the Soldier's St George Cross and the Orders of St Anne, St Stanislaus and St Vladimir, World War I badges of Germany, Austria-Hungary and Turkey, a sabre and wartime magazines."
+      "description": "A display case at the National Museum of Nalchik, Kabardino-Balkaria, with Russian orders of 1914-1917, among them the Soldier's St George Cross and the Orders of St Anne, St Stanislaus and St Vladimir, World War I badges of Germany, Austria-Hungary and Turkey, a sabre and wartime magazines.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 557,
@@ -755,7 +1345,17 @@
       "locality": "Nalchik",
       "sublocality": "",
       "tags": [],
-      "description": "A poster at the National Museum of Nalchik, Kabardino-Balkaria, titled Kabarda and Balkaria during World War I, 1914-1917, with a photograph of soldiers moving artillery along a mountain road on the Turkish front in 1914 and a quotation from Lenin."
+      "description": "A poster at the National Museum of Nalchik, Kabardino-Balkaria, titled Kabarda and Balkaria during World War I, 1914-1917, with a photograph of soldiers moving artillery along a mountain road on the Turkish front in 1914 and a quotation from Lenin.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 558,
@@ -767,7 +1367,17 @@
       "locality": "Nalchik",
       "sublocality": "",
       "tags": [],
-      "description": "A display at the National Museum of Nalchik, Kabardino-Balkaria, on the outbreak of World War I, with 1914 issues of the newspaper Terskaya Zhizn, a photograph of trenches on the Caucasian front in 1914, and a portrait of Captain 1st Rank Mikhail Borisovich Cherkassky, rear admiral and chief of staff of the Baltic Fleet in 1917."
+      "description": "A display at the National Museum of Nalchik, Kabardino-Balkaria, on the outbreak of World War I, with 1914 issues of the newspaper Terskaya Zhizn, a photograph of trenches on the Caucasian front in 1914, and a portrait of Captain 1st Rank Mikhail Borisovich Cherkassky, rear admiral and chief of staff of the Baltic Fleet in 1917.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 560,
@@ -779,7 +1389,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Sultan Aslambekovich Sosnaliyev (1942-2008) was a Soviet Army officer who served in the Soviet air force for 29 years and retired in 1990 as a colonel; this photograph shows him as a young officer. He became head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the War in Abkhazia began he went there with a group of Kabardian volunteers on 15 August 1992. He was appointed head of staff of the Gudauta-based State Committee of Defence and was one of the planners of the Battle of Gagra. Appointed minister of defence in April 1993 and later given the rank of Major General, he planned the July and September Sukhumi offensives with Sergei Dbar, and on 24-25 March 1994 led the last operation of the war, the capture of the village of Lata in the Kodori Valley. He was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "Sultan Aslambekovich Sosnaliyev (1942-2008) was a Soviet Army officer who served in the Soviet air force for 29 years and retired in 1990 as a colonel; this photograph shows him as a young officer. He became head of the military department of the newly formed Confederation of Mountain Peoples of the Caucasus, and after the War in Abkhazia began he went there with a group of Kabardian volunteers on 15 August 1992. He was appointed head of staff of the Gudauta-based State Committee of Defence and was one of the planners of the Battle of Gagra. Appointed minister of defence in April 1993 and later given the rank of Major General, he planned the July and September Sukhumi offensives with Sergei Dbar, and on 24-25 March 1994 led the last operation of the war, the capture of the village of Lata in the Kodori Valley. He was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 561,
@@ -791,7 +1411,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1992 photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev with two other men in camouflage uniform at a table with maps. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A 1992 photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev with two other men in camouflage uniform at a table with maps. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 562,
@@ -803,7 +1433,17 @@
       "locality": "",
       "sublocality": "Lykhny",
       "tags": [],
-      "description": "A 1992 photograph from Lykhny, Abkhazia, featuring Vladimir Arshba, Isa Arsamikov, Sultan Sosnaliyev and David Pilia in camouflage uniform in front of a crowd. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A 1992 photograph from Lykhny, Abkhazia, featuring Vladimir Arshba, Isa Arsamikov, Sultan Sosnaliyev and David Pilia in camouflage uniform in front of a crowd. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 563,
@@ -815,7 +1455,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1994 photograph from Sukhum, Abkhazia, featuring Mussa Daurov, Sultan Sosnaliyev and Inver (Beck) Terzi-oglu. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A 1994 photograph from Sukhum, Abkhazia, featuring Mussa Daurov, Sultan Sosnaliyev and Inver (Beck) Terzi-oglu. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 564,
@@ -827,7 +1477,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from Abkhazia featuring Sultan Sosnaliyev and Vladislav Ardzinba with three other men, among them a priest and an officer in uniform, standing at a table laid with food. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A photograph from Abkhazia featuring Sultan Sosnaliyev and Vladislav Ardzinba with three other men, among them a priest and an officer in uniform, standing at a table laid with food. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 565,
@@ -839,7 +1499,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from Sukhum, Abkhazia, featuring Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev talking across a table with microphones. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A photograph from Sukhum, Abkhazia, featuring Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev talking across a table with microphones. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 566,
@@ -851,7 +1521,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from Sukhum, Abkhazia, featuring Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev, one of them wearing an order on a red ribbon. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A photograph from Sukhum, Abkhazia, featuring Vladislav Ardzinba and Sultan Aslambekovich Sosnaliyev, one of them wearing an order on a red ribbon. Sultan Aslambekovich Sosnaliyev (1942-2008), a Soviet air force officer, went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 567,
@@ -863,7 +1543,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from Sukhum, Abkhazia, featuring Sultan Aslambekovich Sosnaliyev (1942-2008) in a general's uniform at his desk, with the flag of Abkhazia. He went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A photograph from Sukhum, Abkhazia, featuring Sultan Aslambekovich Sosnaliyev (1942-2008) in a general's uniform at his desk, with the flag of Abkhazia. He went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 568,
@@ -875,7 +1565,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev (1942-2008) speaking at a microphone. He went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev (1942-2008) speaking at a microphone. He went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 569,
@@ -887,7 +1587,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev (1942-2008) in military uniform with his wife, Lyubov Nicolaevna Tkhaichuk. He was a Soviet air force officer who went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007)."
+      "description": "A photograph from Abkhazia featuring Sultan Aslambekovich Sosnaliyev (1942-2008) in military uniform with his wife, Lyubov Nicolaevna Tkhaichuk. He was a Soviet air force officer who went to Abkhazia with a group of Kabardian volunteers in August 1992 and was twice Minister of Defence of Abkhazia (1993-1996 and 2005-2007).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 572,
@@ -899,7 +1609,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A map drawn by Augustus Petermann, dating to 1854, titled Map to Illustrate Professor Max Müller's \"Suggestions\" for the Assistance of Officers in Learning the Languages of the Seat of War in the East, showing the languages spoken from Central Europe to the Caucasus, including Circassia. It is kept in the University of Chicago Map Collection."
+      "description": "A map drawn by Augustus Petermann, dating to 1854, titled Map to Illustrate Professor Max Müller's \"Suggestions\" for the Assistance of Officers in Learning the Languages of the Seat of War in the East, showing the languages spoken from Central Europe to the Caucasus, including Circassia. It is kept in the University of Chicago Map Collection.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 573,
@@ -913,7 +1633,17 @@
       "tags": [
         "profile"
       ],
-      "description": "An 1890 photograph by Alexander Karl Engel from Pyatigorsk, Russia, featuring Kasaev, a Kabardian prince, in Circassian traditional male costume, seated in profile. The photograph is kept at the Museum of Anthropology and Ethnography (MAE No. 1403-78)."
+      "description": "An 1890 photograph by Alexander Karl Engel from Pyatigorsk, Russia, featuring Kasaev, a Kabardian prince, in Circassian traditional male costume, seated in profile. The photograph is kept at the Museum of Anthropology and Ethnography (MAE No. 1403-78).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 92.86,
+        "points": {
+          "source": 25,
+          "provenance": 15,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 574,
@@ -927,7 +1657,17 @@
       "tags": [
         "profile"
       ],
-      "description": "An 1890 photograph by Alexander Karl Engel from Pyatigorsk, Russia, featuring Kasaev, a Kabardian prince, in Circassian traditional male costume, seated in profile with his dagger. The photograph is kept at the Museum of Anthropology and Ethnography (MAE No. 1403-79)."
+      "description": "An 1890 photograph by Alexander Karl Engel from Pyatigorsk, Russia, featuring Kasaev, a Kabardian prince, in Circassian traditional male costume, seated in profile with his dagger. The photograph is kept at the Museum of Anthropology and Ethnography (MAE No. 1403-79).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 92.86,
+        "points": {
+          "source": 25,
+          "provenance": 15,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 582,
@@ -939,7 +1679,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph dating approximately to 1880 - 1891, from Karachay-Cherkessia, featuring Umar Zalimkhanovich Mekerov (1847-1891) in Circassian traditional male costume, seated with a cane and a dagger. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war."
+      "description": "A photograph dating approximately to 1880 - 1891, from Karachay-Cherkessia, featuring Umar Zalimkhanovich Mekerov (1847-1891) in Circassian traditional male costume, seated with a cane and a dagger. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 583,
@@ -951,7 +1701,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph dating approximately to 1880 - 1891, from Karachay-Cherkessia, featuring Umar Zalimkhanovich Mekerov (1847-1891) in Circassian traditional male costume with shoulder straps and a dagger, wearing an embroidered cap. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war."
+      "description": "A photograph dating approximately to 1880 - 1891, from Karachay-Cherkessia, featuring Umar Zalimkhanovich Mekerov (1847-1891) in Circassian traditional male costume with shoulder straps and a dagger, wearing an embroidered cap. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 584,
@@ -963,7 +1723,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A bust of Umar Zalimkhanovich Mekerov (1847-1891) on a stone plinth in Elburgan, Karachay-Cherkessia. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war."
+      "description": "A bust of Umar Zalimkhanovich Mekerov (1847-1891) on a stone plinth in Elburgan, Karachay-Cherkessia. He negotiated to save the residents of his home village, Biberdovo, from deportation in the Russo-Circassian war.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 585,
@@ -975,7 +1745,17 @@
       "locality": "Abazinsky District",
       "sublocality": "Elburgan (Biberdovsky aul)",
       "tags": [],
-      "description": "A 1910 photograph from Biberdovo village (Elburgan), Karachay-Cherkessia, showing the house of Umar Mekerov, with its tall chimneys and a group of people standing in front of it."
+      "description": "A 1910 photograph from Biberdovo village (Elburgan), Karachay-Cherkessia, showing the house of Umar Mekerov, with its tall chimneys and a group of people standing in front of it.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 587,
@@ -987,7 +1767,17 @@
       "locality": "Abazinsky District",
       "sublocality": "Elburgan (Biberdovsky aul)",
       "tags": [],
-      "description": "A postcard from around 1890 showing Biberdovo village (Elburgan), Kuban region, now in Karachay-Cherkessia, the hometown of Umar Mekerov, who negotiated to save its residents from deportation in the Russo-Circassian war."
+      "description": "A postcard from around 1890 showing Biberdovo village (Elburgan), Kuban region, now in Karachay-Cherkessia, the hometown of Umar Mekerov, who negotiated to save its residents from deportation in the Russo-Circassian war.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 626,
@@ -999,7 +1789,17 @@
       "locality": "Tuapse",
       "sublocality": "",
       "tags": [],
-      "description": "A 1912 photograph from Tuapse, Russia, showing part of a Shapsugh wedding rite, in which a rider tries to stay on his horse as long as he can while young people try to bring him down, both sides fighting with long sticks. The photograph is kept at the Russian Museum of Ethnography."
+      "description": "A 1912 photograph from Tuapse, Russia, showing part of a Shapsugh wedding rite, in which a rider tries to stay on his horse as long as he can while young people try to bring him down, both sides fighting with long sticks. The photograph is kept at the Russian Museum of Ethnography.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 628,
@@ -1011,7 +1811,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1925 photograph from Kabarda (Kabardino-Balkaria), featuring a Circassian girl in profile, wearing an old-style Circassian dress with long attached sleeves. It was taken during the expedition of Yevgeniy Shilling."
+      "description": "A 1925 photograph from Kabarda (Kabardino-Balkaria), featuring a Circassian girl in profile, wearing an old-style Circassian dress with long attached sleeves. It was taken during the expedition of Yevgeniy Shilling.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 91.96,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 654,
@@ -1023,7 +1833,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Adygea featuring the Bzhegakov sisters, two women in sai (Circassian traditional costume), with two girls. The photograph is kept at the National Museum of the Republic of Adygea."
+      "description": "A 20th-century photograph from Adygea featuring the Bzhegakov sisters, two women in sai (Circassian traditional costume), with two girls. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 671,
@@ -1035,7 +1855,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "An 1870 engraving by Morice after a drawing by Vasily Vereshchagin (1842-1904), showing the head of an Abkhazian man with a shaved crown and a long lock of hair at the side. The drawing comes from Vereshchagin's travels in Transcaucasia in 1864-1865, and the engraving was published again in 1877 and 1885, without the original signature and with side notes. Abkhazian hairstyles were a military sign of Abkhazian men, showing their readiness to fulfil their military duty, and also marked the independent social status of the man who wore them."
+      "description": "An 1870 engraving by Morice after a drawing by Vasily Vereshchagin (1842-1904), showing the head of an Abkhazian man with a shaved crown and a long lock of hair at the side. The drawing comes from Vereshchagin's travels in Transcaucasia in 1864-1865, and the engraving was published again in 1877 and 1885, without the original signature and with side notes. Abkhazian hairstyles were a military sign of Abkhazian men, showing their readiness to fulfil their military duty, and also marked the independent social status of the man who wore them.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 679,
@@ -1047,7 +1877,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1930 photograph from Adygea, featuring two sisters of the Khadzhimukov family, the one seated on the left in Circassian traditional female costume."
+      "description": "A 1930 photograph from Adygea, featuring two sisters of the Khadzhimukov family, the one seated on the left in Circassian traditional female costume.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 699,
@@ -1059,7 +1899,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph dating to 1870 - 1886, taken by George Kennan in Abkhazia, featuring an Afro-Abkhazian man in Circassian traditional male costume, seated and holding a dagger."
+      "description": "A photograph dating to 1870 - 1886, taken by George Kennan in Abkhazia, featuring an Afro-Abkhazian man in Circassian traditional male costume, seated and holding a dagger.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 701,
@@ -1071,7 +1921,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century newspaper photograph from Abkhazia, featuring (left to right) Nutsa Abash, Shamil Chanba and Tsiba Chanba, three Afro-Abkhazian children. The caption, datelined Sukhimi, describes them as part of a community working on a collective farm in the Ochemchir district of the Abkhazian Autonomous Soviet Republic."
+      "description": "A 20th-century newspaper photograph from Abkhazia, featuring (left to right) Nutsa Abash, Shamil Chanba and Tsiba Chanba, three Afro-Abkhazian children. The caption, datelined Sukhimi, describes them as part of a community working on a collective farm in the Ochemchir district of the Abkhazian Autonomous Soviet Republic.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 713,
@@ -1083,7 +1943,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A painting by Ilya Repin, dating to 1888, titled Portrait of a Kabardian Prince, showing a bearded man in Circassian traditional male costume with a brown hood over his head. The painting was made in Sukhum (Sukhumi) and is called Abkhaz in some unofficial sources, as the sitter was probably Abkhazian; the archive uses its official title."
+      "description": "A painting by Ilya Repin, dating to 1888, titled Portrait of a Kabardian Prince, showing a bearded man in Circassian traditional male costume with a brown hood over his head. The painting was made in Sukhum (Sukhumi) and is called Abkhaz in some unofficial sources, as the sitter was probably Abkhazian; the archive uses its official title.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 89.29,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 7.5,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 715,
@@ -1095,7 +1965,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1926 photograph from Krasnodar, Russia, showing Circassian women at a literacy class of the Adyge Soviet Party School, seated at tables with several adults standing at the back. It was a Soviet literacy school in Krasnodar for the education of Circassian female students."
+      "description": "A 1926 photograph from Krasnodar, Russia, showing Circassian women at a literacy class of the Adyge Soviet Party School, seated at tables with several adults standing at the back. It was a Soviet literacy school in Krasnodar for the education of Circassian female students.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 730,
@@ -1107,7 +1987,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1931 photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974) with a group of musicians: standing, Qazi Mamysh, Syzhazhe Qylshykue and Shogen Asaad; seated, Qaziev Bilal, Kuratse Kashirgova, Tabukhava K., Khazhkhuzheva Kh. and Amshokov Mukhtar. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR. In November 1931 she took part in the first Kabardino-Balkarian Regional Olympiad of Arts of Mountain Peoples, and the photograph also shows the traditional musicians Qazi Mamysh, Syzhazhe Qylshykue and Shogen Asaad."
+      "description": "A 1931 photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974) with a group of musicians: standing, Qazi Mamysh, Syzhazhe Qylshykue and Shogen Asaad; seated, Qaziev Bilal, Kuratse Kashirgova, Tabukhava K., Khazhkhuzheva Kh. and Amshokov Mukhtar. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR. In November 1931 she took part in the first Kabardino-Balkarian Regional Olympiad of Arts of Mountain Peoples, and the photograph also shows the traditional musicians Qazi Mamysh, Syzhazhe Qylshykue and Shogen Asaad.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 731,
@@ -1119,7 +2009,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974), seated on the right with an accordion, with A. Isakov and T. Ashurov playing a drum and a flute. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR."
+      "description": "A 20th-century photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974), seated on the right with an accordion, with A. Isakov and T. Ashurov playing a drum and a flute. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 734,
@@ -1131,7 +2031,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1949 photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974), seated in the middle, and A. Pokrovsky, standing in the middle, in a group with the Song and Dance Ensemble, several of the women in Circassian traditional costume. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR."
+      "description": "A 1949 photograph from Kabardino-Balkaria, featuring Kuratse Kashirgova (1899-1974), seated in the middle, and A. Pokrovsky, standing in the middle, in a group with the Song and Dance Ensemble, several of the women in Circassian traditional costume. Kuratse Kashirgova was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 735,
@@ -1143,7 +2053,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Kuratse Kashirgova (1899-1974) was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR. This 20th-century photograph shows her standing in a long dark dress with a lace shawl over her head."
+      "description": "Kuratse Kashirgova (1899-1974) was a Kabardian Soviet accordionist and choreographer, People's Artist of the RSFSR. This 20th-century photograph shows her standing in a long dark dress with a lace shawl over her head.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 752,
@@ -1155,7 +2075,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A painting by Alexander Orlowski, dating to 1828, titled Cherkess on a Grey Horse, showing a Circassian horseman in a helmet, with a bow and quiver, on a dappled grey horse, with two riders behind him, seen here in a photograph on a glass negative. National Museum in Krakow, Object number: MNK XX-k-2009."
+      "description": "A painting by Alexander Orlowski, dating to 1828, titled Cherkess on a Grey Horse, showing a Circassian horseman in a helmet, with a bow and quiver, on a dappled grey horse, with two riders behind him, seen here in a photograph on a glass negative. National Museum in Krakow, Object number: MNK XX-k-2009.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 754,
@@ -1167,7 +2097,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A painting dating to 1816, titled Circassian on a Horse, showing a Circassian horseman with a lance, a round shield and a bow, on a rearing grey horse."
+      "description": "A painting dating to 1816, titled Circassian on a Horse, showing a Circassian horseman with a lance, a round shield and a bow, on a rearing grey horse.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 756,
@@ -1179,7 +2119,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A painting by Alexander Orlowski, dating to 1814, titled Caucasian Horseman, showing a rider in a white hood and a fur cloak on a grey horse, in a mountain landscape. Dagestan Museum of Fine Arts named after P.S. Gamzatova."
+      "description": "A painting by Alexander Orlowski, dating to 1814, titled Caucasian Horseman, showing a rider in a white hood and a fur cloak on a grey horse, in a mountain landscape. Dagestan Museum of Fine Arts named after P.S. Gamzatova.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 87.5,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 771,
@@ -1191,7 +2141,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A drawing by Franz Krüger, dating to 1857, titled Circassian Cavalryman, showing studies of a Circassian horseman in chain mail, with details of his head, weapons and harness. It is also known as Tscherkesse. It may have been one of Krüger's last unfinished studies, but the original sketches for it could date back to his last trip in 1851. State Museum of Berlin."
+      "description": "A drawing by Franz Krüger, dating to 1857, titled Circassian Cavalryman, showing studies of a Circassian horseman in chain mail, with details of his head, weapons and harness. It is also known as Tscherkesse. It may have been one of Krüger's last unfinished studies, but the original sketches for it could date back to his last trip in 1851. State Museum of Berlin.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 777,
@@ -1203,7 +2163,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A coloured lithograph dating to 1799 - 1801, titled A Grandee of Circassia, showing two Circassian men, one (left) in a mail hood with a whip, bow and a sword, the other in a fur cloak leaning on a staff. It is probably a copy of the original lithograph, and it is also known as Circassian Prince and Commoner. British Museum."
+      "description": "A coloured lithograph dating to 1799 - 1801, titled A Grandee of Circassia, showing two Circassian men, one (left) in a mail hood with a whip, bow and a sword, the other in a fur cloak leaning on a staff. It is probably a copy of the original lithograph, and it is also known as Circassian Prince and Commoner. British Museum.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 778,
@@ -1215,7 +2185,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A lithograph dating to 1799 - 1802, titled Noble Circassian and Princess, showing a Circassian nobleman (right) smoking a long pipe and a princess (left) in Circassian traditional costume, held at the British Museum, London."
+      "description": "A lithograph dating to 1799 - 1802, titled Noble Circassian and Princess, showing a Circassian nobleman (right) smoking a long pipe and a princess (left) in Circassian traditional costume, held at the British Museum, London.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 779,
@@ -1227,7 +2207,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A lithograph dating to 1799 - 1803, titled Circassian on Horseback, showing a Circassian rider in chain mail with a bow and a red quiver on a white horse, held at the British Museum."
+      "description": "A lithograph dating to 1799 - 1803, titled Circassian on Horseback, showing a Circassian rider in chain mail with a bow and a red quiver on a white horse, held at the British Museum.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 789,
@@ -1239,7 +2229,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1910 photograph by Alexander Alexandrovich Miller from Adygea, featuring two Bzhedug girls in Circassian traditional costume and a boy holding a dagger. The source gives the place only as the Kuban region. It is held at the Russian Ethnographic Museum, Saint Petersburg."
+      "description": "A 1910 photograph by Alexander Alexandrovich Miller from Adygea, featuring two Bzhedug girls in Circassian traditional costume and a boy holding a dagger. The source gives the place only as the Kuban region. It is held at the Russian Ethnographic Museum, Saint Petersburg.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 791,
@@ -1251,7 +2251,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1910 photograph from Karachay-Cherkessia, featuring two men and three women in Circassian traditional costume in a garden, the men armed with sabres, daggers and rifles, held at the Russian Ethnographic Museum, Saint Petersburg."
+      "description": "A 1910 photograph from Karachay-Cherkessia, featuring two men and three women in Circassian traditional costume in a garden, the men armed with sabres, daggers and rifles, held at the Russian Ethnographic Museum, Saint Petersburg.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 793,
@@ -1263,7 +2273,17 @@
       "locality": "Terek",
       "sublocality": "",
       "tags": [],
-      "description": "A 1906 photograph from the villages of Kudenetovo and Misostovo, Terek, Kabardino-Balkaria, showing a group of Kabardian men, most in Circassian traditional male costume with daggers, standing in front of a house with a tiled roof."
+      "description": "A 1906 photograph from the villages of Kudenetovo and Misostovo, Terek, Kabardino-Balkaria, showing a group of Kabardian men, most in Circassian traditional male costume with daggers, standing in front of a house with a tiled roof.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 800,
@@ -1275,7 +2295,17 @@
       "locality": "Sochi",
       "sublocality": "Krasnaya Polyana",
       "tags": [],
-      "description": "A painting by Franz Roubaud, dating to around 1900, titled The End of the Caucasian War (or Reading the Manifesto on the End of the Caucasian War), showing Grand Duke Mikhail Nikolaevich reading a manifesto to Russian troops and local leaders. It depicts the end of the final military engagement of the Caucasian War, the Battle of Qbaada (or Kbaade), at present-day Krasnaya Polyana on 21 May 1864, signalling the end of the conflict and the annexation of Circassia by the Russian Empire. In April 2020 the Brussels antique art salon Au fil du temps SA put the painting up for sale."
+      "description": "A painting by Franz Roubaud, dating to around 1900, titled The End of the Caucasian War (or Reading the Manifesto on the End of the Caucasian War), showing Grand Duke Mikhail Nikolaevich reading a manifesto to Russian troops and local leaders. It depicts the end of the final military engagement of the Caucasian War, the Battle of Qbaada (or Kbaade), at present-day Krasnaya Polyana on 21 May 1864, signalling the end of the conflict and the annexation of Circassia by the Russian Empire. In April 2020 the Brussels antique art salon Au fil du temps SA put the painting up for sale.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 78.57,
+        "points": {
+          "source": 10,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 806,
@@ -1287,7 +2317,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "Two 19th-century pkhechech or pkhetsech (a Circassian musical instrument), each made of wooden plates on a handle carved with symbols, from Adygea, displayed at the National Museum of the Republic of Adygea."
+      "description": "Two 19th-century pkhechech or pkhetsech (a Circassian musical instrument), each made of wooden plates on a handle carved with symbols, from Adygea, displayed at the National Museum of the Republic of Adygea.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 821,
@@ -1299,7 +2339,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A sketch by Sir George Hayter, dating to 1827, titled Banditti of Kurdistan Assisting Georgians in Surprising and Carrying off Circassian Women, held at the Yale Center for British Art, New Haven."
+      "description": "A sketch by Sir George Hayter, dating to 1827, titled Banditti of Kurdistan Assisting Georgians in Surprising and Carrying off Circassian Women, held at the Yale Center for British Art, New Haven.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 856,
@@ -1311,7 +2361,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 19th-century photograph from Karachay-Cherkessia, featuring Tatlustan Tabulov (1879-1956), first standing from the left and holding a primer, with seven other men in Circassian traditional male costume. He was the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on the Circassian and Abazin languages, and the first professional Abazin-speaking writer. He fought for the enlightenment of his people and for their acquisition of a written language, literature and culture."
+      "description": "A 19th-century photograph from Karachay-Cherkessia, featuring Tatlustan Tabulov (1879-1956), first standing from the left and holding a primer, with seven other men in Circassian traditional male costume. He was the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on the Circassian and Abazin languages, and the first professional Abazin-speaking writer. He fought for the enlightenment of his people and for their acquisition of a written language, literature and culture.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 857,
@@ -1323,7 +2383,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century portrait of Tatlustan Tabulov (1879-1956) in Circassian traditional male costume. He was the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on the Circassian and Abazin languages, and the first professional Abazin-speaking writer. He fought for the enlightenment of his people and for their acquisition of a written language, literature and culture."
+      "description": "A 20th-century portrait of Tatlustan Tabulov (1879-1956) in Circassian traditional male costume. He was the pioneer of Abazin literature, the first collector of national folklore, the author of the first letters and textbooks on the Circassian and Abazin languages, and the first professional Abazin-speaking writer. He fought for the enlightenment of his people and for their acquisition of a written language, literature and culture.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 859,
@@ -1335,7 +2405,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph showing a woman weaving a cattail mat on an upright loom beside a house, held at the National Museum of Armenia. Cattail was the main material for mats. The mats varied in colour, either by dyeing the cattail with natural and artificial dyes or by drying it: dried in the sun it turned yellow, dried in a dark, dry place it turned green, and placed directly on the riverbed it turned black."
+      "description": "A 20th-century photograph showing a woman weaving a cattail mat on an upright loom beside a house, held at the National Museum of Armenia. Cattail was the main material for mats. The mats varied in colour, either by dyeing the cattail with natural and artificial dyes or by drying it: dried in the sun it turned yellow, dried in a dark, dry place it turned green, and placed directly on the riverbed it turned black.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 77.68,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 860,
@@ -1347,7 +2427,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 21st-century photograph showing cattail mats hung on a wall and laid on a wooden bench, with a loom for weaving them on the left. The oldest mat found in the North Caucasus is from the Nalchik burial mound, dating back to the Maikop culture period (3rd-2nd millennia BC)."
+      "description": "A 21st-century photograph showing cattail mats hung on a wall and laid on a wooden bench, with a loom for weaving them on the left. The oldest mat found in the North Caucasus is from the Nalchik burial mound, dating back to the Maikop culture period (3rd-2nd millennia BC).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 77.68,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 9.4,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 863,
@@ -1359,7 +2449,17 @@
       "locality": "Bakhsan",
       "sublocality": "Nizhny Kurkuzhin",
       "tags": [],
-      "description": "A 1938 photograph from Nizhny Kurkuzhin, Bakhsan, Kabardino-Balkaria, showing the Kabardian broodmare Sholokh, born in 1928, of the village's collective farm, held by a man."
+      "description": "A 1938 photograph from Nizhny Kurkuzhin, Bakhsan, Kabardino-Balkaria, showing the Kabardian broodmare Sholokh, born in 1928, of the village's collective farm, held by a man.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 895,
@@ -1373,7 +2473,17 @@
       "tags": [
         "Headband"
       ],
-      "description": "A 1939 photograph from Abkhazia, featuring an elderly Abkhazian man with a beard, wearing an Abkhazian traditional headband."
+      "description": "A 1939 photograph from Abkhazia, featuring an elderly Abkhazian man with a beard, wearing an Abkhazian traditional headband.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 898,
@@ -1390,7 +2500,17 @@
         "plowshare and a hammer",
         "neckless"
       ],
-      "description": "A 1927 photograph from Hakurynehebl, Adygea, showing residents of the village performing the Chapshe, a Circassian healing ritual, for 15-year-old rider Talib Kubov, who broke his leg during a race. Talib Khataovich Kubov lies in the bed; seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov, and standing on the right is the \"Dae\", a young woman who cares for the patient until recovery, Khadjikhan Shalikhovna Meretukova. When a person fell sick, people would visit, play music, sing and play games in a merry atmosphere, believing it helps the sick recover quickly and shows respect and hospitality to Sozeresh, the lord of sickness and health. On the ground in front of the bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival."
+      "description": "A 1927 photograph from Hakurynehebl, Adygea, showing residents of the village performing the Chapshe, a Circassian healing ritual, for 15-year-old rider Talib Kubov, who broke his leg during a race. Talib Khataovich Kubov lies in the bed; seated on a chair at the head of the bed on the left is the bonesetter Makhmud Azashikov, and standing on the right is the \"Dae\", a young woman who cares for the patient until recovery, Khadjikhan Shalikhovna Meretukova. When a person fell sick, people would visit, play music, sing and play games in a merry atmosphere, believing it helps the sick recover quickly and shows respect and hospitality to Sozeresh, the lord of sickness and health. On the ground in front of the bed lie a plowshare and a hammer; every visitor was required to strike the plowshare with the hammer upon arrival.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 900,
@@ -1402,7 +2522,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph dating to 1920 - 1930, from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with family members, with an accordion at their feet. She was an Abazin accordionist."
+      "description": "A photograph dating to 1920 - 1930, from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with family members, with an accordion at their feet. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 901,
@@ -1414,7 +2544,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1930 photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) (left) and her husband Kaplan Dzyba (right). She was an Abazin accordionist."
+      "description": "A 1930 photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) (left) and her husband Kaplan Dzyba (right). She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 902,
@@ -1426,7 +2566,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) in Circassian traditional costume, standing beside an accordion placed on a chair. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) in Circassian traditional costume, standing beside an accordion placed on a chair. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 903,
@@ -1438,7 +2588,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) playing the accordion while her son Georgy Dzyba dances in front of her, both in Circassian traditional costume. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) playing the accordion while her son Georgy Dzyba dances in front of her, both in Circassian traditional costume. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 904,
@@ -1450,7 +2610,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) playing the accordion on stage (left), with two men in Circassian traditional costume, one dancing and one holding a drum. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) playing the accordion on stage (left), with two men in Circassian traditional costume, one dancing and one holding a drum. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 906,
@@ -1462,7 +2632,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) holding an accordion in the centre of a large outdoor group of men and women in costume. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) holding an accordion in the centre of a large outdoor group of men and women in costume. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 907,
@@ -1474,7 +2654,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1950 photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989), fourth from the left in the seated row, playing the accordion with an ensemble of men and women in Circassian traditional costume. She was an Abazin accordionist."
+      "description": "A 1950 photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989), fourth from the left in the seated row, playing the accordion with an ensemble of men and women in Circassian traditional costume. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 908,
@@ -1486,7 +2676,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with an accordion in a field beside a bus, with a young man, a young woman and a small child. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with an accordion in a field beside a bus, with a young man, a young woman and a small child. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 909,
@@ -1498,7 +2698,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) in Circassian traditional costume, playing the accordion outdoors. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) in Circassian traditional costume, playing the accordion outdoors. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 910,
@@ -1510,7 +2720,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) seated and playing the accordion while five women clap and dance in a room with posters and documents on the walls. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) seated and playing the accordion while five women clap and dance in a room with posters and documents on the walls. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 911,
@@ -1522,7 +2742,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) seated and playing the accordion. She was an Abazin accordionist."
+      "description": "A 20th-century photograph from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) seated and playing the accordion. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 912,
@@ -1534,7 +2764,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph dating to 1980 - 1989, from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with her granddaughter. She was an Abazin accordionist."
+      "description": "A photograph dating to 1980 - 1989, from Karachay-Cherkessia, featuring Zuli Dzhambotovna Yerizheva (1912-1989) with her granddaughter. She was an Abazin accordionist.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 913,
@@ -1546,7 +2786,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A memorial plaque on the house of Zuli Dzhambotovna Yerizheva (1912-1989) in Psyzh, Karachay-Cherkessia. The plaque reads that she lived in this house and was the accompanist of the Karachay-Cherkess State Song and Dance Ensemble, and the first highland woman in Karachay-Cherkessia to be named Honoured Artist of the Russian Federation."
+      "description": "A memorial plaque on the house of Zuli Dzhambotovna Yerizheva (1912-1989) in Psyzh, Karachay-Cherkessia. The plaque reads that she lived in this house and was the accompanist of the Karachay-Cherkess State Song and Dance Ensemble, and the first highland woman in Karachay-Cherkessia to be named Honoured Artist of the Russian Federation.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 85.71,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 980,
@@ -1558,7 +2808,17 @@
       "locality": "Takhtamukaysky District",
       "sublocality": "Starobzhegokay",
       "tags": [],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Circassian girl in Circassian traditional costume, taken by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The text at the top of the photograph stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection. The photograph is part of the photographic and ethnographic collections of the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Circassian girl in Circassian traditional costume, taken by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. The text at the top of the photograph stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection. The photograph is part of the photographic and ethnographic collections of the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 981,
@@ -1570,7 +2830,17 @@
       "locality": "Krasnogvardeysky District",
       "sublocality": "Bzhedugkhabl",
       "tags": [],
-      "description": "An ethnographic photograph dating to the 1920s from Bzhedugkhabl, Adygea, showing a group of women holding hands in a circle under trees during a sacred dance in honor of the thunder deity Shyble (Шыблэ)."
+      "description": "An ethnographic photograph dating to the 1920s from Bzhedugkhabl, Adygea, showing a group of women holding hands in a circle under trees during a sacred dance in honor of the thunder deity Shyble (Шыблэ).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 994,
@@ -1582,7 +2852,17 @@
       "locality": "Krasnogvardeysky District",
       "sublocality": "Ulap",
       "tags": [],
-      "description": "A photograph from around 1890, from Ulap, Adygea, featuring Lyubov Edygovna Dokshokova, (née Shekhova), from the village, in Circassian traditional costume, held at the National Museum of the Republic of Adygea."
+      "description": "A photograph from around 1890, from Ulap, Adygea, featuring Lyubov Edygovna Dokshokova, (née Shekhova), from the village, in Circassian traditional costume, held at the National Museum of the Republic of Adygea.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1003,
@@ -1594,7 +2874,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 19th-century photograph from Kabardino-Balkaria featuring a young Kabardian woman in a tall decorated hat and veil, shown with the back of the card, stamped as part of the collection of Nikolai Sergeyevich Stromilov."
+      "description": "A 19th-century photograph from Kabardino-Balkaria featuring a young Kabardian woman in a tall decorated hat and veil, shown with the back of the card, stamped as part of the collection of Nikolai Sergeyevich Stromilov.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1004,
@@ -1606,7 +2896,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 19th-century studio photograph by Dmitry Ivanovich Yermakov, featuring a young Kabardian girl in Circassian traditional costume, in profile. The photograph may have been taken in Yermakov's own studio in Tbilisi."
+      "description": "A 19th-century studio photograph by Dmitry Ivanovich Yermakov, featuring a young Kabardian girl in Circassian traditional costume, in profile. The photograph may have been taken in Yermakov's own studio in Tbilisi.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1009,
@@ -1618,7 +2918,17 @@
       "locality": "Teuchezhsky District",
       "sublocality": "Tugurgoi",
       "tags": [],
-      "description": "A 1909 photograph from Tugurgoi, Adygea, showing a wedding in the village, with an older man and women in Circassian traditional costume and white veils. The series was rescued and compiled for the public by the archival historian and collector Boris Nikolaevich Ustinov."
+      "description": "A 1909 photograph from Tugurgoi, Adygea, showing a wedding in the village, with an older man and women in Circassian traditional costume and white veils. The series was rescued and compiled for the public by the archival historian and collector Boris Nikolaevich Ustinov.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1012,
@@ -1630,7 +2940,17 @@
       "locality": "Teuchezhsky District",
       "sublocality": "Tugurgoi",
       "tags": [],
-      "description": "A 1909 photograph from Tugurgoi, Adygea, showing wedding guests, women in Circassian traditional costume and white veils and men beside a horse-drawn carriage. The series was rescued and compiled for the public by the archival historian and collector Boris Nikolaevich Ustinov. The photograph is listed among the collections of the E.D. Felitsyn Krasnodar State Historical and Archaeological Museum-Reserve."
+      "description": "A 1909 photograph from Tugurgoi, Adygea, showing wedding guests, women in Circassian traditional costume and white veils and men beside a horse-drawn carriage. The series was rescued and compiled for the public by the archival historian and collector Boris Nikolaevich Ustinov. The photograph is listed among the collections of the E.D. Felitsyn Krasnodar State Historical and Archaeological Museum-Reserve.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1016,
@@ -1642,7 +2962,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph dating to 1935 - 1936 from Adygea, featuring a man and a woman of the Nalmes Ensemble dancing in a dance circle (Dzhegu) to an accordion (pshine). The ensemble was officially organized in 1936. Its early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev."
+      "description": "A photograph dating to 1935 - 1936 from Adygea, featuring a man and a woman of the Nalmes Ensemble dancing in a dance circle (Dzhegu) to an accordion (pshine). The ensemble was officially organized in 1936. Its early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1017,
@@ -1654,7 +2984,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev, with an accordion (pshine) player among the men."
+      "description": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev, with an accordion (pshine) player among the men.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1018,
@@ -1666,7 +3006,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev."
+      "description": "A 1930s photograph from Adygea, featuring the Nalmes Ensemble, officially organized in 1936, whose early repertoire was collected and transcribed by the artistic director Shaban Kubov and the composer Abdul Bedzhashev.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 80.36,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1036,
@@ -1680,7 +3030,17 @@
       "tags": [
         "long smoking pipe"
       ],
-      "description": "A page from an 1854 publication showing two wood engravings by R. Tucker, titled Circassians and A Circassian Family, with an article headed The Circassians."
+      "description": "A page from an 1854 publication showing two wood engravings by R. Tucker, titled Circassians and A Circassian Family, with an article headed The Circassians.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 11.2,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1058,
@@ -1694,7 +3054,17 @@
       "tags": [
         "St. George Cross"
       ],
-      "description": "A photograph dating to 1861 - 1865 from Abkhazia, titled Types of the Caucasus. Tsebelda residents, featuring four armed Abkhazian highlanders, wearing medals (St. George Cross), three standing and one seated. Some sources indicate that they were members of the native militia fighting alongside the imperial troops. The photograph is preserved in the State Historical Museum, Moscow. Inventory: И VI 14252."
+      "description": "A photograph dating to 1861 - 1865 from Abkhazia, titled Types of the Caucasus. Tsebelda residents, featuring four armed Abkhazian highlanders, wearing medals (St. George Cross), three standing and one seated. Some sources indicate that they were members of the native militia fighting alongside the imperial troops. The photograph is preserved in the State Historical Museum, Moscow. Inventory: И VI 14252.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1065,
@@ -1708,7 +3078,17 @@
       "tags": [
         "(Э.О.Р.М. И. АЛ. III. 1913)"
       ],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in a traditional embroidered hat with a tassel. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in a traditional embroidered hat with a tassel. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1066,
@@ -1722,7 +3102,17 @@
       "tags": [
         "(Э.О.Р.М. И. АЛ. III. 1913)"
       ],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in a traditional embroidered hat with a tassel. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in a traditional embroidered hat with a tassel. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1067,
@@ -1736,7 +3126,17 @@
       "tags": [
         "(Э.О.Р.М. И. АЛ. III. 1913)"
       ],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in the traditional female costume with a long white veil, taken by Alexander A. Miller during his expedition to the Circassian (Adyghe) people of the Kuban region. The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in the traditional female costume with a long white veil, taken by Alexander A. Miller during his expedition to the Circassian (Adyghe) people of the Kuban region. The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1068,
@@ -1750,7 +3150,17 @@
       "tags": [
         "(Э.О.Р.М. И. АЛ. III. 1913)"
       ],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in the Circassian traditional costume with a white veil, taken by Alexander A. Miller during his expedition to the Circassian (Adyghe) people of the Kuban region. The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in the Circassian traditional costume with a white veil, taken by Alexander A. Miller during his expedition to the Circassian (Adyghe) people of the Kuban region. The photo is part of the photographic and ethnographic collections stored at the Russian Ethnographic Museum (Российский этнографический музей) in St. Petersburg, Russia. The mirror text at the top of the photo goes for Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1069,
@@ -1764,7 +3174,17 @@
       "tags": [
         "(Э.О.Р.М. И. АЛ. III. 1913)"
       ],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in Circassian traditional costume, standing in a field. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in Circassian traditional costume, standing in a field. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1070,
@@ -1778,7 +3198,17 @@
       "tags": [
         "(Э.О.Р.М. И. АЛ. III. 1913)"
       ],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in profile, wearing a traditional embroidered hat. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a young Bzhedug girl in profile, wearing a traditional embroidered hat. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1071,
@@ -1792,7 +3222,17 @@
       "tags": [
         "(Э.О.Р.М. И. АЛ. III. 1913)"
       ],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman seated between two men under a tree, in Circassian traditional costumes. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman seated between two men under a tree, in Circassian traditional costumes. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia. The mirror text at the top of the photograph, “Э.О.Р.М.И.АЛ.III.1913”, stands for the Ethnographic Department of the Russian Museum of Emperor Alexander III, stamped in 1913 when the photo plate was formally indexed into the collection.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1072,
@@ -1804,7 +3244,17 @@
       "locality": "Takhtamukaysky District",
       "sublocality": "Starobzhegokay",
       "tags": [],
-      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman in a black lace headscarf. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia."
+      "description": "A 1910 photograph from Starobzhegokay, Adygea, featuring a Bzhedug woman in a black lace headscarf. The photograph was taken in 1910 by the Russian archaeologist and ethnographer Alexander A. Miller during his expedition to the Adyghe (Circassian) people of the Kuban region. It is part of the photographic and ethnographic collections of the Russian Museum of Ethnography in St. Petersburg, Russia.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
     },
     {
       "id": 1078,
@@ -1816,7 +3266,17 @@
       "locality": "Maykop",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from around 1870, from Maykop, Adygea, featuring an Abzakh girl in Circassian traditional costume, taken by the photographer A. S. Starzhevsky. The photograph belongs to an archival collection preserved at the D.N. Anuchin Research Institute and Museum of Anthropology of Lomonosov Moscow State University. The collection was originally brought together by the Caucasian researcher E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879."
+      "description": "A photograph from around 1870, from Maykop, Adygea, featuring an Abzakh girl in Circassian traditional costume, taken by the photographer A. S. Starzhevsky. The photograph belongs to an archival collection preserved at the D.N. Anuchin Research Institute and Museum of Anthropology of Lomonosov Moscow State University. The collection was originally brought together by the Caucasian researcher E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1112,
@@ -1831,7 +3291,17 @@
         "(Э.О.Р.М. И. АЛ. III. 1913)",
         "saddle"
       ],
-      "description": "A photograph dating to 1870 - 1890, showing Khimsad Loov, an Abazin girl from the Loov family, standing beside a saddle. It was taken by the photographer Dmitry Ivanovich Yermakov in Kumsko-Loovsky Aul (present-day Krasny Vostok, Karachay-Cherkessia) and is officially registered under master negative plate № 3502. Decades later, the glass negative was acquired by archaeologist and ethnographer Alexander Alexandrovich Miller during his regional field expeditions, leading to its formal indexing and top-stamping into the Ethnographic Department of the Russian Museum of Emperor Alexander III in 1913. Today, this foundational visual record is preserved within the permanent national collections of the Russian Museum of Ethnography in St. Petersburg."
+      "description": "A photograph dating to 1870 - 1890, showing Khimsad Loov, an Abazin girl from the Loov family, standing beside a saddle. It was taken by the photographer Dmitry Ivanovich Yermakov in Kumsko-Loovsky Aul (present-day Krasny Vostok, Karachay-Cherkessia) and is officially registered under master negative plate № 3502. Decades later, the glass negative was acquired by archaeologist and ethnographer Alexander Alexandrovich Miller during his regional field expeditions, leading to its formal indexing and top-stamping into the Ethnographic Department of the Russian Museum of Emperor Alexander III in 1913. Today, this foundational visual record is preserved within the permanent national collections of the Russian Museum of Ethnography in St. Petersburg.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1114,
@@ -1843,7 +3313,17 @@
       "locality": "Malokarachayevsky District",
       "sublocality": "Krasny Vostok",
       "tags": [],
-      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse in front of a thatched house. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg."
+      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse in front of a thatched house. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1118,
@@ -1855,7 +3335,17 @@
       "locality": "Takhtamukaysky District",
       "sublocality": "Pseytuk",
       "tags": [],
-      "description": "A 20th-century photograph featuring Sasa Sagidovna Khurum from Pseytuk, Adygea, in Circassian traditional festive costume with long split sleeves, taken at the Bolshoi Theatre in Moscow for the anniversary of the October Revolution. The split sleeves represent an ancient tradition, hanging loosely from the shoulder rather than serving as the modern open-front pendants. The costume was a handcrafted family heirloom, lost during a wartime evacuation."
+      "description": "A 20th-century photograph featuring Sasa Sagidovna Khurum from Pseytuk, Adygea, in Circassian traditional festive costume with long split sleeves, taken at the Bolshoi Theatre in Moscow for the anniversary of the October Revolution. The split sleeves represent an ancient tradition, hanging loosely from the shoulder rather than serving as the modern open-front pendants. The costume was a handcrafted family heirloom, lost during a wartime evacuation.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1119,
@@ -1867,7 +3357,17 @@
       "locality": "Teuchezhsky District",
       "sublocality": "Pshikuykhabl",
       "tags": [],
-      "description": "A photograph from late 19th or early 20th century (circa 1890s–1910s), featuring Murat Khadzhokov (Hadzhoque) from Pshikuykhabl, Adygea, on horseback in Circassian traditional male costume with a sword and dagger."
+      "description": "A photograph from late 19th or early 20th century (circa 1890s–1910s), featuring Murat Khadzhokov (Hadzhoque) from Pshikuykhabl, Adygea, on horseback in Circassian traditional male costume with a sword and dagger.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1122,
@@ -1879,7 +3379,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A World War I photograph featuring officers and riders of the Abkhaz Hundred, a volunteer cavalry unit formed in 1914 as the 4th squadron of the Circassian Cavalry Regiment in the Caucasian Native Cavalry Division (\"Wild Division\"), including Colonel Georgy Merchul."
+      "description": "A World War I photograph featuring officers and riders of the Abkhaz Hundred, a volunteer cavalry unit formed in 1914 as the 4th squadron of the Circassian Cavalry Regiment in the Caucasian Native Cavalry Division (\"Wild Division\"), including Colonel Georgy Merchul.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1125,
@@ -1891,7 +3401,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A 1911 photograph from Krasnodar, Russia, featuring Batyrbek Shardanov (sitting in the middle in a dark western suit), Mikhail Pavlovich Babych and Sultan Devlet-Girey among the Circassians of the Kuban Oblast. Batyrbek Bekmurazovich Shardanov (1860–1937) was a Circassian (Kabardian) nobleman, civil engineer, public intellectual and philanthropist, and the first Kabardian railway engineer in the Russian Empire. The photograph is kept at the National Museum of the Republic of Adygea."
+      "description": "A 1911 photograph from Krasnodar, Russia, featuring Batyrbek Shardanov (sitting in the middle in a dark western suit), Mikhail Pavlovich Babych and Sultan Devlet-Girey among the Circassians of the Kuban Oblast. Batyrbek Bekmurazovich Shardanov (1860–1937) was a Circassian (Kabardian) nobleman, civil engineer, public intellectual and philanthropist, and the first Kabardian railway engineer in the Russian Empire. The photograph is kept at the National Museum of the Republic of Adygea.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1161,
@@ -1903,7 +3423,17 @@
       "locality": "Malokarachayevsky District",
       "sublocality": "Krasny Vostok",
       "tags": [],
-      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse, with children standing by the house on the left. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. Some sources say this print was part of the album of J. Guthrie Watson (c. 1850–1913), an English traveller and member of the Conservative Club in London, who appears to have been a former military officer. In 1889 he journeyed across the Russian Empire, including Circassia in the North Caucasus, and on his return to England published the photo-album A Journey Across Russia. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London."
+      "description": "A photograph dating to 1871 - 1890 from Loovsky aul (Krasny Vostok), Karachay-Cherkessia, featuring Hadji-Khan Dzhandarov and a female companion seated together on a horse, with children standing by the house on the left. Loovsky aul was an Abaza settlement in the Kuban Oblast of the Russian Empire. The photograph, catalogued as number 3504, was taken by Dmitry Ivanovich Yermakov. Original prints and negatives from this ethnographic series are preserved in the permanent collections of the ROSPHOTO State Museum and Exhibition Centre in Saint Petersburg. Some sources say this print was part of the album of J. Guthrie Watson (c. 1850–1913), an English traveller and member of the Conservative Club in London, who appears to have been a former military officer. In 1889 he journeyed across the Russian Empire, including Circassia in the North Caucasus, and on his return to England published the photo-album A Journey Across Russia. It is not certain how many of the views in this album were photographed by Watson himself. In 1899 he exhibited a collection of photographs at the Anthropological Institute in London.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100,
+        "points": {
+          "source": 25,
+          "provenance": 20,
+          "details": 15,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1200,
@@ -1915,7 +3445,17 @@
       "locality": "",
       "sublocality": "",
       "tags": [],
-      "description": "A photograph from the 1870s from Abkhazia, featuring a group of armed Abkhazian men with daggers, swords and rifles, kept at the Russian Ethnographic Museum, Saint Petersburg."
+      "description": "A photograph from the 1870s from Abkhazia, featuring a group of armed Abkhazian men with daggers, swords and rifles, kept at the Russian Ethnographic Museum, Saint Petersburg.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 10
+        }
+      }
     },
     {
       "id": 1205,
@@ -1927,7 +3467,465 @@
       "locality": "",
       "sublocality": "Aibgha",
       "tags": [],
-      "description": "A photograph from the early 1860s, from Aibgha, Abkhazia, featuring two Abkhazian men from the Aibga (Aibgha) mountain community in the upper Psou River gorge. The Aibga community was one of the last mountain societies in the region to resist Russian Imperial forces, holding out until May 1864 before its population was largely displaced or exiled."
+      "description": "A photograph from the early 1860s, from Aibgha, Abkhazia, featuring two Abkhazian men from the Aibga (Aibgha) mountain community in the upper Psou River gorge. The Aibga community was one of the last mountain societies in the region to resist Russian Imperial forces, holding out until May 1864 before its population was largely displaced or exiled.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 75.89,
+        "points": {
+          "source": 25,
+          "provenance": 10,
+          "details": 13.1,
+          "integrity": 5
+        }
+      }
+    },
+    {
+      "id": 1207,
+      "title": "Djezu Dzhereshtieva",
+      "image": "https://cdn.txyde.com/03_Root_Final/1207_RUS_20th_Djezu+Dzhereshtieva.jpg",
+      "year": "20th",
+      "country": "Russia",
+      "region": "Stavropol",
+      "locality": "",
+      "sublocality": "Kislovodsk",
+      "tags": [],
+      "description": "A 1910 postcard by the photographer Grigory Raev from Kislovodsk, Russia, featuring Djezu Dzhereshtieva, a Kabardian girl, in profile, wearing the Circassian traditional costume with long embroidered sleeves. Her surname belongs to a Karachay and Balkar family, a branch of which joined the noble class of Kabarda.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1221,
+      "title": "North Zelenchuksky Church",
+      "image": "https://cdn.txyde.com/03_Root_Final/1221_KChR_11+th_North+Zelenchuksky+Church.jpg",
+      "year": "11 th",
+      "country": "Karachay-Cherkessia",
+      "region": "",
+      "locality": "Zelenchuksky District",
+      "sublocality": "Nizhny Arkhyz",
+      "tags": [],
+      "description": "A 1935 photograph from Nizhny Arkhyz, Karachay-Cherkessia, showing the overgrown stone ruins of the medieval North Zelenchuksky Church in the Bolshoy Zelenchuk River valley, before its modern restoration. The glass-plate negative is attributed to the ethnographer Erna Vladimirovna Zibert and is kept at the Museum of Anthropology and Ethnography, Saint Petersburg (MAE No. И 1345-33).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 90.18
+      }
+    },
+    {
+      "id": 1222,
+      "title": "North Zelenchuksky Church",
+      "image": "https://cdn.txyde.com/03_Root_Final/1222_KChR_11+th_North+Zelenchuksky+Church.jpg",
+      "year": "11 th",
+      "country": "Karachay-Cherkessia",
+      "region": "",
+      "locality": "Zelenchuksky District",
+      "sublocality": "Nizhny Arkhyz",
+      "tags": [],
+      "description": "A 1989 photograph by I. Kozhevnikov from Nizhny Arkhyz, Karachay-Cherkessia, showing members of a Silk Road expedition visiting the medieval North Zelenchuksky Church, with scaffolding along its walls. It was taken on 29 May 1989 and is catalogued as СГМЗ ОФ 26639/12.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32
+      }
+    },
+    {
+      "id": 1235,
+      "title": "Pursuit of the Circassians",
+      "image": "https://cdn.txyde.com/03_Root_Final/1235_nAn_19th_Pursuit+of+the+Circassians.jpg",
+      "year": "19th",
+      "country": "",
+      "region": "",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A watercolour by Pavel Petrovich Svinin (1787–1839), dating to the 1820s, titled Pursuit of the Circassians, showing a Circassian rider in a burka (felt cloak) leaping on horseback from a cliff toward the water, with armed Cossacks in pursuit on the ridge above. It is a generalized frontier scene of the early Russo-Caucasian War, from Svinin's visual album Travels Across Russia, kept at the State Historical Museum, Moscow.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64
+      }
+    },
+    {
+      "id": 1236,
+      "title": "Circassian Musician",
+      "image": "https://cdn.txyde.com/03_Root_Final/1236_nAn_19th_Circassian+Musician.jpg",
+      "year": "19th",
+      "country": "",
+      "region": "",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A watercolour by Pavel Petrovich Svinin (1787–1839), dating to the 1820s, titled Circassian Musician, showing a seated musician in blue playing a kind of arched harp (pshinadykuakua) among armed companions, with a saddled horse nearby. It comes from Svinin's visual album Travels Across Russia, kept at the State Historical Museum, Moscow.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64
+      }
+    },
+    {
+      "id": 1248,
+      "title": "Magomet Derev",
+      "image": "https://cdn.txyde.com/03_Root_Final/1248_ADG_19th_Magomet+Derev.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Koshekhablsky District",
+      "sublocality": "Blechepsin",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Magomet Derev, a 33-year-old Kabardian man from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), seated in the Circassian traditional male costume with a sword and a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9584).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1249,
+      "title": "Misost Derev",
+      "image": "https://cdn.txyde.com/03_Root_Final/1249_ADG_19th_Misost+Derev.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Koshekhablsky District",
+      "sublocality": "Blechepsin",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Misost Derev, an eight-year-old Kabardian boy from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), standing beside a chair in the Circassian traditional male costume with a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9582).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1250,
+      "title": "Magomet Kunyzhev",
+      "image": "https://cdn.txyde.com/03_Root_Final/1250_ADG_19th_Magomet+Kunyzhev.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Koshekhablsky District",
+      "sublocality": "Khodz",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Magomet Kunyzhev, an 18-year-old Kabardian from Khodzsky aul in the Kuban Oblast (Khodz, Adygea), seated in the Circassian traditional male costume with a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9583).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1251,
+      "title": "Prince Kasaev",
+      "image": "https://cdn.txyde.com/03_Root_Final/1251_KChR_19th_Prince+Kasaev.jpg",
+      "year": "19th",
+      "country": "Karachay-Cherkessia",
+      "region": "",
+      "locality": "Khabezsky District",
+      "sublocality": "Khabez",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Prince Kasaev, a 32-year-old Kabardian from Kasaevsky aul in the Kuban Oblast (Khabez, Karachay-Cherkessia), standing in the Circassian traditional male costume with a burka (felt cloak), a sword and a dagger. The photographer is unknown. It was collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9591).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1252,
+      "title": "Salekh Kashiev",
+      "image": "https://cdn.txyde.com/03_Root_Final/1252_ADG_19th_Salekh+Kashiev.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Koshekhablsky District",
+      "sublocality": "Blechepsin",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Salekh Kashiev, a 58-year-old Kabardian man from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), in the Circassian traditional male costume with a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9585).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1253,
+      "title": "Guasha Khatsukova",
+      "image": "https://cdn.txyde.com/03_Root_Final/1253_ADG_19th_Guasha+Khatsukova.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Koshekhablsky District",
+      "sublocality": "Blechepsin",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Guasha Khatsukova, a 32-year-old Kabardian woman from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), seated in Circassian traditional costume with a tall festive headdress. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9588).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1254,
+      "title": "Arkuyad Shorova",
+      "image": "https://cdn.txyde.com/03_Root_Final/1254_ADG_19th_Arkuyad+Shorova.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Koshekhablsky District",
+      "sublocality": "Blechepsin",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Arkuyad Shorova, a 60-year-old Kabardian woman from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), seated in a quilted kaftan and the traditional headscarf of a married woman. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9589).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1255,
+      "title": "Mazsshao Shizh",
+      "image": "https://cdn.txyde.com/03_Root_Final/1255_ADG_19th_Mazsshao+Shizh.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Koshekhablsky District",
+      "sublocality": "Blechepsin",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Mazsshao Shizh, an eight-year-old Shapsug boy from Blechepsinsky aul in the Kuban Oblast (Blechepsin, Adygea), standing beside a chair in the Circassian traditional male costume. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9630).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1256,
+      "title": "Tkhaykhach Didov",
+      "image": "https://cdn.txyde.com/03_Root_Final/1256_ADG_19th_Tkhaykhach+Didov.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykopsky District",
+      "sublocality": "Kudzhirsky aul",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Tkhaykhach Didov, an 18-year-old Shapsug from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in the Circassian traditional male costume. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9631).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1257,
+      "title": "Yakub Nepsov",
+      "image": "https://cdn.txyde.com/03_Root_Final/1257_ADG_19th_Yakub+Nepsov.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykopsky District",
+      "sublocality": "Kudzhirsky aul",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Yakub Nepsov, a 35-year-old Shapsug man from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in the Circassian traditional male costume with a sword and a dagger. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9632).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1258,
+      "title": "Zekoshu Tletsorukov",
+      "image": "https://cdn.txyde.com/03_Root_Final/1258_ADG_19th_Zekoshu+Tletsorukov.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykopsky District",
+      "sublocality": "Kudzhirsky aul",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Zekoshu Tletsorukov, a 55-year-old Shapsug man from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, in the Circassian traditional male costume. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9633).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1259,
+      "title": "Fatmet Khakhova",
+      "image": "https://cdn.txyde.com/03_Root_Final/1259_ADG_19th_Fatmet+Khakhova.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykopsky District",
+      "sublocality": "Kudzhirsky aul",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Fatmet Khakhova, an eight-year-old Shapsug girl from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, standing beside a chair in Circassian traditional costume with a tall cylindrical cap. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9634).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1260,
+      "title": "Dzukheret Gugezh",
+      "image": "https://cdn.txyde.com/03_Root_Final/1260_ADG_19th_Dzukheret+Gugezh.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykopsky District",
+      "sublocality": "Kudzhirsky aul",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Dzukhret Gugezh, an 18-year-old Shapsug woman from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in festive Circassian traditional costume with a tall conical headdress. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9635).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1261,
+      "title": "Tsekoash Girbova",
+      "image": "https://cdn.txyde.com/03_Root_Final/1261_ADG_19th_Tsekoash+Girbova.jpg",
+      "year": "19th",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykopsky District",
+      "sublocality": "Kudzhirsky aul",
+      "tags": [],
+      "description": "A photograph dating to 1877 - 1878, featuring Tsekoash Girbova, a Shapsug woman from Kudzhirsky aul in the Kuban Oblast (Adygea), a village on the Fars River abolished in 1885, seated in traditional garments with a layered headscarf covering the lower part of her face. Her age is given as 35 on the front of the mount and 55 on the back. It was taken by the Maykop photographer A. S. Starzhevsky and collected by the ethnographer E. D. Felitsyn for the Moscow Anthropological Exhibition of 1879. The print is kept at the Museum of Anthropology of Moscow State University (catalogue No. 9636).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1262,
+      "title": "Silver vessel from Oshad burial mound",
+      "image": "https://cdn.txyde.com/03_Root_Final/1262_ADG_3500+B.C_Silver+vessel+from+Oshad+burial+mound.jpg",
+      "year": "3500 B.C",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykop",
+      "sublocality": "",
+      "tags": [],
+      "description": "A silver vessel engraved with the peaks of the Caucasus, rivers and wild animals, from the Oshad burial mound (the Great Maykop Kurgan) in Maykop, Adygea, dating to the 4th millennium BCE. It was excavated in 1897 by the archaeologist Nikolay Veselovsky from a royal tomb of the Early Bronze Age, together with sixteen other gold, silver and stone vessels, thousands of gold and semi-precious stone beads, gold lion and bull figurines, bronze weapons, and long silver tubes once used as ceremonial canopy poles or communal drinking straws. The vessel is kept at the State Hermitage Museum, Saint Petersburg.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04
+      }
+    },
+    {
+      "id": 1263,
+      "title": "Golden bull from Oshad burial mound",
+      "image": "https://cdn.txyde.com/03_Root_Final/1263_ADG_3500+B.C_Golden+bull+from+Oshad+burial+mound.jpg",
+      "year": "3500 B.C",
+      "country": "Adygea",
+      "region": "",
+      "locality": "Maykop",
+      "sublocality": "",
+      "tags": [],
+      "description": "A gold bull figurine from the Oshad burial mound (the Great Maykop Kurgan) in Maykop, Adygea, dating to the 4th millennium BCE, in the Early Bronze Age. It was excavated in 1897 by the archaeologist Nikolay Veselovsky, together with a second gold bull, two silver bulls, engraved silver vessels, gold lion plaques and thousands of beads. The vertical hole through its body held it on a metre-long hollow gold or silver tube, long thought to be the pole of a funerary canopy, though recent research suggests it was a communal drinking straw. The figurine is kept at the State Hermitage Museum, Saint Petersburg.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 83.04
+      }
+    },
+    {
+      "id": 1272,
+      "title": "Adighes Come Down from the Mountains",
+      "image": "https://cdn.txyde.com/03_Root_Final/1272_RUS_19th_Adighes+Come+Down+from+the+Mountains.jpg",
+      "year": "19th",
+      "country": "Russia",
+      "region": "Krasnodar",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A tinted lithograph dating to 1847, titled Adighés descendus des montagnes pour voir un nouveau chef (Adighes Come Down from the Mountains to Meet a New Chief), showing Circassians gathered at a fortified post on the Black Sea coast during the Caucasian War. Local Circassians came down under a safe-conduct to parley, trade and observe the new Russian commander of the garrison. It was lithographed by Eug. Leroux from drawings by Prince Grigory Gagarin and printed by Imprimerie Lemercier in Paris for the album Le Caucase pittoresque. The title uses Adighes, the Circassians' own name for themselves.",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 97.32
+      }
+    },
+    {
+      "id": 1276,
+      "title": "Noble Circassians at the Foot of the Caucasus",
+      "image": "https://cdn.txyde.com/03_Root_Final/1276_nAn_19th_Noble+Circassians+at+the+Foot+of+the+Caucasus.jpg",
+      "year": "19th",
+      "country": "",
+      "region": "",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A lithograph by Christian Gottfried Heinrich Geißler, dating to around 1810, titled Vornehme Tscherkessen, am Fusse des Kaukasus (Noble Circassians at the Foot of the Caucasus), showing an armoured warrior on horseback bidding farewell to armed men standing in front of a house. It was published in Leipzig by Breitkopf & Härtel and is based on Geißler's observations in 1793 - 1794 as the official artist of the expedition of the naturalist Peter Simon Pallas. The print is kept in the Geißler Collection at the Stadtgeschichtliches Museum Leipzig (Inv. No. Gei VIII/39).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 94.64
+      }
+    },
+    {
+      "id": 1278,
+      "title": "Abkhazians",
+      "image": "https://cdn.txyde.com/03_Root_Final/1278_ABK_19th_Abkhazians.jpeg",
+      "year": "19th",
+      "country": "Abkhazia",
+      "region": "",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A photograph from the second half of the 19th century by Dmitry Ivanovich Yermakov (1845–1916), from Abkhazia, featuring four Abkhazians in traditional dress, three seated and one standing, one of them in a pointed felt hood (bashlyk). It was made to document the peoples of the Transcaucasus and came to the museum through the collection of Grand Duke Mikhail Nikolayevich Romanov. It is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-83).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1279,
+      "title": "Abkhazians",
+      "image": "https://cdn.txyde.com/03_Root_Final/1279_ABK_19th_Abkhazians.jpeg",
+      "year": "19th",
+      "country": "Abkhazia",
+      "region": "Pitsunda",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A photograph from the second half of the 19th century by Dmitry Ivanovich Yermakov (1845–1916), from Pitsunda, Abkhazia, featuring a group of Abkhazian men in traditional dress, some with felt hoods (bashlyk), seated in front of a stone wall. It was made to document the peoples of the Transcaucasus and is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-82).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1280,
+      "title": "An Abkhazian",
+      "image": "https://cdn.txyde.com/03_Root_Final/1280_ABK_19th_An+Abkhazian.jpeg",
+      "year": "19th",
+      "country": "Abkhazia",
+      "region": "Sukhum",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A photograph from the second half of the 19th century by Dmitry Alekseevich Nikitin, featuring an Abkhazian man from Sukhum, Abkhazia, in a sheepskin coat, a belted tunic and a felt hood (bashlyk), leaning against a wooden lattice. It was made to document the peoples of the Transcaucasus and is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-86).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1281,
+      "title": "Abkhazians",
+      "image": "https://cdn.txyde.com/03_Root_Final/1281_ABK_19th_Abkhazians.jpeg",
+      "year": "19th",
+      "country": "Abkhazia",
+      "region": "",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A photograph from the second half of the 19th century by Dmitry Alekseevich Nikitin, from Abkhazia, showing a raised wattle maize granary (akvatsa), a solid-wheeled wooden cart (arba) and a plough, with three Abkhazians beside them. It is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-89).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
+    },
+    {
+      "id": 1282,
+      "title": "Abkhazian women",
+      "image": "https://cdn.txyde.com/03_Root_Final/1282_ABK_19th_Abkhazian+women.jpeg",
+      "year": "19th",
+      "country": "Abkhazia",
+      "region": "Sukhum",
+      "locality": "",
+      "sublocality": "",
+      "tags": [],
+      "description": "A photograph from the second half of the 19th century by Dmitry Ivanovich Yermakov (1845–1916), from Sukhum, Abkhazia, featuring two Abkhazian women, one standing in a tailored traditional dress and headscarf, the other, an elder, seated and wrapped in a patterned shawl. It was made to document the peoples of the Transcaucasus and is kept at the Peter the Great Museum of Anthropology and Ethnography (Kunstkamera), Saint Petersburg (MAE No. 121-81).",
+      "credibility": {
+        "label": "Highly Reliable",
+        "score": 100.0
+      }
     }
   ]
 }

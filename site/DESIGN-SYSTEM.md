@@ -10,6 +10,7 @@ Everything here describes what is already in the code. The source of truth is:
 | `assets/css/layout.css` | Boxed page, header, mobile drawer, footer, section grid |
 | `assets/css/home.css` | Home page sections (loaded only by `index.html` via `styles: home`) |
 | `assets/css/gallery.css` | Category gallery and photo viewer (loaded only on category pages) |
+| `assets/css/credibility.css` | The "How we score" page (loaded only by `credibility.html`) |
 
 `tokens.css`, `base.css` and `layout.css` load on every page (see `src/layouts/base.html`).
 
@@ -83,6 +84,7 @@ All tokens are defined in `:root` in `tokens.css`.
 | `--color-brick` | `#6b2f2f` | **Diaspora** | `.category-card--diaspora` |
 | `--color-teal` | `#2f5f6b` | **Primary action** | `.btn--teal`, `.btn--teal-bright`, `.filter-button.is-active` |
 | `--color-amber` | `#8a5a2f` | Reserved | Not used yet |
+| `--color-gold` | `#c8964f` | **Credibility** (amber, lightened to read on the dark ground) | `.credibility__diamonds` |
 | `--color-rose` | `#b46b7a` | Reserved | Not used yet |
 | `--color-sand` | `#e5d0be` | Secondary action | `.btn--sand` |
 
@@ -544,6 +546,7 @@ There are no focus, active or disabled styles for `.btn`.
       <button class="viewer__button viewer__show-details" type="button">Show details</button>
     </div>
     <aside class="viewer__details">
+      <div class="credibility">…credibility line and panel…</div>
       <h2 class="viewer__title"></h2>
       <dl class="viewer__meta">
         <div class="viewer__meta-row"><dt>Year</dt><dd data-field="year"></dd></div>
@@ -567,6 +570,26 @@ There are no focus, active or disabled styles for `.btn`.
   - Disabled: `.viewer__nav:disabled` at 0.35 opacity, `not-allowed` cursor (set when only one photo is visible).
   - Keyboard: Escape closes, Left/Right arrows step.
 - **≤768px:** photo edge to edge at the top, details underneath on one scroll, prev/next in the bottom corners over a fade, close at `10px/10px`, padding accounts for `env(safe-area-inset-bottom)`.
+
+### Credibility line and panel
+
+**Purpose:** how well a photo's story is supported, as a quiet line above its title in the viewer. Markup in `src/partials/viewer.html`, styles in `gallery.css`, behaviour in `gallery.js`; the labels and their texts come from `src/credibility.json`. The gallery cards do not show it.
+
+```html
+<div class="credibility" data-levels="[…]">
+  <button class="credibility__button" type="button" aria-expanded="false" aria-controls="credibility-tip">
+    <svg class="credibility__diamonds" viewBox="0 0 72 12" aria-hidden="true">…five paths, .is-on when filled…</svg>
+    <span class="credibility__label">Reliable with gaps</span>
+  </button>
+  <div class="credibility__backdrop" hidden></div>
+  <div class="credibility__tip" id="credibility-tip" hidden>…score, explanation, points, link…</div>
+</div>
+```
+
+- **Line:** one 12px diamond per label, filled in `--color-gold` up to the photo's level (Unverified 1, Highly Reliable 5) and outlined in `#6b7780` after it. The label is 14px `#c9d0d8`, smaller and softer than the title so it reads as an eyebrow; a dotted underline shows that there is more behind it.
+- **Panel:** 310px on `#111618`, `--radius-md`, hairline border. Label, score out of 100, one sentence, a thin bar per criterion, and the link to `/credibility/`. The bars are grey, so gold keeps one meaning.
+- **States:** the panel opens on hover, click or Enter. It closes when the pointer or the focus leaves, on Escape (the viewer stays open), on scroll, and when another photo is shown. A photo without a score hides the whole line; one with only a total hides the bars.
+- **Touch, or ≤600px:** the panel comes up from the bottom over a dimmed backdrop, with a close button and the link as a pill.
 
 ### Data check pages (internal)
 

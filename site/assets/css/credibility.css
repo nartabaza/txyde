@@ -1,0 +1,96 @@
+/* ==========================================================================
+   "How we score a photo's credibility" (/credibility/)
+   ========================================================================== */
+
+.score-guide {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px var(--gutter);
+}
+.score-guide h1 {
+  margin-bottom: 18px;
+}
+.score-guide h2 {
+  margin: 34px 0 10px;
+}
+.score-guide p {
+  max-width: 68ch;
+  color: var(--color-text-soft);
+}
+
+/* The five labels side by side, each as wide as its range (flex-grow, from build.js) */
+.score-bands {
+  display: flex;
+  gap: 3px;
+  margin: 22px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.score-band {
+  flex: 1 1 0;
+  padding: 10px 8px;
+  border-radius: var(--radius-xs);
+  background: rgb(255 255 255 / 0.03);
+  font-size: 13px;
+  line-height: 1.25;
+}
+.score-band:nth-child(2) { background: rgb(255 255 255 / 0.06); }
+.score-band:nth-child(3) { background: rgb(255 255 255 / 0.1); }
+.score-band:nth-child(4) { background: rgb(255 255 255 / 0.18); }
+.score-band:nth-child(5) {
+  background: rgb(255 255 255 / 0.85);
+  color: var(--color-text-on-light);
+}
+.score-band__range {
+  display: block;
+  margin-top: 4px;
+  color: #aeb4bd;
+  font: 12px / 1.2 var(--font-sans);
+}
+.score-band:nth-child(4) .score-band__range { color: var(--color-text-soft); }
+.score-band:nth-child(5) .score-band__range { color: #36403a; }
+
+.score-checks {
+  margin: 0;
+}
+.score-check {
+  display: grid;
+  grid-template-columns: 190px 1fr;
+  gap: 4px 24px;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--color-hairline);
+}
+.score-check dd {
+  margin: 0;
+  color: var(--color-text-soft);
+}
+.score-check__points {
+  display: block;
+  color: #8d949d;
+  font: 13px / 1.4 var(--font-sans);
+}
+
+@media (max-width: 767px) {
+  .score-guide {
+    padding-top: 26px;
+  }
+}
+
+@media (max-width: 700px) {
+  .score-bands {
+    flex-direction: column;
+  }
+  .score-band {
+    display: flex;
+    flex: none;
+    justify-content: space-between;
+    font-size: 14px;
+  }
+  .score-band__range {
+    margin: 0;
+    line-height: inherit;
+  }
+  .score-check {
+    grid-template-columns: 1fr;
+  }
+}

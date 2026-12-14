@@ -109,6 +109,91 @@
 
   if (empty) empty.querySelector('.gallery__empty-reset').addEventListener('click', resetFilters);
 
+  // ---- Credibility -------------------------------------------------------
+  // Diamonds and label above the photo's title. Pointing at them, tapping or pressing Enter opens a
+  // panel with the score and its points; on touch and narrow screens it comes up from the bottom.
+
+  const credibility = viewer.querySelector('.credibility');
+  const levels = JSON.parse(credibility.dataset.levels);
+  const cred = {
+    button: credibility.querySelector('.credibility__button'),
+    diamonds: Array.from(credibility.querySelectorAll('.credibility__diamonds path')),
+    label: credibility.querySelector('.credibility__label'),
+    backdrop: credibility.querySelector('.credibility__backdrop'),
+    tip: credibility.querySelector('.credibility__tip'),
+    title: credibility.querySelector('.credibility__title'),
+    score: credibility.querySelector('.credibility__score'),
+    text: credibility.querySelector('.credibility__text'),
+    points: credibility.querySelector('.credibility__points'),
+    rows: Array.from(credibility.querySelectorAll('.credibility__row')),
+  };
+  const asSheet = window.matchMedia('(hover: none), (max-width: 600px)'); // as in gallery.css
+
+  function renderCredibility(json) {
+    credibility.hidden = !json; // a photo without a score shows nothing
+    if (!json) return;
+    const { level, score, points } = JSON.parse(json);
+    const { label, text } = levels[level];
+    cred.diamonds.forEach((diamond, i) => diamond.classList.toggle('is-on', i <= level));
+    cred.label.textContent = label;
+    cred.button.setAttribute('aria-label', `Credibility: ${label}, ${score} out of 100. More about this score`);
+    cred.title.textContent = label;
+    cred.score.textContent = `${score} out of 100`;
+    cred.text.textContent = text;
+    cred.points.hidden = !points;
+    cred.rows.forEach((row) => {
+      const value = points && points[row.dataset.points];
+      row.hidden = value === undefined; // only a photo with a caption bonus has the Caption row
+      if (row.hidden) return;
+      row.style.setProperty('--share', value / row.dataset.max);
+      row.querySelector('dd').textContent = `${value}/${row.dataset.max}`;
+    });
+  }
+
+  function openTip() {
+    if (!cred.tip.hidden) return;
+    cred.tip.hidden = false;
+    cred.backdrop.hidden = !asSheet.matches;
+    cred.button.setAttribute('aria-expanded', 'true');
+    if (asSheet.matches) return;
+    // Centred under the label and kept on screen; above it when there is no room below.
+    const label = cred.button.getBoundingClientRect();
+    const { offsetWidth: width, offsetHeight: height } = cred.tip;
+    const left = Math.max(12, Math.min(label.left + label.width / 2 - width / 2, window.innerWidth - width - 12));
+    const below = label.bottom + 8;
+    const top = below + height > window.innerHeight - 8 ? Math.max(8, label.top - height - 8) : below;
+    cred.tip.style.setProperty('--tip-left', `${left}px`);
+    cred.tip.style.setProperty('--tip-top', `${top}px`);
+  }
+
+  function closeTip() {
+    if (cred.tip.hidden) return;
+    if (cred.tip.contains(document.activeElement)) cred.button.focus({ preventScroll: true });
+    cred.tip.hidden = true;
+    cred.backdrop.hidden = true;
+    cred.button.setAttribute('aria-expanded', 'false');
+  }
+
+  cred.button.addEventListener('click', openTip);
+  credibility.querySelector('.credibility__close').addEventListener('click', closeTip);
+  [cred.button, cred.tip].forEach((el) => {
+    el.addEventListener('mouseenter', () => { if (!asSheet.matches) openTip(); });
+    // The wait lets the pointer cross the gap between the label and the panel.
+    el.addEventListener('mouseleave', () => setTimeout(() => {
+      if (!asSheet.matches && !cred.button.matches(':hover') && !cred.tip.matches(':hover')) closeTip();
+    }, 200));
+  });
+  credibility.addEventListener('focusout', (event) => {
+    if (event.relatedTarget && !credibility.contains(event.relatedTarget)) closeTip();
+  });
+  viewer.addEventListener('click', (event) => {
+    if (!cred.button.contains(event.target) && !cred.tip.contains(event.target)) closeTip();
+  });
+  // The panel is placed once, when it opens, so it closes if the label moves away from it.
+  const closeFloatingTip = () => { if (!asSheet.matches) closeTip(); };
+  viewer.addEventListener('scroll', closeFloatingTip, { capture: true, passive: true });
+  window.addEventListener('resize', closeFloatingTip);
+
   // ---- Viewer ------------------------------------------------------------
 
   const isOpen = () => viewer.classList.contains('is-open');
@@ -135,6 +220,7 @@
     view.image.style.backgroundImage = box ? `url("${img.currentSrc || img.src}")` : '';
     view.image.src = box || fullSrc(card);
     view.image.alt = img.alt || data.title || '';
+    renderCredibility(data.credibility);
     view.title.textContent = data.title || 'Untitled photo';
     // Fields the photo has no data for are left out, not shown as "Unknown".
     let anyField = false;
@@ -184,6 +270,7 @@
   function show({ wait }) {
     const card = visible[current];
     if (!card) return;
+    closeTip();
     const token = ++loading;
     if (!wait) {
       viewer.classList.remove('is-loading');
@@ -239,6 +326,7 @@
   }
 
   function hide() {
+    closeTip();
     loading += 1;
     viewer.classList.remove('is-open', 'is-loading'); // details-hidden is reset on the next open, so the column doesn't slide back during the fade-out
     viewer.setAttribute('aria-hidden', 'true');
@@ -300,7 +388,10 @@
 
   document.addEventListener('keydown', (event) => {
     if (!isOpen()) return;
-    if (event.key === 'Escape') close();
+    if (event.key === 'Escape') {
+      if (cred.tip.hidden) close();
+      else closeTip();
+    }
     if (event.key === 'ArrowLeft') step(-1);
     if (event.key === 'ArrowRight') step(1);
   });

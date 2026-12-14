@@ -172,10 +172,11 @@ def pull_master():
 
 
 def pull_scores(master):
+    """The Photo scores rows by photo ID, or None when they could not be read."""
     tabs, error = fetch("scores", SCORES_TABS)
     if error:
         print(f"Scores not pulled: {error}")
-        return
+        return None
     previous = newest("Txyde_Credibility*.xlsx")
     wb = build(tabs, SCORES_TABS)
     scores, mvp = table(wb, "Photo scores", 1, "Photo ID"), table(wb, "MVP IDs", 1, "ID")
@@ -192,6 +193,7 @@ def pull_scores(master):
     if not_accepted:
         print(f"  On the MVP list but not Accepted in the archive: {short(not_accepted)}")
     save(wb, SCORES_OUT)
+    return scores
 
 
 def main():

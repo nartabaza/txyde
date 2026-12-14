@@ -400,6 +400,200 @@ body.viewer-open .site-header {
   display: none;
 }
 
+/* ---- Credibility ---------------------------------------------------------
+   One quiet line above the title: a filled diamond per level, and the label.
+   The score, its points and the link to /credibility/ are in the panel. */
+
+.credibility {
+  margin: 0 0 12px;
+}
+.credibility[hidden],
+.credibility__row[hidden] {
+  display: none;
+}
+
+.credibility__button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin: -4px -2px;
+  padding: 4px 2px;
+  border: 0;
+  border-radius: var(--radius-xs);
+  background: none;
+  color: #c9d0d8;
+  font: 14px / 1.2 var(--font-body);
+  cursor: help;
+}
+.credibility__button:hover {
+  color: #fff;
+}
+.credibility__button:focus-visible {
+  outline: 2px solid var(--color-teal);
+  outline-offset: 2px;
+}
+
+.credibility__diamonds {
+  flex: none;
+  width: 72px;
+  height: 12px;
+  overflow: visible;
+  fill: none;
+  stroke: #6b7780;
+  stroke-width: 1.2;
+}
+.credibility__diamonds .is-on {
+  fill: var(--color-gold);
+  paint-order: stroke;
+}
+
+.credibility__label {
+  white-space: nowrap;
+  text-decoration: underline dotted #8d949d 1px;
+  text-underline-offset: 4px;
+}
+
+.credibility__tip {
+  position: fixed;
+  left: var(--tip-left);
+  top: var(--tip-top);
+  z-index: 7;
+  width: min(310px, calc(100vw - 24px));
+  padding: 16px;
+  border: 1px solid rgb(75 85 99 / 0.75);
+  border-radius: var(--radius-md);
+  background: #111618;
+  box-shadow: 0 10px 30px rgb(0 0 0 / 0.5);
+  color: var(--color-text);
+  font-size: 14px;
+  line-height: 1.5;
+}
+.credibility__title {
+  margin: 0 0 2px;
+  font-size: 17px;
+}
+.credibility__score {
+  margin: 0;
+  color: #aeb4bd;
+  line-height: 1.2;
+}
+.credibility__text {
+  margin: 8px 0 12px;
+  color: #c9d0d8;
+}
+
+.credibility__points {
+  display: grid;
+  gap: 6px;
+  margin: 0 0 12px;
+  color: #aeb4bd;
+  font: 13px / 1.2 var(--font-sans);
+}
+.credibility__points[hidden] {
+  display: none;
+}
+.credibility__row {
+  display: grid;
+  grid-template-columns: 88px 1fr;
+  align-items: center;
+}
+.credibility__row dd {
+  display: grid;
+  grid-template-columns: 1fr 52px;
+  align-items: center;
+  margin: 0;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+/* The bar: filled up to the share of the points the photo earned (--share, 0 to 1) */
+.credibility__row dd::before {
+  content: "";
+  height: 4px;
+  border-radius: 2px;
+  background: linear-gradient(#c9d0d8, #c9d0d8) left / calc(var(--share) * 100%) 100% no-repeat rgb(255 255 255 / 0.08);
+}
+
+.credibility__more {
+  color: #e6e8ec;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.credibility__more:hover {
+  color: #fff;
+}
+
+.credibility__backdrop,
+.credibility__close {
+  display: none;
+}
+
+/* Touch and narrow screens: the panel comes up from the bottom (same query in gallery.js) */
+@media (hover: none), (max-width: 600px) {
+  .credibility__button {
+    margin: -12px -8px;
+    padding: 12px 8px;
+  }
+  .credibility__backdrop:not([hidden]) {
+    position: fixed;
+    inset: 0;
+    z-index: 6;
+    display: block;
+    background: rgb(0 0 0 / 0.45);
+    touch-action: none;
+  }
+  .credibility__tip {
+    left: 0;
+    right: 0;
+    top: auto;
+    bottom: 0;
+    width: auto;
+    max-height: 75dvh;
+    padding: 22px 20px calc(20px + env(safe-area-inset-bottom));
+    overflow: auto;
+    overscroll-behavior: contain;
+    border-width: 1px 0 0;
+    border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+    font-size: 15px;
+    animation: sheet-up 300ms var(--ease);
+  }
+  .credibility__title {
+    padding-right: 44px;
+    font-size: 20px;
+  }
+  .credibility__points {
+    gap: 8px;
+    margin-bottom: 18px;
+    font-size: 14px;
+  }
+  .credibility__more {
+    display: block;
+    padding: 11px;
+    border: 1px solid rgb(75 85 99 / 0.6);
+    border-radius: var(--radius-pill);
+    text-align: center;
+    text-decoration: none;
+  }
+  .credibility__close {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: block;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: rgb(255 255 255 / 0.07);
+    color: #e6e8ec;
+    font-size: 26px;
+    line-height: 1;
+    cursor: pointer;
+  }
+}
+@keyframes sheet-up {
+  from { transform: translateY(100%); }
+}
+
 /* ---- Buttons ------------------------------------------------------------ */
 
 .viewer__button {

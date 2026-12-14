@@ -13,10 +13,16 @@ so a renamed status can never empty the site.
 
 A description is published only when "Description ready" is ticked.
 
+Each photo also gets its credibility label, score and points from the Photo scores tab of Khaled's
+credibility workbook (the newest Txyde_Credibility*.xlsx in data/, which --pull refreshes too).
+Photos the workbook does not score yet take the total and label in data/credibility-totals.csv.
+A photo without a score is published without them, and listed at the end.
+
 Needs openpyxl (pip install openpyxl), and for --pull the REVIEW_KEY environment variable (see
 pull_master.py). The copies in data/ are not published and not committed.
 """
 
+import csv
 import json
 import sys
 import time
@@ -27,12 +33,23 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from master_sheet import PUBLISHED, latest_master, read_master  # noqa: E402
+from pull_master import MASTER_OUT, newest, pull_master, pull_scores, table  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 CATEGORIES = ROOT / "src" / "categories"
+CREDIBILITY = ROOT / "src" / "credibility.json"  # the labels, shared with build.js
+TOTALS = ROOT / "data" / "credibility-totals.csv"  # from Khaled's batch 2 list (13 December 2026)
 
 # Location column value -> category slug
 LOCATIONS = {"Homeland": "homeland", "Diaspora": "diaspora"}
+
+# Name on the site -> column in the Photo scores tab
+POINTS = {
+    "source": "Source /25",
+    "provenance": "Provenance /20",
+    "details": "Metadata /15",
+    "integrity": "Integrity /10",
+}
 
 
 def url_status(url, tries=3):
@@ -61,14 +78,48 @@ def tag_list(keywords):
     return tags
 
 
+def is_number(value):
+    return isinstance(value, (int, float)) and not isinstance(value, bool)
+
+
+def credibility(row, labels):
+    """What the site shows of a photo's row in the Photo scores tab, or None when it is not scored.
+    The points are left out when the row only has the total."""
+    if not row or row.get("Credibility label") not in labels or not is_number(row.get("Final score /100")):
+        return None
+    result = {"label": row["Credibility label"], "score": round(row["Final score /100"], 2)}
+    points = {name: row.get(column) for name, column in POINTS.items()}
+    if all(is_number(v) for v in points.values()):
+        if is_number(row.get("Caption bonus")) and row["Caption bonus"] > 0:  # "N/A" for maps and paintings
+            points["caption"] = row["Caption bonus"]
+        result["points"] = {name: round(v, 1) for name, v in points.items()}
+    return result
+
+
+def add_totals(scores):
+    """Fill in the photos that have no score in the workbook. A score in the workbook always wins."""
+    with TOTALS.open(encoding="utf-8", newline="") as file:
+        for row in csv.DictReader(file):
+            photo = int(row["Photo ID"])
+            if not (scores.get(photo) or {}).get("Credibility label"):
+                scores[photo] = {**row, "Final score /100": float(row["Final score /100"])}
+
+
 def main():
     args = sys.argv[1:]
     if "--pull" in args:
-        from pull_master import MASTER_OUT, pull_master
-        pull_master()
+        scores = pull_scores(pull_master())
+        if scores is None:
+            sys.exit("The credibility scores could not be read. Nothing was changed.")
         sheet = MASTER_OUT
     else:
         sheet = Path(args[0]) if args else latest_master()
+        workbook = newest("Txyde_Credibility*.xlsx")
+        if not workbook:
+            sys.exit("No credibility scores in data/. Run with --pull first. Nothing was changed.")
+        scores = table(workbook, "Photo scores", 1, "Photo ID")
+    add_totals(scores)
+    labels = {level["label"] for level in json.loads(CREDIBILITY.read_text(encoding="utf-8"))["levels"]}
 
     rows = [p for p in read_master(sheet) if p["status"] == PUBLISHED]
     if not rows:
@@ -101,6 +152,10 @@ def main():
         elif not p["ready"]:
             notes.append(f'{name}: description not shown, "Description ready" is not ticked')
 
+        rating = credibility(scores.get(p["id"]), labels)
+        if not rating:
+            notes.append(f"{name}: no credibility score, so none is shown")
+
         photos[LOCATIONS[p["location"]]].append({
             "id": p["id"],
             "title": p["title"],
@@ -112,6 +167,7 @@ def main():
             "sublocality": p["sublocality"],
             "tags": tag_list(p["keywords"]),
             "description": p["description"] if p["ready"] else "",
+            **({"credibility": rating} if rating else {}),
         })
 
     for slug, items in photos.items():
