@@ -355,7 +355,8 @@ There are no shadow tokens.
 
 - **Tokens:** `--color-surface-footer`, `--color-text-footer`, `--color-hairline` (top border), `--container-max`, `--section-pad-x`, `--color-icon-muted`.
 - Centred text; container padding `30px (section-pad-x + 12px) 45px`.
-- `.back-to-top` is a 42×42px `.btn--light` with a 20px icon; `site.js` makes it smooth-scroll to the top. Hover follows `.btn--light`.
+- `.back-to-top` is a diamond in the light button colours (a 36px square turned 45°, drawn inside a 52×52px button) with an 18px arrow; `site.js` makes it smooth-scroll to the top. Hover follows `.btn--light`.
+- `.to-top` is the same button fixed to the bottom-right corner of every page (in `layouts/base.html`). It shows once the page has scrolled one screen, and hides while the footer's own is in view.
 - The year is filled in at build time. `.site-footer__copy` has no styles of its own.
 
 ### Buttons
@@ -627,7 +628,6 @@ There are no focus, active or disabled styles for `.btn`.
 - `.review-nav`: a centred row of small sans links above the page title (12px, 0.06em tracking, `#c9d0d8`). "Descriptions" is split from the data check group by a hairline; the data check pages follow "Data checks" after a slash. The current page (`aria-current="page"`) gets a hairline pill border and `--color-text`.
 - `.review-toc`: the page's sections (any `[data-toc]` element in `.q-list`, with a short name and an optional count), as a sticky row of small links above the list. It sits under the site header's pinned bar (61px at 1240px and wider) on a 0.94 `--color-bg` backdrop with a hairline below, scrolls sideways when it does not fit, and outlines the section in view (`aria-current="location"`). Shown only when a page has two or more sections.
 - `.review-pager`: previous and next page in the bar's order, below a hairline at the end of the page; the label (`.review-pager__label`) uses the `.q-label` type style and the page name the heading font.
-- `.review-top`: the footer's back-to-top button (42×42 `.btn--light`, `icons.up` in `--color-icon-muted`), fixed to the bottom-right corner and shown once the page has scrolled one screen.
 - `?demo` is kept on every link.
 
 ---
@@ -642,7 +642,7 @@ Three inline SVG icons are defined in `build.js` (`ICONS`), extracted from the o
 |---|---|
 | `menu` | `.menu-toggle` |
 | `close` | `.drawer__close` |
-| `up` | `.back-to-top`, `.review-top` |
+| `up` | `.back-to-top`, `.to-top` |
 
 `.icon` is `1em × 1em` and `fill: currentColor`, so size it with `font-size` and colour it with `color` on the parent. The viewer uses text characters instead (`&times;`, `&#8249;`, `&#8250;`).
 

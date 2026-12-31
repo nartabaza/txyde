@@ -286,22 +286,68 @@ body.drawer-open {
   padding: 30px calc(var(--section-pad-x) + 12px) 45px;
 }
 
-.back-to-top {
-  width: 42px;
-  height: 42px;
-  margin: -10px 0 10px;
+/* Back to top: the brand's diamond with an arrow in it. The button itself stays an
+   upright 52px square, easy to tap; the diamond is drawn inside it. */
+.back-to-top,
+.to-top {
+  width: 52px;
+  height: 52px;
   padding: 0;
-  font-size: 20px;
+  background: none;
+  font-size: 18px;
+}
+.back-to-top:hover,
+.to-top:hover {
+  background: none;
+}
+.back-to-top::before,
+.to-top::before {
+  content: "";
+  position: absolute;
+  inset: 8px; /* a 36px square, 51px from corner to corner once turned */
+  border-radius: var(--radius-xs);
+  background: var(--color-button-light);
+  rotate: 45deg;
+  transition: background-color 0.2s ease-in-out;
+}
+.back-to-top:hover::before,
+.to-top:hover::before {
+  background: var(--color-button-light-hover);
+}
+.back-to-top:focus-visible,
+.to-top:focus-visible {
+  outline: none;
+}
+.back-to-top:focus-visible::before,
+.to-top:focus-visible::before {
+  outline: 2px solid var(--color-teal);
+  outline-offset: -5px;
+}
+.back-to-top .icon,
+.to-top .icon {
+  position: relative;
+  color: var(--color-icon-muted);
+}
+
+.back-to-top {
+  margin: -14px 0 6px;
   vertical-align: top;
 }
 
-@media (min-width: 960px) {
-  .back-to-top {
-    margin-top: -9px;
-  }
+/* The same button in the corner of every page, once it has scrolled a screen down.
+   site.js shows it, and hides it again while the footer's own is in view. */
+.to-top {
+  position: fixed;
+  right: max(20px, env(safe-area-inset-right));
+  bottom: max(20px, env(safe-area-inset-bottom));
+  z-index: 40;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity var(--dur-fast) ease, visibility var(--dur-fast);
 }
-.back-to-top .icon {
-  color: var(--color-icon-muted);
+.to-top.is-shown {
+  opacity: 1;
+  visibility: visible;
 }
 
 /* ---- Section grid -------------------------------------------------------

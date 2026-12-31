@@ -656,7 +656,8 @@
   body.filters-open {
     overflow: hidden;
   }
-  body.filters-open .site-header {
+  body.filters-open .site-header,
+  body.filters-open .to-top {
     visibility: hidden;
   }
   body.filters-open .search-filters {

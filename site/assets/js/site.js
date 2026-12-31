@@ -37,10 +37,21 @@
     if (window.innerWidth >= 1240) setDrawer(false);
   });
 
-  if (backToTop) {
-    backToTop.addEventListener('click', (event) => {
-      event.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
+  // Back to the top: the footer's button, and the same one in the corner of the screen.
+  const toTop = document.querySelector('.to-top');
+  [backToTop, toTop].filter(Boolean).forEach((button) => button.addEventListener('click', (event) => {
+    event.preventDefault();
+    const calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    window.scrollTo({ top: 0, behavior: calm ? 'auto' : 'smooth' });
+  }));
+  if (toTop) {
+    // Shown once the page has scrolled a screen down, and never next to the footer's button.
+    const update = () => {
+      const footerShows = backToTop && backToTop.getBoundingClientRect().top < window.innerHeight;
+      toTop.classList.toggle('is-shown', window.scrollY > window.innerHeight && !footerShows);
+    };
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    update();
   }
 })();

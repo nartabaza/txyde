@@ -100,17 +100,4 @@
     window.addEventListener('resize', mark);
     build();
   }
-
-  // Back to the top, once the page has scrolled a screen down.
-  const top = document.querySelector('.review-top');
-  if (top) {
-    const update = () => { top.hidden = window.scrollY < window.innerHeight; };
-    window.addEventListener('scroll', update, { passive: true });
-    update();
-    top.addEventListener('click', (event) => {
-      event.preventDefault();
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-      document.querySelector('h1')?.focus({ preventScroll: true });
-    });
-  }
 })();
