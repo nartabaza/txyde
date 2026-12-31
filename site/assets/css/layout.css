@@ -1,22 +1,29 @@
 /* ==========================================================================
-   Layout: boxed page, header, mobile drawer, footer, section grid
+   Layout: page, header, mobile drawer, footer, section grid
    ========================================================================== */
 
-/* ---- Boxed page --------------------------------------------------------- */
+/* ---- Page ---------------------------------------------------------------
+   The header and footer bands run the full width of the window; the main column
+   and what is inside the bands stay centred. */
 
 .page {
   position: relative;
-  max-width: var(--page-max);
-  margin: 0 auto;
-  background-color: var(--color-bg);
-  box-shadow: 0 0 15px rgb(0 0 0 / 0.06);
 }
 
 .site-main {
   position: relative;
   z-index: 0;
+  max-width: var(--page-max);
+  margin: 0 auto;
   padding-top: 30px;
-  background-color: var(--color-bg);
+}
+
+@media (min-width: 1240px) {
+  .site-main,
+  .site-header__container,
+  .site-footer__container {
+    width: calc(100% - 2 * var(--page-offset));
+  }
 }
 
 /* ---- Header ------------------------------------------------------------- */
@@ -24,16 +31,16 @@
 .site-header {
   position: relative;
   min-height: var(--header-height);
-  background-color: var(--color-bg);
 }
 
 .site-header__bar {
   position: absolute;
-  top: 61px;
+  top: 0;
   left: 0;
   z-index: 30;
   width: 100%;
   border-bottom: 1px solid transparent;
+  background-color: var(--color-surface);
 }
 
 .site-header__container {
@@ -46,7 +53,6 @@
   position: relative;
   display: flex;
   justify-content: space-between;
-  background-color: var(--color-surface);
 }
 
 .site-logo {
@@ -124,13 +130,9 @@
     top: 0;
     z-index: 701;
     height: 61px;
-    background-color: var(--color-surface);
     opacity: 0.97;
     box-shadow: 0 2px 5px 0 rgb(0 0 0 / 0.1);
     animation: header-slide-in 0.3s ease;
-  }
-  .is-sticky .site-header__inner {
-    background: none;
   }
   .is-sticky .site-logo {
     height: 50px;
@@ -152,16 +154,15 @@
 }
 
 @media (max-width: 767px) {
+  .site-header {
+    min-height: 0;
+  }
   .site-header__bar {
     position: static;
-    background-color: var(--color-surface);
   }
   .site-header__container {
     max-width: 100%;
     padding: 0;
-  }
-  .site-header__inner {
-    background: none;
   }
   .site-logo {
     width: calc(100% - 100px);
@@ -361,7 +362,7 @@ body.drawer-open {
 }
 
 /* Standard pages keep content within the container width;
-   the home page sections span the whole boxed page. */
+   the home page sections span the whole main column. */
 .section--contained {
   max-width: var(--container-max);
   margin-left: auto;

@@ -8,24 +8,6 @@
   color: #e6e8ec;
 }
 
-/* Faint "star field" behind the gallery */
-.gallery::before {
-  content: "";
-  position: absolute;
-  inset: -40px 0;
-  z-index: 0;
-  pointer-events: none;
-  opacity: 0.35;
-  background:
-    radial-gradient(circle at 12% 18%, rgb(255 255 255 / 0.7) 1px, transparent 2px),
-    radial-gradient(circle at 72% 22%, rgb(255 255 255 / 0.7) 1px, transparent 2px),
-    radial-gradient(circle at 32% 68%, rgb(255 255 255 / 0.7) 1px, transparent 2px),
-    radial-gradient(circle at 88% 78%, rgb(255 255 255 / 0.7) 1px, transparent 2px),
-    radial-gradient(circle at 52% 42%, rgb(255 255 255 / 0.7) 1px, transparent 2px);
-  background-size: 220px 220px;
-  filter: blur(0.2px);
-}
-
 .gallery__inner {
   position: relative;
   z-index: 1;

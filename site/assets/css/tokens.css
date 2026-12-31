@@ -79,13 +79,13 @@
   --radius-pill: 999px;
 
   /* ---- Layout ----------------------------------------------------------- */
-  --page-max: 1240px;        /* the boxed page */
+  --page-max: 1240px;        /* the main column */
   --container-max: 1220px;   /* header + footer content */
   --gutter: 12px;            /* horizontal space inside every column */
   --block-gap: 40px;         /* space below every content block */
   --section-pad-x: 0px;      /* side padding of content sections */
-  --page-offset: 25px;       /* space around the boxed page */
-  --header-height: 100px;
+  --page-offset: 25px;       /* least side margin at 1240px and wider */
+  --header-height: 91px;
 
   /* ---- Motion ----------------------------------------------------------- */
   /* One timing style for every show / hide, so the site moves consistently.

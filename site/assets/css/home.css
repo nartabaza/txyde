@@ -89,6 +89,9 @@
 
 .home-about {
   background-color: var(--color-surface);
+  /* Carries the band to both edges of the window, like the header and footer */
+  box-shadow: 0 0 0 100vmax var(--color-surface);
+  clip-path: inset(0 -100vmax);
 }
 .home-about__heading {
   padding-top: 20px;

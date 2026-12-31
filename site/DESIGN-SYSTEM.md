@@ -7,7 +7,7 @@ Everything here describes what is already in the code. The source of truth is:
 |---|---|
 | `assets/css/tokens.css` | Every design token: colours, fonts, type scale, radii, layout values, breakpoint overrides |
 | `assets/css/base.css` | Reset, heading classes, buttons, icons, tags, diamond heading |
-| `assets/css/layout.css` | Boxed page, header, mobile drawer, footer, section grid |
+| `assets/css/layout.css` | Page, header, mobile drawer, footer, section grid |
 | `assets/css/home.css` | Home page sections (loaded only by `index.html` via `styles: home`) |
 | `assets/css/gallery.css` | Category gallery and photo viewer (loaded only on category pages) |
 | `assets/css/credibility.css` | The "How we score" page (loaded only by `credibility.html`) |
@@ -31,7 +31,7 @@ Everything here describes what is already in the code. The source of truth is:
 
 ## 1. Overview
 
-TXYDE is a dark, archival interface: green-black page (`#050807`, the "chiy mat" tone, a trace of the flag's green) with slightly lifted surfaces (`#0f1513`) for the header bar, cards and the About band, and off-white text (`#ecf1ee`). The margins around the boxed page carry a faint stepped-diamond reed weave (`texture-chiy-diamond.svg`) on every page. Type is serif-led: body copy and headings both use Georgia, and only navigation uses Arial. Colour is held back for meaning: a muted heritage palette (forest, brick, teal, amber, rose, sand) marks categories and actions, with forest for Homeland, brick for Diaspora and teal for primary actions. The recurring brand motif is a row of three outlined diamonds, used as an ornament under card headings.
+TXYDE is a dark, archival interface: green-black page (`#050807`, the "chiy mat" tone, a trace of the flag's green) with slightly lifted surfaces (`#0f1513`) for the header bar, cards and the About band, and off-white text (`#ecf1ee`). A faint stepped-diamond reed weave (`texture-chiy-diamond.svg`) runs behind every page, and it is the only background pattern; the header, footer and About band are plain bands across the full window. Type is serif-led: body copy and headings both use Georgia, and only navigation uses Arial. Colour is held back for meaning: a muted heritage palette (forest, brick, teal, amber, rose, sand) marks categories and actions, with forest for Homeland, brick for Diaspora and teal for primary actions. The recurring brand motif is a row of three outlined diamonds, used as an ornament under card headings.
 
 ---
 
@@ -43,8 +43,8 @@ All tokens are defined in `:root` in `tokens.css`.
 
 | Token | Value | Used for |
 |---|---|---|
-| `--color-bg` | `#050807` | `html`, `.page`, `.site-header`, `.site-main`, viewer |
-| `--color-surface` | `#0f1513` | Header bar (`.site-header__inner`, sticky bar), `.category-card`, `.home-about`, `.photo-card` |
+| `--color-bg` | `#050807` | `html`, viewer |
+| `--color-surface` | `#0f1513` | Header bar (`.site-header__bar`), `.category-card`, `.home-about`, `.photo-card` |
 | `--color-surface-footer` | `#0d1210` | `.site-footer` |
 | `--color-surface-drawer` | `#191919` | `.drawer` background and its 60px bottom border |
 | `--color-overlay` | `rgb(0 0 0 / 0.6)` | `.drawer-overlay` |
@@ -173,7 +173,7 @@ Gallery-only sizes use `rem` instead of tokens: filter label `0.78rem` (weight 9
 
 | Width | Defined in | What changes |
 |---|---|---|
-| ≥1240px | `base.css`, `layout.css` | Desktop nav shown, hamburger and drawer hidden, sticky header, body gets side padding |
+| ≥1240px | `base.css`, `layout.css` | Desktop nav shown, hamburger and drawer hidden, sticky header, main column, header and footer content keep a 25px side margin |
 | 960–1239px | `tokens.css` | Narrower page and container |
 | ≤959px | `tokens.css` | Smaller type scale, 728px page |
 | ≤767px | `tokens.css`, `layout.css`, `home.css` | Fluid page, columns stack, gutter 0, section side padding, header becomes static and centred |
@@ -185,7 +185,7 @@ Note the site breakpoints use `max-width: 767px` while the gallery uses `max-wid
 
 ### Widths
 
-| Viewport | `--page-max` (boxed page) | `--container-max` (header, footer, contained sections) |
+| Viewport | `--page-max` (main column) | `--container-max` (header and footer content, contained sections) |
 |---|---|---|
 | ≥1240px | 1240px | 1220px |
 | 960–1239px | 960px | 940px |
@@ -199,25 +199,25 @@ Note the site breakpoints use `max-width: 767px` while the gallery uses `max-wid
 | `--gutter` | 12px | 0px | Horizontal margin inside every column (`.block`, `.home-hero__title`, `.gallery`) |
 | `--block-gap` | 40px | 20px | Space below every `.block` |
 | `--section-pad-x` | 0px | 16px | Side padding of `.section`; also added to footer side padding |
-| `--page-offset` | 25px | 25px | Space around the boxed page (`body` padding) |
-| `--header-height` | 100px | 100px | `min-height` of `.site-header` |
+| `--page-offset` | 25px | 25px | Least side margin of the main column, header and footer content at ≥1240px |
+| `--header-height` | 91px | not used | `min-height` of `.site-header` |
 
-### Boxed page model
+### Page model
 
 ```
-html (--color-bg)
-└─ body               padding: 25px 0 (≥1240px: 25px all round)
-   └─ .page           max-width: --page-max, centred, box-shadow
-      ├─ header.site-header
-      ├─ main.site-main   padding-top: 30px
-      └─ footer.site-footer
+html (--color-bg and the chiy weave)
+└─ body
+   └─ .page           full width, no background
+      ├─ header.site-header   full-width band, content at --container-max
+      ├─ main.site-main       max-width: --page-max, centred, padding-top: 30px, no background
+      └─ footer.site-footer   full-width band, content at --container-max
    .drawer, .drawer-overlay, .viewer   (outside .page, fixed)
 ```
 
 ### Sections, rows, columns
 
 ```html
-<section class="section">            <!-- full width of the boxed page (home) -->
+<section class="section">            <!-- full width of the main column (home) -->
   <div class="row">                  <!-- flex, wraps -->
     <div class="col-1-2 col-center"> <!-- 50% wide, offset 25% -->
       <div class="block">…</div>
@@ -235,7 +235,7 @@ html (--color-bg)
 | `.col-center` | `margin-left: 25%` (centres a `.col-1-2`); removed at ≤767px |
 | `.text-center` | `text-align: center` |
 
-**Full-width vs contained.** The home page uses plain `.section`, so its rows span the whole boxed page (1240px on desktop). Every other page (currently the category template) wraps content in `.section .section--contained`, which aligns it with the header and footer (1220px on desktop).
+**Full-width vs contained.** The home page uses plain `.section`, so its rows span the whole main column (1240px on desktop). `.home-about` also carries its background to both edges of the window. Every other page (currently the category template) wraps content in `.section .section--contained`, which aligns it with the header and footer (1220px on desktop).
 
 ### The `.block` primitive
 
@@ -310,12 +310,12 @@ There are no shadow tokens.
 ```
 
 - **Tokens:** `--header-height`, `--container-max`, `--color-bg`, `--color-surface`, `--font-nav`, `--fs-nav`, `--color-nav`, `--color-nav-active`, `--color-link`, `--radius-xs`.
-- **Layout:** the bar is absolutely positioned 61px from the top of the header; the logo block is 60px tall with 15px vertical padding.
+- **Layout:** the bar is a full-width `--color-surface` band at the very top of the page (absolutely positioned); its content is centred at `--container-max`; the logo block is 60px tall with 15px vertical padding.
 - **States:**
   - Hover and current page (`aria-current="page"`, set automatically by `build.js`): link colour `--color-nav-active`.
   - **Sticky (≥1240px):** `site.js` adds `.is-sticky` to `.site-header__bar` once `scrollY` passes the bar's height. The bar becomes fixed at top, 61px tall, `--color-surface` at 0.97 opacity, with a shadow and a 0.3s slide-in animation; the logo shrinks to 35px max height and link line height drops to 30px. Below 1240px the class is still toggled but has no styles.
   - **<1240px:** `.site-nav` is hidden and `.menu-toggle` (34×34px, 22px icon, `--color-link`) is shown.
-  - **≤767px:** bar becomes static with `--color-surface` background, logo centred, toggle at `top: 40px; right: 10px`.
+  - **≤767px:** bar becomes static, logo centred, toggle at `top: 40px; right: 10px`.
 - **Viewer open:** `body.viewer-open .site-header { display: none; }`.
 
 ### Mobile drawer
@@ -499,7 +499,7 @@ There are no focus, active or disabled styles for `.btn`.
 </div>
 ```
 
-- `.gallery`: gutter margins, 40px bottom margin, faint "star field" `::before` (five radial-gradient dots, 220px tile, 0.35 opacity). `.gallery__inner` is centred.
+- `.gallery`: gutter margins, 40px bottom margin. `.gallery__inner` is centred.
 - `.gallery__title`: `#dde7e1`, 1px bottom border, `letter-spacing: -0.02em`.
 - `.filter-panel`: `min(980px, 100%)` wide, `--radius-lg`, gradient from surface to bg, shadow (§5). Groups after the first get a top divider and 16px spacing.
 - **Variants:**
@@ -651,7 +651,7 @@ Three inline SVG icons are defined in `build.js` (`ICONS`), extracted from the o
 | File | Use |
 |---|---|
 | `logo-mark.png` | Header logo (60×60, shown at max 60px tall, 35px when sticky) |
-| `texture-chiy-diamond.svg` | Chiy mat: stepped diamonds on a reed grid (64×64 tile, white at 1.5% / 3.4% opacity). Tiled as the `html` background, so it shows only in the margins outside `.page` |
+| `texture-chiy-diamond.svg` | Chiy mat: stepped diamonds on a reed grid (64×64 tile, white at 1.5% / 3.4% opacity). Tiled as the `html` background, so it runs behind the whole page |
 | `diamonds.svg` | Three outlined diamonds (72×24, 12px squares rotated 45°, 2px stroke, `rx="2"`). Used only as a CSS mask in `.diamond-heading::after`, so its stroke colour is irrelevant; the colour comes from `--accent` |
 | `favicon-32.png`, `favicon-192.png`, `favicon-180.png` | Favicons / Apple touch icon |
 

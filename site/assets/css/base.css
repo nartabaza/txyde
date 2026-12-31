@@ -10,27 +10,20 @@
 
 html {
   background-color: var(--color-bg);
-  /* Chiy mat: a stepped-diamond reed weave in the margins around the boxed page.
-     The page itself keeps a plain ground, so nothing behind text or photos changes. */
+  /* Chiy mat: a stepped-diamond reed weave behind the whole page. The page, header and
+     main have no ground of their own, so it runs unbroken; cards and bands cover it. */
   background-image: url("../img/brand/texture-chiy-diamond.svg");
   overflow-x: hidden;
 }
 
 body {
   margin: 0;
-  padding: var(--page-offset) 0;
   font-family: var(--font-body);
   font-size: var(--fs-body);
   line-height: var(--lh-body);
   color: var(--color-text);
   -webkit-font-smoothing: antialiased;
   -webkit-text-size-adjust: 100%;
-}
-
-@media (min-width: 1240px) {
-  body {
-    padding: var(--page-offset);
-  }
 }
 
 h1, h2, h3, h4, h5, h6, ul, figure {
