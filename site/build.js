@@ -302,15 +302,22 @@ ${[
 
 // ---- Search ----------------------------------------------------------------
 
+// A tag is shown once this many published photos have it, so that it never leads to a single photo.
+const MIN_TAG_PHOTOS = 3;
+
 // Every published photo with its draft categories and tags. A photo that is not classified yet
 // is still found by its title, place and description.
 function readSearchPhotos() {
   const { photos: classified } = readJSON(path.join(SRC, 'classification.json'));
-  return readCategories()
+  const published = readCategories()
     .flatMap((category) => category.photos.map((photo) => ({ ...photo, collection: category.slug })))
-    .sort((a, b) => a.id - b.id)
+    .sort((a, b) => a.id - b.id);
+  const counts = new Map();
+  published.forEach((p) => classified[p.id]?.tags.forEach((t) => counts.set(t, (counts.get(t) || 0) + 1)));
+  return published
     .map((photo) => {
-      const { categories = [], tags = [], media = '' } = classified[photo.id] || {};
+      const { categories = [], media = '' } = classified[photo.id] || {};
+      const tags = (classified[photo.id]?.tags || []).filter((t) => counts.get(t) >= MIN_TAG_PHOTOS);
       return { ...photo, categories, tags, media, tagList: tags.map((label) => ({ label, slug: slugify(label) })) };
     });
 }

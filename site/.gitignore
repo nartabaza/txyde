@@ -4,3 +4,5 @@ data/*.xlsx
 __pycache__/
 describe/batches/*/images/
 assets/review/images/
+# Tag workbooks: they quote research notes on photos that are not published, and this repo is public.
+describe/tags/

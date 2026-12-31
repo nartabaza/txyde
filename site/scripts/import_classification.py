@@ -3,13 +3,15 @@
 
     python scripts/import_classification.py
 
-Reads two workbooks that are not published:
+Reads three workbooks that are not published or committed:
   data/PhotoArchive_Master_Sheet_Categories Test.xlsx     Category (Primary) / (Secondary), Art type, Map
-  describe/tags/round-1/tag-discovery-round-1-full.xlsx   proposed tags and what to do with each one
+  describe/tags/round-1/tag-discovery-round-1-full.xlsx   the tags proposed for each photo
+  describe/tags/round-1/tag-review-for-team.xlsx          the tag list the team is reviewing
 
-Tags follow the "Suggested action" column of the Dictionary review tab: Launch tags are kept, a
-dropped tag becomes the tag it merges into, and the rest (Later, or dropped in favour of a filter)
-are left out. Media type only holds what the sheet records; nothing is guessed.
+A tag is kept when it is on the Launch tags or Future tags tab, unless its Decision there is Reject.
+A merged tag becomes the tag it merges into. Everything else is left out, including the tribes and
+peoples: they are only on the Questions tab until Beabars decides. build.js then hides tags with
+fewer than three published photos. Media type only holds what the sheet records; nothing is guessed.
 
 This is a draft for the team to try out. Once the archive sheet itself has the category columns and
 the approved tags, import_sheet.py should read them from there and this script can go.
@@ -24,7 +26,11 @@ import openpyxl
 ROOT = Path(__file__).resolve().parent.parent
 SHEET = ROOT / "data" / "PhotoArchive_Master_Sheet_Categories Test.xlsx"
 TAGS = ROOT / "describe" / "tags" / "round-1" / "tag-discovery-round-1-full.xlsx"
+REVIEW = ROOT / "describe" / "tags" / "round-1" / "tag-review-for-team.xlsx"
 OUT = ROOT / "src" / "classification.json"
+
+# Single photos that do not follow a merge: family portraits that include a cadet, not school photos.
+NOT_MERGED = {("974", "Students"), ("1215", "Students")}
 
 CATEGORIES = [
     "People & Portraits", "Life & Society", "Arts & Culture", "Military & Conflict",
@@ -48,17 +54,17 @@ def split(text):
 
 
 def main():
-    dictionary = {r["Tag"]: r for r in rows(TAGS, "Dictionary review", 0) if r["Tag"]}
-    launch = {tag for tag, r in dictionary.items() if r["Suggested action"] == "Launch"}
+    listed = [r for tab in ("Launch tags", "Future tags") for r in rows(REVIEW, tab, 0) if r["Tag"]]
+    synonyms = {r["Tag"]: split(r["Search synonyms"]) for r in listed if r["Decision"] != "Reject"}
+    renamed = {}
+    for r in rows(REVIEW, "Merged or left out", 0):
+        for start in ("Merge into ", "Rename to "):
+            if str(r["What we suggest"] or "").startswith(start):
+                renamed[r["Term"]] = r["What we suggest"][len(start):]
 
-    def final_tags(proposed):
-        tags = []
-        for tag in proposed:
-            entry = dictionary.get(tag, {})
-            tag = tag if tag in launch else entry.get("Merge into")
-            if tag in launch and tag not in tags:
-                tags.append(tag)
-        return sorted(tags)
+    def final_tags(photo, proposed):
+        tags = {renamed.get(tag, tag) for tag in proposed if (photo, tag) not in NOT_MERGED}
+        return sorted(tags & synonyms.keys())
 
     proposed = {str(r["File ID"]): split(r["Proposed tags"]) for r in rows(TAGS, "Records", 0) if r["File ID"]}
 
@@ -77,16 +83,13 @@ def main():
         media = r["Art type"] or ("Map" if r["Map"] is True else "")
         photos[photo] = {
             "categories": categories,
-            "tags": final_tags(proposed.get(photo, [])),
+            "tags": final_tags(photo, proposed.get(photo, [])),
             **({"media": media} if media else {}),
         }
 
     used = sorted({t for p in photos.values() for t in p["tags"]})
     # Other words for a tag, so that typing "hats" offers Traditional Headwear.
-    also = {tag: split(dictionary[tag]["Variants"]) for tag in used}
-    for tag, entry in dictionary.items():
-        if tag not in launch and entry["Merge into"] in also:
-            also[entry["Merge into"]] += [tag]
+    also = {tag: synonyms[tag] for tag in used}
 
     lines = ",\n".join(f"    {json.dumps(k)}: {json.dumps(photos[k], ensure_ascii=False)}" for k in sorted(photos, key=int))
     alias = ",\n".join(f"    {json.dumps(k)}: {json.dumps(v, ensure_ascii=False)}" for k, v in also.items() if v)
@@ -98,6 +101,9 @@ def main():
     json.loads(OUT.read_text(encoding="utf-8"))
 
     print(f"{len(photos)} photos, {len(used)} tags, {sum(not p['tags'] for p in photos.values())} photos without a tag")
+    changes = [r["Tag"] for r in listed if r["Decision"] == "Change"]
+    if changes:
+        print("Marked Change in the review sheet, kept as they are until it is edited: " + ", ".join(changes))
     if unknown:
         print("\n".join(unknown))
 
