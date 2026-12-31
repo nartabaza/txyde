@@ -1,0 +1,38 @@
+{
+  "_about": "Words the search treats as the same. variants: spellings of one name, the usual one first. places: other names for a place, listed under its name in the archive sheet.",
+  "variants": [
+    ["Devlet-Girey", "Dovlet-Girey"],
+    ["Yermakov", "Ermakov"],
+    ["Cherkes Ethem", "Çerkez Ethem", "Çerkes Ethem"],
+    ["Quneitra", "Qunaitra", "Kuneitra"],
+    ["Khadzhiko", "Khadjuque"],
+    ["Bolshoi Kechmai", "Bolshoi Kuchmai"],
+    ["Pseytuk", "Pseituk"],
+    ["Safer", "Sefer"],
+    ["Nawruzova", "Naurzoqu"],
+    ["Shkhalakhova", "Shkhelakhova"],
+    ["Khonagua", "Khonako"],
+    ["Kambot", "Kampot"],
+    ["Samgugh", "Samkough"],
+    ["Adnaniyeh", "Adnaniye"],
+    ["Azheghafe", "Ajeghafe", "Azhegafa"],
+    ["Shapsug", "Shapsugh", "Shabsug", "Shapsughs"],
+    ["Khushnyieh", "Khushnieh"],
+    ["Salmanyieh", "Salmanieh"],
+    ["Rihaniya", "Rehaniya"],
+    ["Shychepshyne", "Shichepshine", "Shichapshina"],
+    ["Pkhechech", "Pkhechich", "Pkhachach", "Pkhetsech"]
+  ],
+  "places": {
+    "Kabardino-Balkaria": ["kabarda", "kabardino", "kbr"],
+    "Adygea": ["adygeya", "adygheya", "adyghea"],
+    "Karachay-Cherkessia": ["karachay", "karachay cherkess", "karachay cherkess republic", "kchr"],
+    "Türkiye": ["turkey"],
+    "United Kingdom": ["uk", "britain", "england"],
+    "United States": ["usa", "america"],
+    "Saint-Petersburg": ["st petersburg", "petersburg"],
+    "Istanbul": ["constantinople"],
+    "Sukhum": ["sukhumi"],
+    "Al Quds": ["jerusalem"]
+  }
+}

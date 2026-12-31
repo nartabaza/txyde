@@ -1,0 +1,64 @@
+---
+title: Search the archive - TXYDE
+description: Search the photographs of the Circassian archive by subject, place, period and category.
+audience: preview
+styles: gallery
+scripts: gallery
+search: yes
+viewer: yes
+---
+<div class="section section--contained">
+  <div class="gallery search-page" data-tag-link="{{ base }}/search/?tag=">
+    <div class="gallery__inner">
+      <h1 class="text-h2 gallery__title">Search the archive</h1>
+
+      <form class="search-bar search-bar--page" role="search" action="{{ base }}/search/" data-search="{{ base }}/search.json">
+{{> search-field }}
+      </form>
+      <div class="search-chips" hidden></div>
+
+      <div class="search-layout">
+        <aside class="filter-panel search-filters" id="search-filters" aria-label="Filters">
+          <div class="search-filters__head">
+            <h2 class="filter-group__label">Filters</h2>
+            <button class="search-filters__close" type="button" aria-label="Close the filters">&times;</button>
+          </div>
+          <div class="search-filters__body"></div>
+          <div class="search-filters__foot">
+            <button class="filter-button filter-button--tag" type="button" data-clear>Clear all</button>
+            <button class="filter-button filter-button--tag is-active" type="button" data-done>Show photos</button>
+          </div>
+        </aside>
+
+        <div class="search-results">
+          <div class="search-status">
+            <button class="filter-button filter-button--tag search-status__filters" type="button" aria-controls="search-filters" aria-expanded="false">Filters</button>
+            <p class="search-status__text" role="status"></p>
+            <div class="search-sort">
+              <span id="search-sort-label">Sort</span>
+              <button class="search-sort__button" id="search-sort-button" type="button" aria-haspopup="listbox" aria-expanded="false" aria-controls="search-sort-list" aria-labelledby="search-sort-label search-sort-button">Best match</button>
+              <ul class="search-sort__list" id="search-sort-list" role="listbox" aria-labelledby="search-sort-label" tabindex="-1" hidden>
+                <li id="search-sort-best" role="option" data-value="best">Best match</li>
+                <li id="search-sort-oldest" role="option" data-value="oldest">Oldest first</li>
+                <li id="search-sort-newest" role="option" data-value="newest">Newest first</li>
+                <li id="search-sort-title" role="option" data-value="title">Title A&ndash;Z</li>
+              </ul>
+            </div>
+          </div>
+          <p class="search-note" hidden></p>
+
+          <div class="photo-grid">
+{{{ search.cards }}}
+          </div>
+
+          <div class="gallery__empty" hidden>
+            <p class="gallery__empty-text">No photos match all of this. Try fewer words, or remove a filter.</p>
+            <button class="filter-button filter-button--primary gallery__empty-reset" type="button" data-clear>Show all photos</button>
+          </div>
+        </div>
+      </div>
+
+      <p class="search-trial">The search is on trial. Its categories and tags are a draft for the team to review.</p>
+    </div>
+  </div>
+</div>

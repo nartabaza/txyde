@@ -7,6 +7,7 @@
 // Environment (used for the GitHub Pages preview):
 //   BASE_PATH=/txyde        prefix every site link, for hosting under a sub-path
 //   PREVIEW=1               no analytics, ask search engines not to index, and include the team's review pages
+//                           and the search
 //
 // Sources:
 //   src/site.json           site name, URL, navigation, analytics id, password gate
@@ -16,6 +17,8 @@
 //   src/pages/*.html        one file per page (front matter + HTML)
 //   src/categories/*.json   one file per photo category -> /<slug>/
 //   src/credibility.json    the credibility labels, from which score each starts, and what they mean
+//   src/classification.json draft categories and tags per photo (scripts/import_classification.py)
+//   src/search.json         spellings and place names the search treats as the same
 //   src/templates/*.html    page templates filled from data
 //   assets/                 copied as-is to dist/assets/
 
@@ -32,7 +35,12 @@ const PREVIEW = Boolean(process.env.PREVIEW);
 // The team's review and data-check pages ("audience: team" in the page's front matter) and their
 // files in assets/ are built for the preview and the local dev server only, never for the live site.
 const TEAM_PAGES = PREVIEW || process.argv.includes('--serve');
-const TEAM_ASSET = /^(review|quality)\b/;
+const TEAM_ASSET = /^(review|quality|search)\b/;
+
+// The search is on trial: the home page's search bar and the results page ("audience: preview") are
+// built where the team pages are. To put it on the live site, set this to true, take "search" out of
+// TEAM_ASSET and remove the trial note from src/pages/search.html.
+const SEARCH = TEAM_PAGES;
 
 // Icons extracted from the original theme's icon font (1000-unit em, baseline at 850).
 const glyph = (d, x = 0) =>
@@ -224,6 +232,40 @@ const renderCredibilityBands = (levels) =>
     })
     .join('\n');
 
+// A photo in a grid, with everything the viewer shows about it. The photo needs a tagList.
+function renderCard(p, copies, levels) {
+  const copy = copies[p.image];
+  const data = {
+    id: p.id ?? '',
+    country: p.country,
+    tags: p.tagList.map((t) => t.slug).join(','),
+    full: copy?.large || p.image,
+    'full-size': copy?.largeWidth ? `${copy.largeWidth}x${copy.largeHeight}` : '',
+    title: p.title,
+    year: p.year,
+    region: p.region,
+    // Older imports only kept one merged place name ("city"); show it as the locality until re-imported.
+    locality: p.locality ?? p.city,
+    sublocality: p.sublocality,
+    'tags-display': p.tagList.map((t) => t.label).join(', '),
+    description: p.description,
+    credibility: credibilityData(p, levels),
+  };
+  const attrs = Object.entries(data).map(([k, v]) => `data-${k}="${escape(v)}"`).join(' ');
+  const size = copy ? ` width="${copy.width}" height="${copy.height}"` : '';
+  return `        <article class="photo-card" ${attrs}>
+          <button class="photo-card__trigger" type="button" aria-label="View ${escape(p.title)}">
+            <img class="photo-card__image" src="${escape(copy?.thumb || p.thumb || p.image)}" alt="${escape(p.title)}"${size} loading="lazy" decoding="async">
+          </button>
+          <h2 class="photo-card__title">${escape(p.title)}</h2>
+        </article>`;
+}
+
+const readCategories = () =>
+  fs.readdirSync(path.join(SRC, 'categories'))
+    .filter((f) => f.endsWith('.json'))
+    .map((f) => readJSON(path.join(SRC, 'categories', f)));
+
 function renderCategory(category, template, partials, copies, levels) {
   const photos = category.photos.map((photo) => ({
     ...photo,
@@ -253,37 +295,42 @@ ${[
         </div>`
     : '';
 
-  const cards = photos
-    .map((p) => {
-      const copy = copies[p.image];
-      const data = {
-        id: p.id ?? '',
-        country: p.country,
-        tags: p.tagList.map((t) => t.slug).join(','),
-        full: copy?.large || p.image,
-        'full-size': copy?.largeWidth ? `${copy.largeWidth}x${copy.largeHeight}` : '',
-        title: p.title,
-        year: p.year,
-        region: p.region,
-        // Older imports only kept one merged place name ("city"); show it as the locality until re-imported.
-        locality: p.locality ?? p.city,
-        sublocality: p.sublocality,
-        'tags-display': p.tagList.map((t) => t.label).join(', '),
-        description: p.description,
-        credibility: credibilityData(p, levels),
-      };
-      const attrs = Object.entries(data).map(([k, v]) => `data-${k}="${escape(v)}"`).join(' ');
-      const size = copy ? ` width="${copy.width}" height="${copy.height}"` : '';
-      return `        <article class="photo-card" ${attrs}>
-          <button class="photo-card__trigger" type="button" aria-label="View ${escape(p.title)}">
-            <img class="photo-card__image" src="${escape(copy?.thumb || p.thumb || p.image)}" alt="${escape(p.title)}"${size} loading="lazy" decoding="async">
-          </button>
-          <h2 class="photo-card__title">${escape(p.title)}</h2>
-        </article>`;
-    })
-    .join('\n');
+  const cards = photos.map((p) => renderCard(p, copies, levels)).join('\n');
 
   return render(template, { ...category, placeButtons, tagGroup, cards }, partials);
+}
+
+// ---- Search ----------------------------------------------------------------
+
+// Every published photo with its draft categories and tags. A photo that is not classified yet
+// is still found by its title, place and description.
+function readSearchPhotos() {
+  const { photos: classified } = readJSON(path.join(SRC, 'classification.json'));
+  return readCategories()
+    .flatMap((category) => category.photos.map((photo) => ({ ...photo, collection: category.slug })))
+    .sort((a, b) => a.id - b.id)
+    .map((photo) => {
+      const { categories = [], tags = [], media = '' } = classified[photo.id] || {};
+      return { ...photo, categories, tags, media, tagList: tags.map((label) => ({ label, slug: slugify(label) })) };
+    });
+}
+
+// What search-engine.js looks through.
+function writeSearchData(photos, copies, levels) {
+  const { categories, tagAliases } = readJSON(path.join(SRC, 'classification.json'));
+  const { variants, places } = readJSON(path.join(SRC, 'search.json'));
+  const data = {
+    variants, places, categories, tagAliases,
+    credibility: levels.map((l) => l.label).reverse(),
+    photos: photos.map((p) => ({
+      id: p.id, title: p.title, description: p.description, collection: p.collection,
+      categories: p.categories, tags: p.tags, media: p.media, year: p.year,
+      country: p.country, region: p.region, locality: p.locality, sublocality: p.sublocality,
+      credibility: p.credibility?.label || '',
+      thumb: copies[p.image]?.thumb || p.thumb || p.image,
+    })),
+  };
+  fs.writeFileSync(path.join(OUT, 'search.json'), JSON.stringify(data));
 }
 
 // ---- Build -----------------------------------------------------------------
@@ -302,6 +349,15 @@ function build() {
   const env = { site, partials, layout };
   const { levels } = readJSON(path.join(SRC, 'credibility.json'));
   const credibilityBands = renderCredibilityBands(levels);
+  const copies = readImageCopies();
+  const viewer = render(partials.viewer, { credibilityLevels: JSON.stringify(levels) }, partials);
+  const search = { bar: '', cards: '' };
+  if (SEARCH) {
+    const photos = readSearchPhotos();
+    writeSearchData(photos, copies, levels);
+    search.bar = render(partials['search-bar'], { base: BASE }, partials);
+    search.cards = photos.map((p) => renderCard(p, copies, levels)).join('\n');
+  }
   const built = [];
 
   // Plain pages
@@ -310,19 +366,26 @@ function build() {
     const url = name === 'index' ? '/' : `/${name}/`;
     const { data, body } = parseFrontMatter(read(path.join(SRC, 'pages', file)));
     if (data.audience === 'team' && !TEAM_PAGES) continue;
+    if (data.audience === 'preview' && !SEARCH) continue;
     const list = (value) => (value ? value.split(',').map((s) => s.trim()) : []);
     // Page bodies may use {{ site.* }}, {{ base }} and {{{ icons.* }}} (the review page reads its settings this way),
-    // and {{{ credibilityBands }}}.
-    const content = render(body, { site, base: BASE, icons: ICONS, credibilityBands }, partials);
-    writePage(url, renderDocument(env, { ...data, url, styles: list(data.styles), scripts: list(data.scripts), content }));
+    // {{{ credibilityBands }}} and {{{ search.* }}}. "search: yes" loads the search on the page, "viewer: yes" the photo viewer.
+    const content = render(body, { site, base: BASE, icons: ICONS, credibilityBands, search }, partials);
+    const extra = data.search && SEARCH;
+    writePage(url, renderDocument(env, {
+      ...data,
+      url,
+      styles: [...list(data.styles), ...(extra ? ['search'] : [])],
+      scripts: [...list(data.scripts), ...(extra ? ['search-engine', 'search'] : [])],
+      content,
+      afterPage: data.viewer ? viewer : '',
+    }));
     built.push(url);
   }
 
   // Category gallery pages
   const template = read(path.join(SRC, 'templates', 'category.html'));
-  const copies = readImageCopies();
-  for (const file of fs.readdirSync(path.join(SRC, 'categories')).filter((f) => f.endsWith('.json'))) {
-    const category = readJSON(path.join(SRC, 'categories', file));
+  for (const category of readCategories()) {
     const url = `/${category.slug}/`;
     writePage(url, renderDocument(env, {
       url,
@@ -331,7 +394,7 @@ function build() {
       styles: ['gallery'],
       scripts: ['gallery'],
       content: renderCategory(category, template, partials, copies, levels),
-      afterPage: render(partials.viewer, { credibilityLevels: JSON.stringify(levels) }, partials),
+      afterPage: viewer,
     }));
     built.push(url);
   }

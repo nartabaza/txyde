@@ -159,6 +159,14 @@ Photos the workbook does not score yet take their total and label from `data/cre
 
 The labels, the scores they start at and their one-line explanations are in `src/credibility.json`. The labels must match the workbook's. Scores that no longer fit a decision by the researcher are listed in `describe/issues/credibility-conflicts.csv`.
 
+## Search (on trial, preview only)
+
+The home page's search bar and the results page (`/search/`) are built for the preview and the local dev server, not for the live site. The switch and the steps for going live are at `SEARCH` in `build.js`.
+
+- **Categories and tags** come from `src/classification.json`, a draft made from the team's two workbooks by `python scripts/import_classification.py`. They are not in the live archive sheet yet, so they change only when that script is run again. The Homeland and Diaspora pages still show the sheet's own keywords.
+- **Spellings and place names** that count as the same (Ajeghafe and Azheghafe, Turkey and Türkiye) are in `src/search.json`.
+- A photo added to the sheet later is found by its title, place and description, but has no category or tags until the script is run with it.
+
 The welcome slideshow (`gate.slides` in `src/site.json`) and the photos on the home page are chosen by hand, so they do not follow the Status column.
 
 The copies of the sheet in `data/` are neither published nor committed. Open questions about the data are tracked in `data/REVIEW-NOTES.md`.

@@ -1,0 +1,720 @@
+/* ==========================================================================
+   Search: the bar on the home page and the results page (/search/).
+   Built from the gallery's parts: the filter panel's surface and labels, its
+   pill buttons with the teal active state, and the photo cards.
+   ========================================================================== */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
+
+/* ---- The bar ------------------------------------------------------------ */
+
+.search-bar {
+  position: relative;
+  scroll-margin-top: 90px; /* clears the pinned header bar */
+  z-index: 2;
+  max-width: 620px;
+  overflow: visible;
+  text-align: left;
+}
+/* The home hero sits above the category cards, so the list under the bar can cover them */
+.home-hero {
+  z-index: 1;
+}
+/* On phones the hero's text and the bar share the full width, so both are centred on the screen */
+@media (max-width: 767px) {
+  .home-hero__intro {
+    padding-right: 0;
+  }
+  .home-hero .search-bar > * {
+    text-align: left;
+  }
+}
+
+.search-field {
+  display: flex;
+  align-items: center;
+  height: 52px;
+  border: 1px solid rgb(75 85 99 / 0.75);
+  border-radius: var(--radius-pill);
+  background: var(--color-surface);
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+.search-field:hover {
+  border-color: rgb(107 119 128 / 0.9);
+}
+.search-field:focus-within {
+  border-color: var(--color-teal);
+  box-shadow: 0 0 0 3px rgb(47 95 107 / 0.24);
+}
+
+.search-field__submit,
+.search-field__clear {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 50px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  color: #aeb4bd;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+.search-field__submit:hover,
+.search-field__clear:hover {
+  color: var(--color-text);
+}
+.search-field__submit svg {
+  width: 20px;
+  height: 20px;
+  margin-left: 6px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5; /* as fine as the lines of the logo */
+  stroke-linecap: round;
+}
+.search-field__clear {
+  font: 24px / 1 var(--font-body);
+}
+.search-field__clear[hidden] {
+  display: none;
+}
+
+.search-field__text {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.search-field__input,
+.search-field__mirror {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  font: 17px / 50px var(--font-body);
+  letter-spacing: 0;
+}
+.search-field__input {
+  position: relative;
+  display: block;
+  height: 50px;
+  outline: none;
+  background: transparent;
+  color: var(--color-text);
+}
+.search-field__input::placeholder {
+  color: #aeb4bd;
+  opacity: 1;
+}
+.search-field__mirror {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  color: var(--color-text);
+  white-space: pre;
+  pointer-events: none;
+}
+.search-field__mirror span {
+  display: inline-block;
+}
+.search-bar.is-ready .search-field__input {
+  color: transparent;
+  caret-color: var(--color-text);
+}
+.search-bar:not(.is-ready) .search-field__mirror {
+  display: none;
+}
+.search-field__mirror .search-field__filter {
+  display: inline;
+  padding: 3px 0;
+  border-radius: 4px;
+  background: rgb(47 95 107 / 0.75);
+  box-shadow: 0 0 0 1px rgb(47 95 107 / 0.75);
+  color: #f2f7f8;
+}
+
+.search-field__submit:focus-visible,
+.search-field__clear:focus-visible,
+.search-chip button:focus-visible,
+.search-chips .tag:focus-visible,
+.search-more:focus-visible,
+.search-filters summary:focus-visible,
+.search-filters__close:focus-visible,
+.search-page .filter-button:focus-visible,
+.search-sort__button:focus-visible,
+.search-option:has(:focus-visible) {
+  outline: 2px solid var(--color-sand);
+  outline-offset: 2px;
+}
+
+/* ---- Home page: the list under the bar ---------------------------------- */
+
+.search-drop {
+  position: absolute;
+  top: calc(100% + 8px);
+  left: 0;
+  right: 0;
+  padding: 8px;
+  border: 1px solid rgb(75 85 99 / 0.75);
+  border-radius: var(--radius-lg);
+  background: var(--color-surface);
+  box-shadow: 0 18px 50px rgb(0 0 0 / 0.55);
+  animation: search-drop-in var(--dur-fast) var(--ease);
+}
+.search-drop[hidden] {
+  display: none;
+}
+@keyframes search-drop-in {
+  from { opacity: 0; transform: translateY(-4px); }
+}
+.search-drop .search-chips {
+  justify-content: flex-start;
+  margin: 4px 4px 8px;
+}
+
+.search-drop__option {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  color: #e6e8ec;
+  font-size: 15px;
+  line-height: 1.35;
+}
+.search-drop__option:hover,
+.search-drop__option[aria-selected="true"] {
+  background: rgb(255 255 255 / 0.06);
+}
+.search-drop__photo img {
+  flex: none;
+  width: 64px;
+  height: 48px;
+  border-radius: var(--radius-xs);
+  object-fit: cover;
+}
+.search-drop__title,
+.search-drop__meta {
+  display: block;
+}
+.search-drop__title {
+  color: #e9eef2;
+  font-size: 16px;
+}
+.search-drop__meta {
+  margin-top: 2px;
+  color: #aeb4bd;
+  font-size: 13px;
+}
+.search-drop__all {
+  margin-top: 8px;
+  padding-block: 12px;
+  border-top: 1px solid rgb(75 85 99 / 0.28);
+  border-radius: 0 0 var(--radius-sm) var(--radius-sm);
+}
+.search-drop__none {
+  margin: 0;
+  padding: 10px;
+  color: #c9d0d8;
+}
+
+/* The small capitals that say what kind of filter a word is */
+.search-drop__offer small,
+.search-chip small {
+  color: #aeb4bd;
+  font: 11px / 1 var(--font-sans);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+.search-drop__offer small {
+  flex: none;
+  min-width: 64px;
+}
+.search-drop__hint {
+  margin-left: auto;
+  color: #aeb4bd;
+  font-size: 13px;
+}
+
+/* ---- Filters in use and on offer ---------------------------------------- */
+
+.search-chips {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.search-chips[hidden] {
+  display: none;
+}
+.search-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 0 4px 0 12px;
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: var(--radius-pill);
+  background: var(--color-teal);
+  color: #f2f7f8;
+  font-size: 14px;
+  line-height: 30px;
+}
+.search-chip small {
+  color: rgb(242 247 248 / 0.8);
+}
+.search-chip button {
+  min-width: 26px;
+  height: 26px;
+  padding: 0;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: none;
+  color: inherit;
+  font: 18px / 1 var(--font-body);
+  cursor: pointer;
+}
+.search-chip button:hover {
+  background: rgb(255 255 255 / 0.16);
+}
+.search-chip .search-chip__word {
+  font-size: 14px;
+}
+.search-chip .search-chip__word:hover {
+  background: none;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.search-chips .tag {
+  padding: 8px 12px;
+  color: #c9d0d8;
+  font-family: var(--font-body);
+  cursor: pointer;
+}
+
+.search-more {
+  padding: 6px 0;
+  border: 0;
+  background: none;
+  color: #c9d0d8;
+  font: 13.5px / 1.4 var(--font-body);
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.search-more:hover {
+  color: #fff;
+}
+
+/* ---- Results page ------------------------------------------------------- */
+
+.search-bar--page {
+  width: min(780px, 100%);
+  max-width: none;
+  margin: 14px auto 0;
+}
+.search-page .search-chips {
+  margin-top: 14px;
+}
+
+.search-layout {
+  display: grid;
+  grid-template-columns: 264px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+  margin-top: 30px;
+}
+
+/* Nothing shows until the address has been read, so other photos never flash first */
+@media (scripting: enabled) {
+  .search-page:not(.is-ready) .photo-grid,
+  .search-page:not(.is-ready) .search-filters,
+  .search-page:not(.is-ready) .search-sort {
+    visibility: hidden;
+  }
+}
+.search-page.is-broken .search-filters,
+.search-page.is-broken .search-sort {
+  visibility: hidden;
+}
+
+.search-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px 16px;
+  min-height: 38px;
+  text-align: left;
+}
+.search-status__text {
+  flex: 1 1 260px;
+  margin: 0;
+  color: #c9d0d8;
+  line-height: 1.5;
+}
+.search-status__text b {
+  color: var(--color-text);
+  font-weight: 400;
+}
+.search-status__filters {
+  display: none;
+}
+.search-sort {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #aeb4bd;
+  font-size: 14px;
+}
+.search-sort {
+  position: relative;
+  z-index: 2; /* its list opens over the photos */
+}
+.search-sort__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-width: 146px;
+  height: 38px;
+  padding: 0 16px;
+  border: 1px solid rgb(75 85 99 / 0.55);
+  border-radius: var(--radius-pill);
+  background: rgb(17 20 24);
+  color: #e6e8ec;
+  font: 14px var(--font-body);
+  cursor: pointer;
+  transition: border-color 0.2s ease-in-out;
+}
+.search-sort__button:hover,
+.search-sort__button[aria-expanded="true"] {
+  border-color: rgb(107 119 128 / 0.9);
+}
+.search-sort__button::after {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin-top: -4px;
+  border: solid #aeb4bd;
+  border-width: 0 1.5px 1.5px 0;
+  rotate: 45deg;
+}
+.search-sort__list {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  min-width: 170px;
+  padding: 6px;
+  border: 1px solid rgb(75 85 99 / 0.75);
+  border-radius: var(--radius-md);
+  outline: none;
+  background: var(--color-surface);
+  box-shadow: 0 18px 50px rgb(0 0 0 / 0.55);
+  text-align: left;
+  animation: search-drop-in var(--dur-fast) var(--ease);
+}
+.search-sort__list[hidden] {
+  display: none;
+}
+.search-sort__list li {
+  padding: 9px 12px;
+  border-radius: 8px;
+  color: #c9d0d8;
+  font-size: 14.5px;
+  line-height: 1.35;
+  cursor: pointer;
+}
+.search-sort__list li + li {
+  margin-top: 2px;
+}
+.search-sort__list .is-active {
+  background: rgb(255 255 255 / 0.06);
+}
+.search-sort__list [aria-selected="true"] {
+  background: var(--color-teal);
+  color: #f2f7f8;
+}
+.search-sort__list [aria-selected="true"].is-active {
+  filter: brightness(1.06);
+}
+.search-note {
+  margin: 6px 0 0;
+  color: #aeb4bd;
+  font-size: 14px;
+  line-height: 1.5;
+  text-align: left;
+}
+.search-note[hidden] {
+  display: none;
+}
+
+/* Photo cards: the gallery's own, in a narrower column */
+.search-page .photo-card {
+  padding: 14px;
+}
+.search-page .photo-card__title {
+  margin-bottom: 0;
+  line-height: 1.4;
+}
+.photo-card__meta,
+.photo-card__match {
+  margin: 4px 0 0;
+  color: #aeb4bd;
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.photo-card__match {
+  color: #c9d0d8;
+}
+.photo-card__match[hidden],
+.photo-card__meta:empty {
+  display: none;
+}
+
+.search-page mark,
+.search-drop mark {
+  padding: 0 1px;
+  border-radius: 2px;
+  background: rgb(229 208 190 / 0.2); /* sand */
+  color: #f3e6da;
+}
+
+.search-page .gallery__empty {
+  margin-top: 48px;
+}
+.search-trial {
+  margin: 28px 0 0;
+  color: #aeb4bd;
+  font-size: 14px;
+}
+
+.viewer__tags li:has(a) {
+  padding: 0;
+}
+.viewer__tags a {
+  display: block;
+  padding: 4px 10px;
+  border-radius: inherit;
+  color: inherit;
+}
+.viewer__tags a:hover {
+  color: #fff;
+  background: rgb(255 255 255 / 0.07);
+}
+
+/* ---- Filter panel ------------------------------------------------------- */
+
+.search-filters {
+  width: auto;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+}
+.search-filters__head,
+.search-filters__foot {
+  display: none;
+}
+.search-filters__body {
+  padding: 16px 14px;
+}
+
+.search-filters .filter-group__label {
+  margin: 0;
+}
+.search-filters summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 8px;
+  border-radius: var(--radius-xs);
+  line-height: 1.6;
+  list-style: none;
+  cursor: pointer;
+}
+.search-filters summary::-webkit-details-marker {
+  display: none;
+}
+.search-filters summary:hover {
+  opacity: 1;
+}
+.search-filters summary::after {
+  content: "";
+  flex: none;
+  width: 6px;
+  height: 6px;
+  margin: 0 3px 3px 10px;
+  border: solid #aeb4bd;
+  border-width: 0 1.5px 1.5px 0;
+  rotate: 45deg;
+}
+.search-filters [open] > summary {
+  margin-bottom: 6px;
+}
+.search-filters [open] > summary::after {
+  margin-bottom: -3px;
+  rotate: -135deg;
+}
+
+/* One value: a row that turns teal when it is on, like the gallery's filter buttons */
+.search-option {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 32px;
+  margin-bottom: 2px;
+  padding: 5px 10px;
+  border-radius: 16px;
+  color: #c9d0d8;
+  font-size: 14.5px;
+  line-height: 1.35;
+  cursor: pointer;
+  transition: background-color 0.2s ease-in-out;
+}
+.search-option input {
+  position: absolute;
+  inset: 0;
+  margin: 0;
+  opacity: 0;
+  cursor: inherit;
+}
+.search-option:hover {
+  background: rgb(255 255 255 / 0.06);
+}
+.search-option:has(:checked) {
+  background: var(--color-teal);
+  color: #f2f7f8;
+}
+.search-option:has(:disabled) {
+  background: none;
+  opacity: 0.45;
+  cursor: default;
+}
+.search-option--nested {
+  margin-left: 14px;
+}
+.search-option__count {
+  margin-left: auto;
+  color: #aeb4bd;
+  font: 12px / 1 var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+.search-option:has(:checked) .search-option__count {
+  color: inherit;
+}
+.search-filters .search-more {
+  margin-left: 10px;
+}
+
+/* On wide screens the panel stays in view beside the photos, with its own scroll */
+@media (min-width: 960px) {
+  .search-filters {
+    position: sticky;
+    top: 84px; /* clears the pinned header bar */
+    max-height: calc(100vh - 108px);
+    overflow-y: auto;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(75 85 99 / 0.75) transparent;
+  }
+}
+@media (max-width: 1239px) {
+  .search-page .photo-grid { columns: 2; }
+}
+
+/* Below that it opens over the page as a sheet */
+@media (max-width: 959px) {
+  .search-layout {
+    display: block;
+    margin-top: 22px;
+  }
+  .search-status__filters {
+    display: inline-flex;
+    min-height: 38px;
+    padding: 0 16px;
+  }
+  .search-status__text {
+    order: 1;
+    flex-basis: 100%;
+  }
+  .search-sort {
+    margin-left: auto;
+  }
+
+  .search-filters {
+    display: none;
+  }
+  body.filters-open {
+    overflow: hidden;
+  }
+  body.filters-open .site-header {
+    visibility: hidden;
+  }
+  body.filters-open .search-filters {
+    position: fixed;
+    inset: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    border: 0;
+    border-radius: 0;
+    background: var(--color-surface);
+    animation: search-drop-in var(--dur) var(--ease);
+  }
+  .search-filters__head,
+  .search-filters__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 10px 16px;
+  }
+  .search-filters__head {
+    border-bottom: 1px solid rgb(75 85 99 / 0.28);
+  }
+  .search-filters__close {
+    width: 44px;
+    height: 44px;
+    margin-right: -12px;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: #e6e8ec;
+    font: 28px / 1 var(--font-body);
+    cursor: pointer;
+  }
+  .search-filters__foot {
+    padding-bottom: calc(10px + env(safe-area-inset-bottom));
+    border-top: 1px solid rgb(75 85 99 / 0.28);
+  }
+  .search-filters__foot .filter-button {
+    min-height: 44px;
+    padding: 0 18px;
+    font-size: 15px;
+  }
+  .search-filters__foot [data-done] {
+    flex: 1;
+  }
+  .search-filters__body {
+    flex: 1;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+  .search-option {
+    min-height: 44px;
+    border-radius: 22px;
+    font-size: 16px;
+  }
+}
+@media (max-width: 599px) {
+  .search-page .photo-grid { columns: 1; }
+}

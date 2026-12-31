@@ -42,7 +42,11 @@
 
   const inPlace = (card) => filters.place === 'all' || card.dataset.country === filters.place;
 
+  // The search page has no filter buttons here: search.js decides which cards show, and in what order.
+  const searched = !placeButtons.length;
+
   function applyFilters() {
+    if (searched) return;
     let shown = 0;
     cards.forEach((card) => {
       const match = inPlace(card) && (filters.tag === 'all' || cardTags.get(card).includes(filters.tag));
@@ -235,7 +239,12 @@
     const tags = (data.tagsDisplay || '').split(', ').filter(Boolean);
     view.tags.replaceChildren(...tags.map((tag) => {
       const li = document.createElement('li');
-      li.textContent = tag;
+      if (gallery.dataset.tagLink) { // on the search page a tag shows every photo that has it
+        const link = document.createElement('a');
+        link.href = gallery.dataset.tagLink + encodeURIComponent(tag);
+        link.textContent = tag;
+        li.append(link);
+      } else li.textContent = tag;
       return li;
     }));
     view.tags.hidden = !tags.length;
@@ -305,10 +314,24 @@
   const ownsHistoryEntry = () => Boolean(history.state && history.state.txydeViewer);
   let opener = null;
 
+  // The photos Next and Previous go through, in the order they stand on the page.
+  function listVisible(card) {
+    visible = Array.from(gallery.querySelectorAll('.photo-card')).filter((c) => !c.hidden);
+    if (!visible.includes(card)) visible = [card]; // a shared link to a photo the search leaves out
+    current = visible.indexOf(card);
+  }
+
+  // search.js has changed the results: a photo opened from a link now belongs to them.
+  gallery.addEventListener('search:results', () => {
+    if (!isOpen()) return;
+    listVisible(visible[current]);
+    view.counter.textContent = `${current + 1} / ${visible.length}`;
+    view.prev.disabled = view.next.disabled = visible.length <= 1;
+  });
+
   function open(card, { fromHistory = false } = {}) {
     if (card.hidden) resetFilters();
-    visible = cards.filter((c) => !c.hidden);
-    current = Math.max(visible.indexOf(card), 0);
+    listVisible(card);
 
     if (!fromHistory) history.pushState({ txydeViewer: true }, '', photoHash(card) || location.href);
     if (isOpen()) return show({ wait: true });

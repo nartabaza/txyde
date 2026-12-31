@@ -11,6 +11,7 @@ Everything here describes what is already in the code. The source of truth is:
 | `assets/css/home.css` | Home page sections (loaded only by `index.html` via `styles: home`) |
 | `assets/css/gallery.css` | Category gallery and photo viewer (loaded only on category pages) |
 | `assets/css/credibility.css` | The "How we score" page (loaded only by `credibility.html`) |
+| `assets/css/search.css` | The search bar and the results page (loaded where front matter says `search: yes`; preview only for now) |
 
 `tokens.css`, `base.css` and `layout.css` load on every page (see `src/layouts/base.html`).
 
@@ -590,6 +591,18 @@ There are no focus, active or disabled styles for `.btn`.
 - **Panel:** 310px on `#111618`, `--radius-md`, hairline border. Label, score out of 100, one sentence, a thin bar per criterion, and the link to `/credibility/`. The bars are grey, so gold keeps one meaning.
 - **States:** the panel opens on hover, click or Enter. It closes when the pointer or the focus leaves, on Escape (the viewer stays open), on scroll, and when another photo is shown. A photo without a score hides the whole line; one with only a total hides the bars.
 - **Touch, or ≤600px:** the panel comes up from the bottom over a dimmed backdrop, with a close button and the link as a pill.
+
+### Search bar and results page (on trial, preview only)
+
+**Purpose:** search the whole archive. The bar sits in the home hero under the tagline; `/search/` shows the results. Partials `search-bar.html` and `search-field.html`, page `src/pages/search.html`, styles in `search.css`, matching in `search-engine.js`, behaviour in `search.js`.
+
+- **Bar:** `.search-field`, a 52px pill on `--color-surface` with the gallery's hairline border and a fine-line magnifier (1.5px, like the logo). Focus is the gallery's teal ring. Words that act as filters are tinted teal where they stand (`.search-field__filter`, in a copy of the text behind the transparent input).
+- **List under the bar** (home only): `.search-drop`, `--radius-lg`. Filters on offer, four photos, "See all". Arrow keys, Enter and Escape work. On a short screen the bar moves up once to make room.
+- **Results page:** the gallery's title, photo cards and viewer. `.search-filters` is the filter panel beside the photos (264px, sticky). Each value is a row (`.search-option`) that turns teal when on, like `.filter-button.is-active`; values that would leave no photos are dimmed. Below 960px the panel opens as a full-screen sheet.
+- **Sort:** `.search-sort`, a pill button with its own list (`--radius-md`, chosen option teal) in place of the browser's menu.
+- **Chips:** `.search-chip` (teal pill) is a filter in use; an outlined `.tag` is one on offer.
+- **Matches** are marked with the sand tint, as on the review pages.
+- **Colour:** forest and brick are not used, although Homeland and Diaspora are filters here: a chosen filter is always teal.
 
 ### Data check pages (internal)
 
