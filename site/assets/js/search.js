@@ -13,6 +13,7 @@
   const mirror = form.querySelector('.search-field__mirror span');
   const clear = form.querySelector('.search-field__clear');
   const state = emptyState();
+  const log = window.TxydeSearchLog; // the trial's search log, search-log.js
   let engine = null;
   let last = null; // the latest result of engine.run
 
@@ -111,6 +112,11 @@
     if (!engine) return;
     if (PAGE) renderPage();
     else renderDrop();
+    log?.changed({
+      words: state.q.trim(),
+      filters: KINDS.flatMap((k) => [...last.filters[k]].map((v) => `${KIND_LABEL[k]}: ${engine.label(k, v)}`)).join('; '),
+      results: last.results.length,
+    });
   }
 
   input.addEventListener('input', () => {
@@ -216,6 +222,7 @@
     });
     form.addEventListener('submit', (e) => {
       e.preventDefault();
+      log?.settle();
       location.href = resultsPage();
     });
     // Coming back with the browser's Back button, the words are still in the bar.
@@ -488,7 +495,7 @@
     });
     narrow.addEventListener('change', () => { if (!narrow.matches) setSheet(false); });
 
-    form.addEventListener('submit', (e) => { e.preventDefault(); if (narrow.matches) input.blur(); });
+    form.addEventListener('submit', (e) => { e.preventDefault(); log?.settle(); if (narrow.matches) input.blur(); });
 
     load().then(() => {
       fromQuery();
@@ -497,6 +504,7 @@
     }, () => {
       page.classList.add('is-ready', 'is-broken');
       status.textContent = 'The search did not load. Reload the page to try again.';
+      log?.broken(new URLSearchParams(location.search).get('q') || '');
     });
   }
 })();

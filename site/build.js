@@ -42,6 +42,10 @@ const TEAM_ASSET = /^(review|quality|search)\b/;
 // TEAM_ASSET and remove the trial note from src/pages/search.html.
 const SEARCH = TEAM_PAGES;
 
+// Where the search log goes (assets/js/search-log.js): the review pages' web app, from the preview only.
+// Empty on the local dev server, which prints the log in the browser's console. SEARCH_LOG overrides it, for tests.
+const searchLog = (site) => process.env.SEARCH_LOG ?? (PREVIEW ? site.review?.endpoint || '' : '');
+
 // Icons extracted from the original theme's icon font (1000-unit em, baseline at 850).
 const glyph = (d, x = 0) =>
   `<svg class="icon" viewBox="0 0 1000 1000" aria-hidden="true"><path transform="matrix(1 0 0 -1 ${x} 850)" d="${d}"/></svg>`;
@@ -362,7 +366,7 @@ function build() {
   if (SEARCH) {
     const photos = readSearchPhotos();
     writeSearchData(photos, copies, levels);
-    search.bar = render(partials['search-bar'], { base: BASE }, partials);
+    search.bar = render(partials['search-bar'], { base: BASE, searchLog: searchLog(site) }, partials);
     search.cards = photos.map((p) => renderCard(p, copies, levels)).join('\n');
   }
   const built = [];
@@ -377,13 +381,13 @@ function build() {
     const list = (value) => (value ? value.split(',').map((s) => s.trim()) : []);
     // Page bodies may use {{ site.* }}, {{ base }} and {{{ icons.* }}} (the review page reads its settings this way),
     // {{{ credibilityBands }}} and {{{ search.* }}}. "search: yes" loads the search on the page, "viewer: yes" the photo viewer.
-    const content = render(body, { site, base: BASE, icons: ICONS, credibilityBands, search }, partials);
+    const content = render(body, { site, base: BASE, icons: ICONS, credibilityBands, search, searchLog: searchLog(site) }, partials);
     const extra = data.search && SEARCH;
     writePage(url, renderDocument(env, {
       ...data,
       url,
       styles: [...list(data.styles), ...(extra ? ['search'] : [])],
-      scripts: [...list(data.scripts), ...(extra ? ['search-engine', 'search'] : [])],
+      scripts: [...list(data.scripts), ...(extra ? ['search-engine', 'search-log', 'search'] : [])],
       content,
       afterPage: data.viewer ? viewer : '',
     }));

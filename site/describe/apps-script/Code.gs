@@ -11,7 +11,7 @@
  * file and Uploader.gs, set the script properties SHEET_ID, OPS_SHEET_ID and REVIEW_KEY, run setup() once, then
  * Deploy → New deployment → Web app (execute as: me, who has access: anyone).
  *
- * Every request must carry the review key. The page asks the reviewer for it once.
+ * Every request must carry the review key, except the search log's (Searches.gs). The page asks the reviewer for it once.
  */
 
 const SHEET_NAME = 'Review';
@@ -46,6 +46,7 @@ function doGet(e) {
 function doPost(e) {
   return respond(() => {
     const body = JSON.parse(e.postData.contents || '{}');
+    if (body.action === 'logSearch') return logSearch(body); // Searches.gs: the one action open to the public page
     checkKey(body.key);
     const lock = LockService.getScriptLock();
     lock.waitLock(20000);
@@ -62,11 +63,12 @@ function doPost(e) {
   });
 }
 
-/** Run once from the editor: creates the Review and Data checks tabs with their header rows. */
+/** Run once from the editor: creates the Review, Data checks and Searches tabs with their header rows. */
 function setup() {
   sheet();
   checksSheet();
   recordsSheet();
+  searchesSheet();
   if (!PropertiesService.getScriptProperties().getProperty('REVIEW_KEY')) {
     throw new Error('Now set the script property REVIEW_KEY (Project Settings → Script properties).');
   }

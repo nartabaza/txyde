@@ -341,6 +341,10 @@
   .search-page:not(.is-ready) .search-sort {
     visibility: hidden;
   }
+  /* Not only invisible: the browser would download photos from the whole archive before the results' own */
+  .search-page:not(.is-ready) .photo-grid {
+    display: none;
+  }
 }
 .search-page.is-broken .search-filters,
 .search-page.is-broken .search-sort {
@@ -496,6 +500,34 @@
   margin: 28px 0 0;
   color: #aeb4bd;
   font-size: 14px;
+}
+
+.search-tester {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 12px;
+  color: #aeb4bd;
+  font-size: 14px;
+}
+.search-tester[hidden] {
+  display: none;
+}
+.search-tester input {
+  width: 180px;
+  height: 36px;
+  padding: 0 14px;
+  border: 1px solid rgb(75 85 99 / 0.75);
+  border-radius: var(--radius-pill);
+  outline: none;
+  background: var(--color-surface);
+  color: var(--color-text);
+  font: 14px / 1 var(--font-body);
+}
+.search-tester input:focus {
+  border-color: var(--color-teal);
+  box-shadow: 0 0 0 3px rgb(47 95 107 / 0.24);
 }
 
 .viewer__tags li:has(a) {

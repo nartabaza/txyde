@@ -275,17 +275,23 @@
       });
   }
 
+  // For the search log (search-log.js): which photo is shown, and whether its full copy arrived.
+  const tell = (type, card, ok) => gallery.dispatchEvent(new CustomEvent(type, { bubbles: true, detail: { id: card.dataset.id, ok } }));
+
   let loading = 0;
   function show({ wait }) {
     const card = visible[current];
     if (!card) return;
     closeTip();
     const token = ++loading;
+    tell('photo:shown', card);
     if (!wait) {
       viewer.classList.remove('is-loading');
       render(card, { preview: true });
       // The full photo downloads, then replaces the thumbnail; then the neighbours load.
       const full = new Image();
+      full.onload = () => tell('photo:loaded', card, true);
+      full.onerror = () => tell('photo:loaded', card, false);
       full.src = fullSrc(card);
       full.decode().catch(() => {}).then(() => {
         if (token !== loading) return;
@@ -298,7 +304,10 @@
     // photo has downloaded; then the new ones are put in and fade up.
     viewer.classList.add('is-loading');
     const next = new Image();
-    const downloaded = new Promise((resolve) => { next.onload = next.onerror = resolve; });
+    const downloaded = new Promise((resolve) => {
+      next.onload = () => { tell('photo:loaded', card, true); resolve(); };
+      next.onerror = () => { tell('photo:loaded', card, false); resolve(); };
+    });
     next.src = fullSrc(card);
     const fadedOut = new Promise((resolve) => setTimeout(resolve, fadeTime()));
     Promise.all([downloaded, fadedOut]).then(() => {

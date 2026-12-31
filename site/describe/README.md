@@ -93,9 +93,10 @@ a "Data check records" tab, for "Compare the records". It is replaced on every p
 
 ## One-time setup
 
-One Apps Script project does three jobs: `Uploader.gs` copies the photos from Drive to S3 and fills
+One Apps Script project does four jobs: `Uploader.gs` copies the photos from Drive to S3 and fills
 the "Final file S3" column, `Code.gs` links the review page to the sheet, and `Checks.gs` keeps the
 "Data checks" and "Data check records" tabs for the `/quality/` pages (routed through `Code.gs`).
+`Searches.gs` keeps the "Searches" tab, the log of what testers searched for on the preview.
 
 **Make the project in your own Google account**, not inside the sheet. A script attached to the
 sheet would show its keys to everyone who can edit the sheet. Your account only needs edit access
@@ -122,9 +123,9 @@ add new originals to `03_Root_Final/` but never replace one, read anything, or d
 
 ### 2. The script project
 
-1. Go to script.google.com → New project. Name it "TXYDE sheet". Add three script files and paste
-   `apps-script/Code.gs`, `apps-script/Uploader.gs` and `apps-script/Checks.gs` into them. Save.
-   (Adding `Checks.gs` to an existing project: paste it, update `Code.gs`, run `setup`, then
+1. Go to script.google.com → New project. Name it "TXYDE sheet". Add four script files and paste
+   `apps-script/Code.gs`, `apps-script/Uploader.gs`, `apps-script/Checks.gs` and `apps-script/Searches.gs`
+   into them. Save. (Adding `Checks.gs` or `Searches.gs` to an existing project: paste it, update `Code.gs`, run `setup`, then
    Deploy → Manage deployments → edit the web app → Version: New version. The address stays the same.)
 2. Project Settings → Script properties. Add:
    - `SHEET_ID`: the archive sheet, the long ID in its address (`docs.google.com/spreadsheets/d/<SHEET_ID>/edit`).
@@ -199,4 +200,4 @@ Until the endpoint is set, `/review/` runs in **demo mode** on `assets/review/sa
 (made with `python scripts/push_drafts.py sample NAME`), and decisions stay in that browser.
 
 The key stops strangers from writing to the sheet. The endpoint URL is public in the page, but it
-does nothing without the key. If the key leaks, change the script property and tell the researcher.
+does nothing without the key, except add rows to the Searches tab, up to a daily limit. If the key leaks, change the script property and tell the researcher.

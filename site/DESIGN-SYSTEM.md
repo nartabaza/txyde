@@ -602,6 +602,7 @@ There are no focus, active or disabled styles for `.btn`.
 - **Results page:** the gallery's title, photo cards and viewer. `.search-filters` is the filter panel beside the photos (264px, sticky). Each value is a row (`.search-option`) that turns teal when on, like `.filter-button.is-active`; values that would leave no photos are dimmed. Below 960px the panel opens as a full-screen sheet.
 - **Sort:** `.search-sort`, a pill button with its own list (`--radius-md`, chosen option teal) in place of the browser's menu.
 - **Chips:** `.search-chip` (teal pill) is a filter in use; an outlined `.tag` is one on offer.
+- **Tester's name** (trial only): `.search-tester`, a small pill field with a Save button under the trial note, for the search log.
 - **Matches** are marked with the sand tint, as on the review pages.
 - **Colour:** forest and brick are not used, although Homeland and Diaspora are filters here: a chosen filter is always teal.
 
