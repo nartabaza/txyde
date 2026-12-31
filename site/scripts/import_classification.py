@@ -9,8 +9,9 @@ Reads three workbooks that are not published or committed:
   describe/tags/round-1/tag-review-for-team.xlsx          the tag list the team is reviewing
 
 A tag is kept when it is on the Launch tags or Future tags tab, unless its Decision there is Reject.
-A merged tag becomes the tag it merges into. Everything else is left out, including the tribes and
-peoples: they are only on the Questions tab until Beabars decides. build.js then hides tags with
+A merged tag becomes the tag it merges into. Everything else is left out, except the tribes and
+peoples, which come from the sheet's Tribe field and from sources that name them. Beabars's answers to
+the review questions (December 2026) are the rules and photo lists below. build.js then hides tags with
 fewer than three published photos. Media type only holds what the sheet records; nothing is guessed.
 
 This is a draft for the team to try out. Once the archive sheet itself has the category columns and
@@ -31,6 +32,46 @@ OUT = ROOT / "src" / "classification.json"
 
 # Single photos that do not follow a merge: family portraits that include a cadet, not school photos.
 NOT_MERGED = {("974", "Students"), ("1215", "Students")}
+
+# Traditional Dress goes on every photo with a non-modern costume, to be safe; Beabars may split the group
+# later. It starts from the sheet's Fashion field, checked against the images. These are ticked there but show
+# only a mask, a hat or a badge, or a traditional hat with a suit or an army uniform.
+NO_OUTFIT = {"19", "26", "31", "45", "66", "210", "247", "293", "526", "527", "606", "930", "944", "945"}
+# Not ticked, but the image shows such a costume.
+OUTFIT_SEEN = {"13", "35", "36", "393", "410", "584", "735", "821", "859", "909", "964", "981", "1072", "1125"}
+
+# Cavalry is for people and scenes, so a unit's belongings lose it: banners, a costume, badges, tack, arms, belts.
+CAVALRY_OBJECTS = {"525", "553", "606", "927", "928", "1146", *map(str, range(944, 957))}
+
+# Any of these also gets Weapons.
+ARMS = {"Swords", "Daggers", "Firearms"}
+
+# Merges decided after the review workbook was made. Beabars: the team is not ready to define "royal" yet,
+# so ruling families go under Nobility too. The words here still find the tag in the search.
+LATER_MERGES = {"Royalty": ("Nobility", ["Royalty", "Royals", "Kings", "Queens"])}
+
+# Nobility needs a stated title. The sheet names a prince in these two, and the first round missed them.
+STATED_TITLE = {"395", "713"}
+
+# Tribes and peoples, with other spellings for the search. Beabars fills in the Tribe field by hand, so it is
+# enough on its own; a tribe that a caption or source names counts too.
+TRIBES = {
+    "Kabardians": ["Kabardian", "Kabartai", "Kabardey", "Kabardinians"],
+    "Abazins": ["Abazin", "Abaza"],
+    "Abkhazians": ["Abkhaz"],
+    "Bzhedughs": ["Bzhedug", "Bjedugh", "Bzhedugs"],
+    "Shapsughs": ["Shapsugh", "Shapsug", "Shapsugs"],
+    "Abzakhs": ["Abzakh", "Abadzekh", "Abadzekhs"],
+    "Ubykhs": ["Ubykh"],
+    "Afro-Abkhazians": ["Abkhazians of African Descent"],
+    "Ossetians": ["Ossetian"],
+}
+# The Tribe field's values. "All" names no tribe, so it adds no tag.
+TRIBE_FIELD = {
+    "Kabardian/Kabartai/Kabardey": "Kabardians", "Abazin": "Abazins", "Abkhaz": "Abkhazians",
+    "Bzhedug/Bjedugh": "Bzhedughs", "Shapsugh": "Shapsughs", "Abzakh/Abadzekh": "Abzakhs",
+    "Ubykh": "Ubykhs", "All": None,
+}
 
 CATEGORIES = [
     "People & Portraits", "Life & Society", "Arts & Culture", "Military & Conflict",
@@ -56,14 +97,29 @@ def split(text):
 def main():
     listed = [r for tab in ("Launch tags", "Future tags") for r in rows(REVIEW, tab, 0) if r["Tag"]]
     synonyms = {r["Tag"]: split(r["Search synonyms"]) for r in listed if r["Decision"] != "Reject"}
+    synonyms.update(TRIBES)
     renamed = {}
     for r in rows(REVIEW, "Merged or left out", 0):
         for start in ("Merge into ", "Rename to "):
             if str(r["What we suggest"] or "").startswith(start):
                 renamed[r["Term"]] = r["What we suggest"][len(start):]
 
-    def final_tags(photo, proposed):
+    for old, (new, words) in LATER_MERGES.items():
+        renamed[old] = new
+        synonyms.pop(old, None)
+        synonyms[new] = synonyms[new] + words
+
+    def final_tags(photo, proposed, fashion, tribes):
         tags = {renamed.get(tag, tag) for tag in proposed if (photo, tag) not in NOT_MERGED}
+        if photo in OUTFIT_SEEN or (fashion and photo not in NO_OUTFIT):
+            tags.add("Traditional Dress")
+        if photo in CAVALRY_OBJECTS:
+            tags.discard("Cavalry")
+        if tags & ARMS:
+            tags.add("Weapons")
+        tags.update(TRIBE_FIELD[t] for t in tribes if TRIBE_FIELD.get(t))
+        if photo in STATED_TITLE:
+            tags.add("Nobility")
         return sorted(tags & synonyms.keys())
 
     proposed = {str(r["File ID"]): split(r["Proposed tags"]) for r in rows(TAGS, "Records", 0) if r["File ID"]}
@@ -80,10 +136,12 @@ def main():
                 categories.append(value)
             elif value and value not in CATEGORIES:
                 unknown.append(f"{photo}: {column} is {value!r}, left out")
+        tribes = split(r["Tribe"])
+        unknown += [f"{photo}: Tribe is {t!r}, left out" for t in tribes if t not in TRIBE_FIELD]
         media = r["Art type"] or ("Map" if r["Map"] is True else "")
         photos[photo] = {
             "categories": categories,
-            "tags": final_tags(photo, proposed.get(photo, [])),
+            "tags": final_tags(photo, proposed.get(photo, []), r["Fashion"] is True, tribes),
             **({"media": media} if media else {}),
         }
 

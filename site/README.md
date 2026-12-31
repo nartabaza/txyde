@@ -163,7 +163,7 @@ The labels, the scores they start at and their one-line explanations are in `src
 
 The home page's search bar and the results page (`/search/`) are built for the preview and the local dev server, not for the live site. The switch and the steps for going live are at `SEARCH` in `build.js`.
 
-- **Categories and tags** come from `src/classification.json`, a draft made from the team's workbooks by `python scripts/import_classification.py`. It keeps the tags on the team's review sheet; the build shows a tag once three published photos have it (`MIN_TAG_PHOTOS` in `build.js`). Tribe tags stay out until the team decides. They are not in the live archive sheet yet, so they change only when that script is run again. The Homeland and Diaspora pages still show the sheet's own keywords.
+- **Categories and tags** come from `src/classification.json`, a draft made from the team's workbooks by `python scripts/import_classification.py`. It keeps the tags on the team's review sheet; the build shows a tag once three published photos have it (`MIN_TAG_PHOTOS` in `build.js`). Tribe tags come from the sheet's Tribe field and from sources that name the tribe. They are not in the live archive sheet yet, so they change only when that script is run again. The Homeland and Diaspora pages still show the sheet's own keywords.
 - **Spellings and place names** that count as the same (Ajeghafe and Azheghafe, Turkey and Türkiye) are in `src/search.json`.
 - A photo added to the sheet later is found by its title, place and description, but has no category or tags until the script is run with it.
 
